@@ -2,13 +2,19 @@
   "schemaVersion": 1,
   "game": "wild-rift",
   "region": "international",
-  "dataUpdatedAt": "2026-12-02T14:37:41.508Z",
-  "totalSkins": 934,
+  "dataUpdatedAt": "2026-12-05T00:04:00.781Z",
+  "totalSkins": 941,
   "totalChampions": 144,
-  "verifiedSkins": 689,
-  "inferredSkins": 149,
+  "verifiedSkins": 695,
+  "inferredSkins": 150,
   "unverifiedSkins": 96,
   "versions": [
+    {
+      "version": "7.3g",
+      "count": 7,
+      "releaseDate": null,
+      "announcementDate": "2026-11-25"
+    },
     {
       "version": "7.3f",
       "count": 8,
@@ -84,7 +90,7 @@
     {
       "version": "7.2",
       "count": 12,
-      "releaseDate": null,
+      "releaseDate": "2026-07-08",
       "announcementDate": "2026-07-08"
     },
     {
@@ -817,7 +823,7 @@
   "upcoming": [
     {
       "version": "upcoming",
-      "count": 28
+      "count": 21
     }
   ],
   "regionalSkins": 6,
@@ -1600,286 +1606,6 @@
   ],
   "skins": [
     {
-      "id": "wr:10060:5",
-      "name": "Astronaut Corki",
-      "nameZh": "Astronaut Corki",
-      "aliases": [],
-      "champion": "Corki",
-      "championZh": "库奇",
-      "championId": 10060,
-      "championAlias": "corki",
-      "skinNumber": 5,
-      "wikiChampionId": 10060,
-      "wikiSkinId": 5,
-      "cnSkinId": null,
-      "version": "upcoming",
-      "plannedVersion": null,
-      "status": "upcoming",
-      "releaseDate": "2026-12-04",
-      "reportedReleaseDate": null,
-      "patchEvidence": null,
-      "image": "https://wiki.leagueoflegends.com/en-us/images/Corki_AstronautSkin_WR.jpg?843f3",
-      "imageFallback": null,
-      "art": {
-        "uncentered": "https://wiki.leagueoflegends.com/en-us/images/Corki_AstronautSkin_WR.jpg?843f3",
-        "loading": "https://wiki.leagueoflegends.com/en-us/images/Corki_AstronautLoading_WR.png?ea10b",
-        "tile": "https://wiki.leagueoflegends.com/en-us/images/Corki_AstronautSquare_WR.png?86a79"
-      },
-      "artFallback": {},
-      "artPending": false,
-      "artSource": "League Wiki (Wild Rift)",
-      "rarity": null,
-      "rarityRegion": null,
-      "raritySource": null,
-      "legacy": false,
-      "availability": "Upcoming",
-      "distribution": null,
-      "regionAvailability": "unspecified",
-      "chromas": [],
-      "chromaCoverage": "not-documented",
-      "skinLineIds": [
-        "Astronauts"
-      ],
-      "sources": [
-        "wiki"
-      ],
-      "sourceLinks": [
-        {
-          "label": "Wiki",
-          "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=Module%3ASkinDataWR%2Fdata&oldid=4098647"
-        },
-        {
-          "label": "Wiki 原画",
-          "url": "https://wiki.leagueoflegends.com/en-us/File:Corki_AstronautSkin_WR.jpg"
-        }
-      ],
-      "verificationReason": "upcoming"
-    },
-    {
-      "id": "wr:10022:13",
-      "name": "Astronaut Jhin",
-      "nameZh": "Astronaut Jhin",
-      "aliases": [],
-      "champion": "Jhin",
-      "championZh": "烬",
-      "championId": 10022,
-      "championAlias": "jhin",
-      "skinNumber": 13,
-      "wikiChampionId": 10022,
-      "wikiSkinId": 13,
-      "cnSkinId": null,
-      "version": "upcoming",
-      "plannedVersion": null,
-      "status": "upcoming",
-      "releaseDate": "2026-12-04",
-      "reportedReleaseDate": null,
-      "patchEvidence": null,
-      "image": "https://wiki.leagueoflegends.com/en-us/images/Jhin_AstronautSkin_WR.jpg?58743",
-      "imageFallback": null,
-      "art": {
-        "uncentered": "https://wiki.leagueoflegends.com/en-us/images/Jhin_AstronautSkin_WR.jpg?58743",
-        "loading": "https://wiki.leagueoflegends.com/en-us/images/Jhin_AstronautLoading_WR.png?16744",
-        "tile": "https://wiki.leagueoflegends.com/en-us/images/Jhin_AstronautSquare_WR.png?93260"
-      },
-      "artFallback": {},
-      "artPending": false,
-      "artSource": "League Wiki (Wild Rift)",
-      "rarity": null,
-      "rarityRegion": null,
-      "raritySource": null,
-      "legacy": false,
-      "availability": "Upcoming",
-      "distribution": null,
-      "regionAvailability": "unspecified",
-      "chromas": [],
-      "chromaCoverage": "not-documented",
-      "skinLineIds": [
-        "Astronauts"
-      ],
-      "sources": [
-        "wiki"
-      ],
-      "sourceLinks": [
-        {
-          "label": "Wiki",
-          "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=Module%3ASkinDataWR%2Fdata&oldid=4098647"
-        },
-        {
-          "label": "Wiki 原画",
-          "url": "https://wiki.leagueoflegends.com/en-us/File:Jhin_AstronautSkin_WR.jpg"
-        }
-      ],
-      "verificationReason": "upcoming"
-    },
-    {
-      "id": "wr:10074:1",
-      "name": "Astronaut Maokai",
-      "nameZh": "Astronaut Maokai",
-      "aliases": [],
-      "champion": "Maokai",
-      "championZh": "茂凯",
-      "championId": 10074,
-      "championAlias": "maokai",
-      "skinNumber": 1,
-      "wikiChampionId": 10074,
-      "wikiSkinId": 1,
-      "cnSkinId": null,
-      "version": "upcoming",
-      "plannedVersion": null,
-      "status": "upcoming",
-      "releaseDate": "2026-12-04",
-      "reportedReleaseDate": null,
-      "patchEvidence": null,
-      "image": "https://wiki.leagueoflegends.com/en-us/images/Maokai_AstronautSkin_WR.jpg?f1ef9",
-      "imageFallback": null,
-      "art": {
-        "uncentered": "https://wiki.leagueoflegends.com/en-us/images/Maokai_AstronautSkin_WR.jpg?f1ef9",
-        "loading": "https://wiki.leagueoflegends.com/en-us/images/Maokai_AstronautLoading_WR.png?fa790",
-        "tile": "https://wiki.leagueoflegends.com/en-us/images/Maokai_AstronautSquare_WR.png?28a28"
-      },
-      "artFallback": {},
-      "artPending": false,
-      "artSource": "League Wiki (Wild Rift)",
-      "rarity": null,
-      "rarityRegion": null,
-      "raritySource": null,
-      "legacy": false,
-      "availability": "Upcoming",
-      "distribution": null,
-      "regionAvailability": "unspecified",
-      "chromas": [],
-      "chromaCoverage": "not-documented",
-      "skinLineIds": [
-        "Astronauts"
-      ],
-      "sources": [
-        "wiki"
-      ],
-      "sourceLinks": [
-        {
-          "label": "Wiki",
-          "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=Module%3ASkinDataWR%2Fdata&oldid=4098647"
-        },
-        {
-          "label": "Wiki 原画",
-          "url": "https://wiki.leagueoflegends.com/en-us/File:Maokai_AstronautSkin_WR.jpg"
-        }
-      ],
-      "verificationReason": "upcoming"
-    },
-    {
-      "id": "wr:10046:9",
-      "name": "Astronaut Teemo",
-      "nameZh": "Astronaut Teemo",
-      "aliases": [],
-      "champion": "Teemo",
-      "championZh": "提莫",
-      "championId": 10046,
-      "championAlias": "teemo",
-      "skinNumber": 9,
-      "wikiChampionId": 10046,
-      "wikiSkinId": 9,
-      "cnSkinId": null,
-      "version": "upcoming",
-      "plannedVersion": null,
-      "status": "upcoming",
-      "releaseDate": "2026-12-04",
-      "reportedReleaseDate": null,
-      "patchEvidence": null,
-      "image": "https://wiki.leagueoflegends.com/en-us/images/Teemo_AstronautSkin_WR.png?0ec03",
-      "imageFallback": null,
-      "art": {
-        "uncentered": "https://wiki.leagueoflegends.com/en-us/images/Teemo_AstronautSkin_WR.png?0ec03",
-        "loading": "https://wiki.leagueoflegends.com/en-us/images/Teemo_AstronautLoading_WR.png?12704",
-        "tile": "https://wiki.leagueoflegends.com/en-us/images/Teemo_AstronautSquare_WR.png?04923"
-      },
-      "artFallback": {},
-      "artPending": false,
-      "artSource": "League Wiki (Wild Rift)",
-      "rarity": null,
-      "rarityRegion": null,
-      "raritySource": null,
-      "legacy": false,
-      "availability": "Upcoming",
-      "distribution": null,
-      "regionAvailability": "unspecified",
-      "chromas": [],
-      "chromaCoverage": "not-documented",
-      "skinLineIds": [
-        "Astronauts"
-      ],
-      "sources": [
-        "wiki"
-      ],
-      "sourceLinks": [
-        {
-          "label": "Wiki",
-          "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=Module%3ASkinDataWR%2Fdata&oldid=4098647"
-        },
-        {
-          "label": "Wiki 原画",
-          "url": "https://wiki.leagueoflegends.com/en-us/File:Teemo_AstronautSkin_WR.png"
-        }
-      ],
-      "verificationReason": "upcoming"
-    },
-    {
-      "id": "wr:10141:7",
-      "name": "Astronaut Vex",
-      "nameZh": "Astronaut Vex",
-      "aliases": [],
-      "champion": "Vex",
-      "championZh": "薇古丝",
-      "championId": 10141,
-      "championAlias": "vex",
-      "skinNumber": 7,
-      "wikiChampionId": 10141,
-      "wikiSkinId": 7,
-      "cnSkinId": null,
-      "version": "upcoming",
-      "plannedVersion": null,
-      "status": "upcoming",
-      "releaseDate": "2026-12-04",
-      "reportedReleaseDate": null,
-      "patchEvidence": null,
-      "image": "https://wiki.leagueoflegends.com/en-us/images/Vex_AstronautSkin_WR.jpg?1c76e",
-      "imageFallback": null,
-      "art": {
-        "uncentered": "https://wiki.leagueoflegends.com/en-us/images/Vex_AstronautSkin_WR.jpg?1c76e",
-        "loading": "https://wiki.leagueoflegends.com/en-us/images/Vex_AstronautLoading_WR.png?91189",
-        "tile": "https://wiki.leagueoflegends.com/en-us/images/Vex_AstronautSquare_WR.png?ca064"
-      },
-      "artFallback": {},
-      "artPending": false,
-      "artSource": "League Wiki (Wild Rift)",
-      "rarity": null,
-      "rarityRegion": null,
-      "raritySource": null,
-      "legacy": false,
-      "availability": "Upcoming",
-      "distribution": null,
-      "regionAvailability": "unspecified",
-      "chromas": [],
-      "chromaCoverage": "not-documented",
-      "skinLineIds": [
-        "Astronauts"
-      ],
-      "sources": [
-        "wiki"
-      ],
-      "sourceLinks": [
-        {
-          "label": "Wiki",
-          "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=Module%3ASkinDataWR%2Fdata&oldid=4098647"
-        },
-        {
-          "label": "Wiki 原画",
-          "url": "https://wiki.leagueoflegends.com/en-us/File:Vex_AstronautSkin_WR.jpg"
-        }
-      ],
-      "verificationReason": "upcoming"
-    },
-    {
       "id": "wr:10096:7",
       "name": "Chem Prof Singed",
       "nameZh": "Chem Prof Singed",
@@ -1954,12 +1680,16 @@
       "releaseDate": "2026-12-25",
       "reportedReleaseDate": null,
       "patchEvidence": null,
-      "image": null,
+      "image": "https://wiki.leagueoflegends.com/en-us/images/Ekko_ChristmasElfSkin_WR.jpg?4aadd",
       "imageFallback": null,
-      "art": {},
+      "art": {
+        "uncentered": "https://wiki.leagueoflegends.com/en-us/images/Ekko_ChristmasElfSkin_WR.jpg?4aadd",
+        "loading": "https://wiki.leagueoflegends.com/en-us/images/Ekko_ChristmasElfLoading_WR.png?afd13",
+        "tile": "https://wiki.leagueoflegends.com/en-us/images/Ekko_ChristmasElfSquare_WR.png?3e897"
+      },
       "artFallback": {},
-      "artPending": true,
-      "artSource": null,
+      "artPending": false,
+      "artSource": "League Wiki (Wild Rift)",
       "rarity": null,
       "rarityRegion": null,
       "raritySource": null,
@@ -1979,6 +1709,10 @@
         {
           "label": "Wiki",
           "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=Module%3ASkinDataWR%2Fdata&oldid=4098647"
+        },
+        {
+          "label": "Wiki 原画",
+          "url": "https://wiki.leagueoflegends.com/en-us/File:Ekko_ChristmasElfSkin_WR.jpg"
         }
       ],
       "verificationReason": "upcoming"
@@ -2002,12 +1736,16 @@
       "releaseDate": "2026-12-25",
       "reportedReleaseDate": null,
       "patchEvidence": null,
-      "image": null,
+      "image": "https://wiki.leagueoflegends.com/en-us/images/Zoe_ChristmasSweetheartSkin_WR.png?21fb3",
       "imageFallback": null,
-      "art": {},
+      "art": {
+        "uncentered": "https://wiki.leagueoflegends.com/en-us/images/Zoe_ChristmasSweetheartSkin_WR.png?21fb3",
+        "loading": "https://wiki.leagueoflegends.com/en-us/images/Zoe_ChristmasSweetheartLoading_WR.png?3e9ec",
+        "tile": "https://wiki.leagueoflegends.com/en-us/images/Zoe_ChristmasSweetheartSquare_WR.png?f1e46"
+      },
       "artFallback": {},
-      "artPending": true,
-      "artSource": null,
+      "artPending": false,
+      "artSource": "League Wiki (Wild Rift)",
       "rarity": null,
       "rarityRegion": null,
       "raritySource": null,
@@ -2027,6 +1765,10 @@
         {
           "label": "Wiki",
           "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=Module%3ASkinDataWR%2Fdata&oldid=4098647"
+        },
+        {
+          "label": "Wiki 原画",
+          "url": "https://wiki.leagueoflegends.com/en-us/File:Zoe_ChristmasSweetheartSkin_WR.png"
         }
       ],
       "verificationReason": "upcoming"
@@ -2050,12 +1792,16 @@
       "releaseDate": "2026-12-18",
       "reportedReleaseDate": null,
       "patchEvidence": null,
-      "image": null,
+      "image": "https://wiki.leagueoflegends.com/en-us/images/Warwick_DarkIconoclastSkin_WR.jpg?aa588",
       "imageFallback": null,
-      "art": {},
+      "art": {
+        "uncentered": "https://wiki.leagueoflegends.com/en-us/images/Warwick_DarkIconoclastSkin_WR.jpg?aa588",
+        "loading": "https://wiki.leagueoflegends.com/en-us/images/Warwick_DarkIconoclastLoading_WR.png?ad82d",
+        "tile": "https://wiki.leagueoflegends.com/en-us/images/Warwick_DarkIconoclastSquare_WR.png?dff73"
+      },
       "artFallback": {},
-      "artPending": true,
-      "artSource": null,
+      "artPending": false,
+      "artSource": "League Wiki (Wild Rift)",
       "rarity": null,
       "rarityRegion": null,
       "raritySource": null,
@@ -2075,62 +1821,10 @@
         {
           "label": "Wiki",
           "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=Module%3ASkinDataWR%2Fdata&oldid=4098647"
-        }
-      ],
-      "verificationReason": "upcoming"
-    },
-    {
-      "id": "wr:10145:2",
-      "name": "Elderwood Rek'Sai",
-      "nameZh": "Elderwood Rek'Sai",
-      "aliases": [],
-      "champion": "Rek'Sai",
-      "championZh": "Rek'Sai",
-      "championId": 10145,
-      "championAlias": "reksai",
-      "skinNumber": 2,
-      "wikiChampionId": 10145,
-      "wikiSkinId": 2,
-      "cnSkinId": null,
-      "version": "upcoming",
-      "plannedVersion": null,
-      "status": "upcoming",
-      "releaseDate": "2026-12-04",
-      "reportedReleaseDate": null,
-      "patchEvidence": null,
-      "image": "https://wiki.leagueoflegends.com/en-us/images/Rek%27Sai_ElderwoodSkin_WR.jpg?90685",
-      "imageFallback": null,
-      "art": {
-        "uncentered": "https://wiki.leagueoflegends.com/en-us/images/Rek%27Sai_ElderwoodSkin_WR.jpg?90685",
-        "loading": "https://wiki.leagueoflegends.com/en-us/images/Rek%27Sai_ElderwoodLoading_WR.png?553fd",
-        "tile": "https://wiki.leagueoflegends.com/en-us/images/Rek%27Sai_ElderwoodSquare_WR.png?ecfa2"
-      },
-      "artFallback": {},
-      "artPending": false,
-      "artSource": "League Wiki (Wild Rift)",
-      "rarity": null,
-      "rarityRegion": null,
-      "raritySource": null,
-      "legacy": false,
-      "availability": "Upcoming",
-      "distribution": null,
-      "regionAvailability": "unspecified",
-      "chromas": [],
-      "chromaCoverage": "not-documented",
-      "skinLineIds": [
-        "Elderwood"
-      ],
-      "sources": [
-        "wiki"
-      ],
-      "sourceLinks": [
-        {
-          "label": "Wiki",
-          "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=Module%3ASkinDataWR%2Fdata&oldid=4098647"
         },
         {
           "label": "Wiki 原画",
-          "url": "https://wiki.leagueoflegends.com/en-us/File:Rek%27Sai_ElderwoodSkin_WR.jpg"
+          "url": "https://wiki.leagueoflegends.com/en-us/File:Warwick_DarkIconoclastSkin_WR.jpg"
         }
       ],
       "verificationReason": "upcoming"
@@ -2154,12 +1848,16 @@
       "releaseDate": "2026-12-25",
       "reportedReleaseDate": null,
       "patchEvidence": null,
-      "image": null,
+      "image": "https://wiki.leagueoflegends.com/en-us/images/Rell_GingerbreadKnightSkin_WR.jpg?6a4be",
       "imageFallback": null,
-      "art": {},
+      "art": {
+        "uncentered": "https://wiki.leagueoflegends.com/en-us/images/Rell_GingerbreadKnightSkin_WR.jpg?6a4be",
+        "loading": "https://wiki.leagueoflegends.com/en-us/images/Rell_GingerbreadKnightLoading_WR.png?66747",
+        "tile": "https://wiki.leagueoflegends.com/en-us/images/Rell_GingerbreadKnightSquare_WR.png?31624"
+      },
       "artFallback": {},
-      "artPending": true,
-      "artSource": null,
+      "artPending": false,
+      "artSource": "League Wiki (Wild Rift)",
       "rarity": null,
       "rarityRegion": null,
       "raritySource": null,
@@ -2179,6 +1877,10 @@
         {
           "label": "Wiki",
           "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=Module%3ASkinDataWR%2Fdata&oldid=4098647"
+        },
+        {
+          "label": "Wiki 原画",
+          "url": "https://wiki.leagueoflegends.com/en-us/File:Rell_GingerbreadKnightSkin_WR.jpg"
         }
       ],
       "verificationReason": "upcoming"
@@ -2202,12 +1904,16 @@
       "releaseDate": "2026-12-18",
       "reportedReleaseDate": null,
       "patchEvidence": null,
-      "image": null,
+      "image": "https://wiki.leagueoflegends.com/en-us/images/Aatrox_IconoclastSkin_WR.jpg?1bf8e",
       "imageFallback": null,
-      "art": {},
+      "art": {
+        "uncentered": "https://wiki.leagueoflegends.com/en-us/images/Aatrox_IconoclastSkin_WR.jpg?1bf8e",
+        "loading": "https://wiki.leagueoflegends.com/en-us/images/Aatrox_IconoclastLoading_WR.png?b586f",
+        "tile": "https://wiki.leagueoflegends.com/en-us/images/Aatrox_IconoclastSquare_WR.png?b22b4"
+      },
       "artFallback": {},
-      "artPending": true,
-      "artSource": null,
+      "artPending": false,
+      "artSource": "League Wiki (Wild Rift)",
       "rarity": null,
       "rarityRegion": null,
       "raritySource": null,
@@ -2227,6 +1933,10 @@
         {
           "label": "Wiki",
           "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=Module%3ASkinDataWR%2Fdata&oldid=4098647"
+        },
+        {
+          "label": "Wiki 原画",
+          "url": "https://wiki.leagueoflegends.com/en-us/File:Aatrox_IconoclastSkin_WR.jpg"
         }
       ],
       "verificationReason": "upcoming"
@@ -2250,12 +1960,16 @@
       "releaseDate": "2026-12-18",
       "reportedReleaseDate": null,
       "patchEvidence": null,
-      "image": null,
+      "image": "https://wiki.leagueoflegends.com/en-us/images/Vayne_IconoclastSkin_WR.jpg?8e86a",
       "imageFallback": null,
-      "art": {},
+      "art": {
+        "uncentered": "https://wiki.leagueoflegends.com/en-us/images/Vayne_IconoclastSkin_WR.jpg?8e86a",
+        "loading": "https://wiki.leagueoflegends.com/en-us/images/Vayne_IconoclastLoading_WR.png?a6c08",
+        "tile": "https://wiki.leagueoflegends.com/en-us/images/Vayne_IconoclastSquare_WR.png?d5801"
+      },
       "artFallback": {},
-      "artPending": true,
-      "artSource": null,
+      "artPending": false,
+      "artSource": "League Wiki (Wild Rift)",
       "rarity": null,
       "rarityRegion": null,
       "raritySource": null,
@@ -2275,6 +1989,10 @@
         {
           "label": "Wiki",
           "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=Module%3ASkinDataWR%2Fdata&oldid=4098647"
+        },
+        {
+          "label": "Wiki 原画",
+          "url": "https://wiki.leagueoflegends.com/en-us/File:Vayne_IconoclastSkin_WR.jpg"
         }
       ],
       "verificationReason": "upcoming"
@@ -2375,12 +2093,16 @@
       "releaseDate": "2026-12-18",
       "reportedReleaseDate": null,
       "patchEvidence": null,
-      "image": null,
+      "image": "https://wiki.leagueoflegends.com/en-us/images/Warwick_LightIconoclastSkin_WR.jpg?3b478",
       "imageFallback": null,
-      "art": {},
+      "art": {
+        "uncentered": "https://wiki.leagueoflegends.com/en-us/images/Warwick_LightIconoclastSkin_WR.jpg?3b478",
+        "loading": "https://wiki.leagueoflegends.com/en-us/images/Warwick_LightIconoclastLoading_WR.png?80950",
+        "tile": "https://wiki.leagueoflegends.com/en-us/images/Warwick_LightIconoclastSquare_WR.png?5a62f"
+      },
       "artFallback": {},
-      "artPending": true,
-      "artSource": null,
+      "artPending": false,
+      "artSource": "League Wiki (Wild Rift)",
       "rarity": null,
       "rarityRegion": null,
       "raritySource": null,
@@ -2400,6 +2122,10 @@
         {
           "label": "Wiki",
           "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=Module%3ASkinDataWR%2Fdata&oldid=4098647"
+        },
+        {
+          "label": "Wiki 原画",
+          "url": "https://wiki.leagueoflegends.com/en-us/File:Warwick_LightIconoclastSkin_WR.jpg"
         }
       ],
       "verificationReason": "upcoming"
@@ -2840,92 +2566,6 @@
           "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=Module%3ASkinDataWR%2Fdata&oldid=4098647"
         }
       ],
-      "verificationReason": "upcoming"
-    },
-    {
-      "id": "wr:10138:2",
-      "name": "Reindeer Smolder",
-      "nameZh": "圣诞驯鹿 斯莫德",
-      "aliases": [
-        "REINDEER SMOLDER"
-      ],
-      "champion": "Smolder",
-      "championZh": "斯莫德",
-      "championId": 10138,
-      "championAlias": "smolder",
-      "skinNumber": 2,
-      "wikiChampionId": 10138,
-      "wikiSkinId": 2,
-      "cnSkinId": "1013803",
-      "version": "upcoming",
-      "plannedVersion": null,
-      "status": "upcoming",
-      "releaseDate": "2026-12-03",
-      "reportedReleaseDate": "2026-09-22",
-      "patchEvidence": null,
-      "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/a74f6f10ccce08a834bb14bba2125d545a6ea84e-1280x720.jpg?accountingTag=WR",
-      "imageFallback": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Smolder_2.jpg",
-      "art": {
-        "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/a74f6f10ccce08a834bb14bba2125d545a6ea84e-1280x720.jpg?accountingTag=WR",
-        "loading": "https://wiki.leagueoflegends.com/en-us/images/Smolder_ReindeerLoading_WR.png?b96e4",
-        "tile": "https://wiki.leagueoflegends.com/en-us/images/Smolder_ReindeerSquare_WR.png?bbb04",
-        "centered": "https://wiki.leagueoflegends.com/en-us/images/Smolder_ReindeerSkin_WR.jpg?db0c3"
-      },
-      "artFallback": {
-        "uncentered": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Smolder_2.jpg",
-        "loading": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1013803.png"
-      },
-      "artPending": false,
-      "artSource": "Wild Rift official",
-      "rarity": "Epic",
-      "rarityRegion": "cn",
-      "raritySource": "https://game.gtimg.cn/images/lgamem/act/lrlib/js/skins/skins.js",
-      "legacy": false,
-      "availability": "Rare",
-      "distribution": "Mini Pass level 1",
-      "regionAvailability": "unspecified",
-      "chromas": [
-        {
-          "id": "wr:10138:2:chroma:pink",
-          "name": "Pink",
-          "nameZh": "粉色",
-          "colors": [
-            "#e681b8"
-          ],
-          "image": "https://wiki.leagueoflegends.com/en-us/images/Smolder_Reindeer_%28Pink%29_WR.png?1dfa9",
-          "sourceUrl": "https://wiki.leagueoflegends.com/en-us/File:Smolder_Reindeer_(Pink)_WR.png",
-          "availability": "Loot",
-          "distribution": "Mini Pass"
-        }
-      ],
-      "chromaCoverage": "documented",
-      "skinLineIds": [
-        "Snowdown Showdown"
-      ],
-      "sources": [
-        "wiki",
-        "official",
-        "tencent"
-      ],
-      "sourceLinks": [
-        {
-          "label": "Wiki",
-          "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=Module%3ASkinDataWR%2Fdata&oldid=4098647"
-        },
-        {
-          "label": "Wild Rift",
-          "url": "https://wildrift.leagueoflegends.com/en-us/champions/smolder/"
-        },
-        {
-          "label": "中文名称 / CN",
-          "url": "https://game.gtimg.cn/images/lgamem/act/lrlib/js/skins/skins.js"
-        },
-        {
-          "label": "Wiki 原画",
-          "url": "https://wiki.leagueoflegends.com/en-us/File:Smolder_ReindeerSkin_WR.jpg"
-        }
-      ],
-      "releaseDateSource": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-3/",
       "verificationReason": "upcoming"
     },
     {
@@ -3584,6 +3224,566 @@
       "regionalCatalogDate": "2026-02-16",
       "catalogVersion": null,
       "verificationReason": "region-unconfirmed"
+    },
+    {
+      "id": "wr:10060:5",
+      "name": "Astronaut Corki",
+      "nameZh": "宇航员 库奇",
+      "aliases": [
+        "ASTRONAUT CORKI"
+      ],
+      "champion": "Corki",
+      "championZh": "库奇",
+      "championId": 10060,
+      "championAlias": "corki",
+      "skinNumber": 5,
+      "wikiChampionId": 10060,
+      "wikiSkinId": 5,
+      "cnSkinId": "1006006",
+      "version": "7.3g",
+      "plannedVersion": null,
+      "status": "released",
+      "releaseDate": "2026-12-04",
+      "reportedReleaseDate": null,
+      "patchEvidence": {
+        "version": "7.3g",
+        "kind": "inferred",
+        "url": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-3g/",
+        "title": "Wild Rift Patch Notes 7.3g",
+        "patchDate": "2026-11-25"
+      },
+      "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/4f35f43ee42611bad177c39f8cca9fe1e7b3a668-1280x720.jpg?accountingTag=WR",
+      "imageFallback": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Corki_5.jpg",
+      "art": {
+        "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/4f35f43ee42611bad177c39f8cca9fe1e7b3a668-1280x720.jpg?accountingTag=WR",
+        "loading": "https://wiki.leagueoflegends.com/en-us/images/Corki_AstronautLoading_WR.png?ea10b",
+        "tile": "https://wiki.leagueoflegends.com/en-us/images/Corki_AstronautSquare_WR.png?86a79",
+        "centered": "https://wiki.leagueoflegends.com/en-us/images/Corki_AstronautSkin_WR.jpg?843f3"
+      },
+      "artFallback": {
+        "uncentered": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Corki_5.jpg",
+        "loading": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1006006.png"
+      },
+      "artPending": false,
+      "artSource": "Wild Rift official",
+      "rarity": "Epic",
+      "rarityRegion": "cn",
+      "raritySource": "https://game.gtimg.cn/images/lgamem/act/lrlib/js/skins/skins.js",
+      "legacy": false,
+      "availability": "Upcoming",
+      "distribution": null,
+      "regionAvailability": "unspecified",
+      "chromas": [],
+      "chromaCoverage": "not-documented",
+      "skinLineIds": [
+        "Astronauts"
+      ],
+      "sources": [
+        "wiki",
+        "official",
+        "tencent"
+      ],
+      "sourceLinks": [
+        {
+          "label": "Wiki",
+          "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=Module%3ASkinDataWR%2Fdata&oldid=4098647"
+        },
+        {
+          "label": "Wild Rift",
+          "url": "https://wildrift.leagueoflegends.com/en-us/champions/corki/"
+        },
+        {
+          "label": "中文名称 / CN",
+          "url": "https://game.gtimg.cn/images/lgamem/act/lrlib/js/skins/skins.js"
+        },
+        {
+          "label": "Wiki 原画",
+          "url": "https://wiki.leagueoflegends.com/en-us/File:Corki_AstronautSkin_WR.jpg"
+        }
+      ],
+      "verificationReason": null
+    },
+    {
+      "id": "wr:10022:13",
+      "name": "Astronaut Jhin",
+      "nameZh": "宇航员 烬",
+      "aliases": [
+        "ASTRONAUT JHIN"
+      ],
+      "champion": "Jhin",
+      "championZh": "烬",
+      "championId": 10022,
+      "championAlias": "jhin",
+      "skinNumber": 13,
+      "wikiChampionId": 10022,
+      "wikiSkinId": 13,
+      "cnSkinId": "1002214",
+      "version": "7.3g",
+      "plannedVersion": null,
+      "status": "released",
+      "releaseDate": "2026-12-04",
+      "reportedReleaseDate": null,
+      "patchEvidence": {
+        "version": "7.3g",
+        "kind": "inferred",
+        "url": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-3g/",
+        "title": "Wild Rift Patch Notes 7.3g",
+        "patchDate": "2026-11-25"
+      },
+      "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/507b44c038d890a5cc51d6306e935b841e0cb164-1280x720.jpg?accountingTag=WR",
+      "imageFallback": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Jhin_13.jpg",
+      "art": {
+        "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/507b44c038d890a5cc51d6306e935b841e0cb164-1280x720.jpg?accountingTag=WR",
+        "loading": "https://wiki.leagueoflegends.com/en-us/images/Jhin_AstronautLoading_WR.png?16744",
+        "tile": "https://wiki.leagueoflegends.com/en-us/images/Jhin_AstronautSquare_WR.png?93260",
+        "centered": "https://wiki.leagueoflegends.com/en-us/images/Jhin_AstronautSkin_WR.jpg?58743"
+      },
+      "artFallback": {
+        "uncentered": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Jhin_13.jpg",
+        "loading": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1002214.jpg"
+      },
+      "artPending": false,
+      "artSource": "Wild Rift official",
+      "rarity": "Epic",
+      "rarityRegion": "cn",
+      "raritySource": "https://game.gtimg.cn/images/lgamem/act/lrlib/js/skins/skins.js",
+      "legacy": false,
+      "availability": "Upcoming",
+      "distribution": null,
+      "regionAvailability": "unspecified",
+      "chromas": [],
+      "chromaCoverage": "not-documented",
+      "skinLineIds": [
+        "Astronauts"
+      ],
+      "sources": [
+        "wiki",
+        "official",
+        "tencent"
+      ],
+      "sourceLinks": [
+        {
+          "label": "Wiki",
+          "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=Module%3ASkinDataWR%2Fdata&oldid=4098647"
+        },
+        {
+          "label": "Wild Rift",
+          "url": "https://wildrift.leagueoflegends.com/en-us/champions/jhin/"
+        },
+        {
+          "label": "中文名称 / CN",
+          "url": "https://game.gtimg.cn/images/lgamem/act/lrlib/js/skins/skins.js"
+        },
+        {
+          "label": "Wiki 原画",
+          "url": "https://wiki.leagueoflegends.com/en-us/File:Jhin_AstronautSkin_WR.jpg"
+        }
+      ],
+      "verificationReason": null
+    },
+    {
+      "id": "wr:10074:1",
+      "name": "Astronaut Maokai",
+      "nameZh": "宇航员 茂凯",
+      "aliases": [
+        "ASTRONAUT MAOKAI"
+      ],
+      "champion": "Maokai",
+      "championZh": "茂凯",
+      "championId": 10074,
+      "championAlias": "maokai",
+      "skinNumber": 1,
+      "wikiChampionId": 10074,
+      "wikiSkinId": 1,
+      "cnSkinId": "1007402",
+      "version": "7.3g",
+      "plannedVersion": null,
+      "status": "released",
+      "releaseDate": "2026-12-04",
+      "reportedReleaseDate": null,
+      "patchEvidence": {
+        "version": "7.3g",
+        "kind": "inferred",
+        "url": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-3g/",
+        "title": "Wild Rift Patch Notes 7.3g",
+        "patchDate": "2026-11-25"
+      },
+      "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/ffcd56ed12a923c358b79eddefb2847d5e84dac7-1280x720.jpg?accountingTag=WR",
+      "imageFallback": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Maokai_1.jpg",
+      "art": {
+        "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/ffcd56ed12a923c358b79eddefb2847d5e84dac7-1280x720.jpg?accountingTag=WR",
+        "loading": "https://wiki.leagueoflegends.com/en-us/images/Maokai_AstronautLoading_WR.png?fa790",
+        "tile": "https://wiki.leagueoflegends.com/en-us/images/Maokai_AstronautSquare_WR.png?28a28",
+        "centered": "https://wiki.leagueoflegends.com/en-us/images/Maokai_AstronautSkin_WR.jpg?f1ef9"
+      },
+      "artFallback": {
+        "uncentered": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Maokai_1.jpg",
+        "loading": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1007402.png"
+      },
+      "artPending": false,
+      "artSource": "Wild Rift official",
+      "rarity": "Epic",
+      "rarityRegion": "cn",
+      "raritySource": "https://game.gtimg.cn/images/lgamem/act/lrlib/js/skins/skins.js",
+      "legacy": false,
+      "availability": "Upcoming",
+      "distribution": null,
+      "regionAvailability": "unspecified",
+      "chromas": [],
+      "chromaCoverage": "not-documented",
+      "skinLineIds": [
+        "Astronauts"
+      ],
+      "sources": [
+        "wiki",
+        "official",
+        "tencent"
+      ],
+      "sourceLinks": [
+        {
+          "label": "Wiki",
+          "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=Module%3ASkinDataWR%2Fdata&oldid=4098647"
+        },
+        {
+          "label": "Wild Rift",
+          "url": "https://wildrift.leagueoflegends.com/en-us/champions/maokai/"
+        },
+        {
+          "label": "中文名称 / CN",
+          "url": "https://game.gtimg.cn/images/lgamem/act/lrlib/js/skins/skins.js"
+        },
+        {
+          "label": "Wiki 原画",
+          "url": "https://wiki.leagueoflegends.com/en-us/File:Maokai_AstronautSkin_WR.jpg"
+        }
+      ],
+      "verificationReason": null
+    },
+    {
+      "id": "wr:10046:9",
+      "name": "Astronaut Teemo",
+      "nameZh": "宇航员 提莫",
+      "aliases": [
+        "ASTRONAUT TEEMO"
+      ],
+      "champion": "Teemo",
+      "championZh": "提莫",
+      "championId": 10046,
+      "championAlias": "teemo",
+      "skinNumber": 9,
+      "wikiChampionId": 10046,
+      "wikiSkinId": 9,
+      "cnSkinId": "1004610",
+      "version": "7.3g",
+      "plannedVersion": null,
+      "status": "released",
+      "releaseDate": "2026-12-04",
+      "reportedReleaseDate": null,
+      "patchEvidence": {
+        "version": "7.3g",
+        "kind": "inferred",
+        "url": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-3g/",
+        "title": "Wild Rift Patch Notes 7.3g",
+        "patchDate": "2026-11-25"
+      },
+      "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/73a68f4978a30db5eabb8b9c3ced77d2c286945d-1280x720.jpg?accountingTag=WR",
+      "imageFallback": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Teemo_9.jpg",
+      "art": {
+        "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/73a68f4978a30db5eabb8b9c3ced77d2c286945d-1280x720.jpg?accountingTag=WR",
+        "loading": "https://wiki.leagueoflegends.com/en-us/images/Teemo_AstronautLoading_WR.png?12704",
+        "tile": "https://wiki.leagueoflegends.com/en-us/images/Teemo_AstronautSquare_WR.png?04923",
+        "centered": "https://wiki.leagueoflegends.com/en-us/images/Teemo_AstronautSkin_WR.png?0ec03"
+      },
+      "artFallback": {
+        "uncentered": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Teemo_9.jpg",
+        "loading": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1004610.png"
+      },
+      "artPending": false,
+      "artSource": "Wild Rift official",
+      "rarity": "Legendary",
+      "rarityRegion": "cn",
+      "raritySource": "https://game.gtimg.cn/images/lgamem/act/lrlib/js/skins/skins.js",
+      "legacy": false,
+      "availability": "Upcoming",
+      "distribution": null,
+      "regionAvailability": "unspecified",
+      "chromas": [],
+      "chromaCoverage": "not-documented",
+      "skinLineIds": [
+        "Astronauts"
+      ],
+      "sources": [
+        "wiki",
+        "official",
+        "tencent"
+      ],
+      "sourceLinks": [
+        {
+          "label": "Wiki",
+          "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=Module%3ASkinDataWR%2Fdata&oldid=4098647"
+        },
+        {
+          "label": "Wild Rift",
+          "url": "https://wildrift.leagueoflegends.com/en-us/champions/teemo/"
+        },
+        {
+          "label": "中文名称 / CN",
+          "url": "https://game.gtimg.cn/images/lgamem/act/lrlib/js/skins/skins.js"
+        },
+        {
+          "label": "Wiki 原画",
+          "url": "https://wiki.leagueoflegends.com/en-us/File:Teemo_AstronautSkin_WR.png"
+        }
+      ],
+      "verificationReason": null
+    },
+    {
+      "id": "wr:10141:7",
+      "name": "Astronaut Vex",
+      "nameZh": "宇航员 薇古丝",
+      "aliases": [
+        "ASTRONAUT VEX"
+      ],
+      "champion": "Vex",
+      "championZh": "薇古丝",
+      "championId": 10141,
+      "championAlias": "vex",
+      "skinNumber": 7,
+      "wikiChampionId": 10141,
+      "wikiSkinId": 7,
+      "cnSkinId": "1014108",
+      "version": "7.3g",
+      "plannedVersion": null,
+      "status": "released",
+      "releaseDate": "2026-12-04",
+      "reportedReleaseDate": null,
+      "patchEvidence": {
+        "version": "7.3g",
+        "kind": "inferred",
+        "url": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-3g/",
+        "title": "Wild Rift Patch Notes 7.3g",
+        "patchDate": "2026-11-25"
+      },
+      "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/70a11430b870c0e0b21507297e082925ce74388c-1280x720.jpg?accountingTag=WR",
+      "imageFallback": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Vex_7.jpg",
+      "art": {
+        "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/70a11430b870c0e0b21507297e082925ce74388c-1280x720.jpg?accountingTag=WR",
+        "loading": "https://wiki.leagueoflegends.com/en-us/images/Vex_AstronautLoading_WR.png?91189",
+        "tile": "https://wiki.leagueoflegends.com/en-us/images/Vex_AstronautSquare_WR.png?ca064",
+        "centered": "https://wiki.leagueoflegends.com/en-us/images/Vex_AstronautSkin_WR.jpg?1c76e"
+      },
+      "artFallback": {
+        "uncentered": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Vex_7.jpg",
+        "loading": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1014108.jpg"
+      },
+      "artPending": false,
+      "artSource": "Wild Rift official",
+      "rarity": "Epic",
+      "rarityRegion": "cn",
+      "raritySource": "https://game.gtimg.cn/images/lgamem/act/lrlib/js/skins/skins.js",
+      "legacy": false,
+      "availability": "Upcoming",
+      "distribution": null,
+      "regionAvailability": "unspecified",
+      "chromas": [],
+      "chromaCoverage": "not-documented",
+      "skinLineIds": [
+        "Astronauts"
+      ],
+      "sources": [
+        "wiki",
+        "official",
+        "tencent"
+      ],
+      "sourceLinks": [
+        {
+          "label": "Wiki",
+          "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=Module%3ASkinDataWR%2Fdata&oldid=4098647"
+        },
+        {
+          "label": "Wild Rift",
+          "url": "https://wildrift.leagueoflegends.com/en-us/champions/vex/"
+        },
+        {
+          "label": "中文名称 / CN",
+          "url": "https://game.gtimg.cn/images/lgamem/act/lrlib/js/skins/skins.js"
+        },
+        {
+          "label": "Wiki 原画",
+          "url": "https://wiki.leagueoflegends.com/en-us/File:Vex_AstronautSkin_WR.jpg"
+        }
+      ],
+      "verificationReason": null
+    },
+    {
+      "id": "wr:10145:2",
+      "name": "Elderwood Rek'Sai",
+      "nameZh": "永恒之森 雷克塞",
+      "aliases": [
+        "ELDERWOOD REK'SAI"
+      ],
+      "champion": "Rek'Sai",
+      "championZh": "雷克塞",
+      "championId": 10145,
+      "championAlias": "reksai",
+      "skinNumber": 2,
+      "wikiChampionId": 10145,
+      "wikiSkinId": 2,
+      "cnSkinId": "1014503",
+      "version": "7.3g",
+      "plannedVersion": null,
+      "status": "released",
+      "releaseDate": "2026-12-04",
+      "reportedReleaseDate": null,
+      "patchEvidence": {
+        "version": "7.3g",
+        "kind": "inferred",
+        "url": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-3g/",
+        "title": "Wild Rift Patch Notes 7.3g",
+        "patchDate": "2026-11-25"
+      },
+      "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/93a8e0210c0bb78eb15068b97d32dc9247096623-1280x720.jpg?accountingTag=WR",
+      "imageFallback": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Reksai_2.jpg",
+      "art": {
+        "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/93a8e0210c0bb78eb15068b97d32dc9247096623-1280x720.jpg?accountingTag=WR",
+        "loading": "https://wiki.leagueoflegends.com/en-us/images/Rek%27Sai_ElderwoodLoading_WR.png?553fd",
+        "tile": "https://wiki.leagueoflegends.com/en-us/images/Rek%27Sai_ElderwoodSquare_WR.png?ecfa2",
+        "centered": "https://wiki.leagueoflegends.com/en-us/images/Rek%27Sai_ElderwoodSkin_WR.jpg?90685"
+      },
+      "artFallback": {
+        "uncentered": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Reksai_2.jpg",
+        "loading": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1014503.png"
+      },
+      "artPending": false,
+      "artSource": "Wild Rift official",
+      "rarity": "Epic",
+      "rarityRegion": "cn",
+      "raritySource": "https://game.gtimg.cn/images/lgamem/act/lrlib/js/skins/skins.js",
+      "legacy": false,
+      "availability": "Upcoming",
+      "distribution": null,
+      "regionAvailability": "unspecified",
+      "chromas": [],
+      "chromaCoverage": "not-documented",
+      "skinLineIds": [
+        "Elderwood"
+      ],
+      "sources": [
+        "wiki",
+        "official",
+        "tencent"
+      ],
+      "sourceLinks": [
+        {
+          "label": "Wiki",
+          "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=Module%3ASkinDataWR%2Fdata&oldid=4098647"
+        },
+        {
+          "label": "Wild Rift",
+          "url": "https://wildrift.leagueoflegends.com/en-us/champions/reksai/"
+        },
+        {
+          "label": "中文名称 / CN",
+          "url": "https://game.gtimg.cn/images/lgamem/act/lrlib/js/skins/skins.js"
+        },
+        {
+          "label": "Wiki 原画",
+          "url": "https://wiki.leagueoflegends.com/en-us/File:Rek%27Sai_ElderwoodSkin_WR.jpg"
+        }
+      ],
+      "verificationReason": null
+    },
+    {
+      "id": "wr:10138:2",
+      "name": "Reindeer Smolder",
+      "nameZh": "圣诞驯鹿 斯莫德",
+      "aliases": [
+        "REINDEER SMOLDER"
+      ],
+      "champion": "Smolder",
+      "championZh": "斯莫德",
+      "championId": 10138,
+      "championAlias": "smolder",
+      "skinNumber": 2,
+      "wikiChampionId": 10138,
+      "wikiSkinId": 2,
+      "cnSkinId": "1013803",
+      "version": "7.3g",
+      "plannedVersion": null,
+      "status": "released",
+      "releaseDate": "2026-12-03",
+      "reportedReleaseDate": "2026-09-22",
+      "patchEvidence": {
+        "version": "7.3g",
+        "kind": "inferred",
+        "url": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-3g/",
+        "title": "Wild Rift Patch Notes 7.3g",
+        "patchDate": "2026-11-25"
+      },
+      "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/a74f6f10ccce08a834bb14bba2125d545a6ea84e-1280x720.jpg?accountingTag=WR",
+      "imageFallback": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Smolder_2.jpg",
+      "art": {
+        "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/a74f6f10ccce08a834bb14bba2125d545a6ea84e-1280x720.jpg?accountingTag=WR",
+        "loading": "https://wiki.leagueoflegends.com/en-us/images/Smolder_ReindeerLoading_WR.png?b96e4",
+        "tile": "https://wiki.leagueoflegends.com/en-us/images/Smolder_ReindeerSquare_WR.png?bbb04",
+        "centered": "https://wiki.leagueoflegends.com/en-us/images/Smolder_ReindeerSkin_WR.jpg?db0c3"
+      },
+      "artFallback": {
+        "uncentered": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Smolder_2.jpg",
+        "loading": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1013803.png"
+      },
+      "artPending": false,
+      "artSource": "Wild Rift official",
+      "rarity": "Epic",
+      "rarityRegion": "cn",
+      "raritySource": "https://game.gtimg.cn/images/lgamem/act/lrlib/js/skins/skins.js",
+      "legacy": false,
+      "availability": "Rare",
+      "distribution": "Mini Pass level 1",
+      "regionAvailability": "unspecified",
+      "chromas": [
+        {
+          "id": "wr:10138:2:chroma:pink",
+          "name": "Pink",
+          "nameZh": "粉色",
+          "colors": [
+            "#e681b8"
+          ],
+          "image": "https://wiki.leagueoflegends.com/en-us/images/Smolder_Reindeer_%28Pink%29_WR.png?1dfa9",
+          "sourceUrl": "https://wiki.leagueoflegends.com/en-us/File:Smolder_Reindeer_(Pink)_WR.png",
+          "availability": "Loot",
+          "distribution": "Mini Pass"
+        }
+      ],
+      "chromaCoverage": "documented",
+      "skinLineIds": [
+        "Snowdown Showdown"
+      ],
+      "sources": [
+        "wiki",
+        "official",
+        "tencent"
+      ],
+      "sourceLinks": [
+        {
+          "label": "Wiki",
+          "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=Module%3ASkinDataWR%2Fdata&oldid=4098647"
+        },
+        {
+          "label": "Wild Rift",
+          "url": "https://wildrift.leagueoflegends.com/en-us/champions/smolder/"
+        },
+        {
+          "label": "中文名称 / CN",
+          "url": "https://game.gtimg.cn/images/lgamem/act/lrlib/js/skins/skins.js"
+        },
+        {
+          "label": "Wiki 原画",
+          "url": "https://wiki.leagueoflegends.com/en-us/File:Smolder_ReindeerSkin_WR.jpg"
+        }
+      ],
+      "releaseDateSource": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-3/",
+      "verificationReason": null
     },
     {
       "id": "wr:10144:5",
@@ -8801,8 +9001,8 @@
       "patchEvidence": {
         "version": "7.2",
         "kind": "inferred",
-        "url": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-2/",
-        "title": "Wild Rift Patch Notes 7.2",
+        "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=WR%3AV7.2&oldid=4099229",
+        "title": "WR:V7.2",
         "patchDate": "2026-07-08"
       },
       "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/c1eb24ab30c6327950140c1b5bc9a1a6e2ac9b80-1280x720.jpg?accountingTag=WR",
@@ -8892,8 +9092,8 @@
       "patchEvidence": {
         "version": "7.2",
         "kind": "inferred",
-        "url": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-2/",
-        "title": "Wild Rift Patch Notes 7.2",
+        "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=WR%3AV7.2&oldid=4099229",
+        "title": "WR:V7.2",
         "patchDate": "2026-07-08"
       },
       "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/77f818d55fd1bce7487179eec647abb3342bee3e-1280x720.jpg?accountingTag=WR",
@@ -8969,7 +9169,7 @@
       "reportedReleaseDate": null,
       "patchEvidence": {
         "version": "7.2",
-        "date": null,
+        "date": "2026-07-08",
         "announcementDate": "2026-07-08",
         "url": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-2/",
         "title": "Wild Rift Patch Notes 7.2",
@@ -9076,8 +9276,8 @@
       "patchEvidence": {
         "version": "7.2",
         "kind": "inferred",
-        "url": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-2/",
-        "title": "Wild Rift Patch Notes 7.2",
+        "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=WR%3AV7.2&oldid=4099229",
+        "title": "WR:V7.2",
         "patchDate": "2026-07-08"
       },
       "image": "https://wiki.leagueoflegends.com/en-us/images/Galio_LumigraphGardenPartySkin_WR.png?b3de4",
@@ -9140,8 +9340,8 @@
       "patchEvidence": {
         "version": "7.2",
         "kind": "inferred",
-        "url": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-2/",
-        "title": "Wild Rift Patch Notes 7.2",
+        "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=WR%3AV7.2&oldid=4099229",
+        "title": "WR:V7.2",
         "patchDate": "2026-07-08"
       },
       "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/896caf3a676f87a8f3d30f09404370460a91593b-1280x720.jpg?accountingTag=WR",
@@ -9228,10 +9428,12 @@
       "reportedReleaseDate": null,
       "patchEvidence": {
         "version": "7.2",
-        "kind": "inferred",
-        "url": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-2/",
-        "title": "Wild Rift Patch Notes 7.2",
-        "patchDate": "2026-07-08"
+        "date": "2026-07-08",
+        "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=WR%3AV7.2&oldid=4099229",
+        "revision": 4099229,
+        "title": "WR:V7.2",
+        "kind": "wiki",
+        "announcementDate": "2026-07-08"
       },
       "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/770a67d61b632b635f6133647ac0275495021486-1280x720.jpg?accountingTag=WR",
       "imageFallback": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Vladimir_6.jpg",
@@ -9307,8 +9509,8 @@
       "patchEvidence": {
         "version": "7.2",
         "kind": "inferred",
-        "url": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-2/",
-        "title": "Wild Rift Patch Notes 7.2",
+        "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=WR%3AV7.2&oldid=4099229",
+        "title": "WR:V7.2",
         "patchDate": "2026-07-08"
       },
       "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/1c29b337b9ac289046fecf694cd71fb5292a81d5-1280x720.jpg?accountingTag=WR",
@@ -9469,10 +9671,12 @@
       "reportedReleaseDate": null,
       "patchEvidence": {
         "version": "7.2",
-        "kind": "inferred",
-        "url": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-2/",
-        "title": "Wild Rift Patch Notes 7.2",
-        "patchDate": "2026-07-08"
+        "date": "2026-07-08",
+        "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=WR%3AV7.2&oldid=4099229",
+        "revision": 4099229,
+        "title": "WR:V7.2",
+        "kind": "wiki",
+        "announcementDate": "2026-07-08"
       },
       "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/68739d70cc3e88e686f072dd3c0aa3fda3e1a3a1-1280x720.jpg?accountingTag=WR",
       "imageFallback": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Ezreal_17.jpg",
@@ -9652,10 +9856,12 @@
       "reportedReleaseDate": null,
       "patchEvidence": {
         "version": "7.2",
-        "kind": "inferred",
-        "url": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-2/",
-        "title": "Wild Rift Patch Notes 7.2",
-        "patchDate": "2026-07-08"
+        "date": "2026-07-08",
+        "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=WR%3AV7.2&oldid=4099229",
+        "revision": 4099229,
+        "title": "WR:V7.2",
+        "kind": "wiki",
+        "announcementDate": "2026-07-08"
       },
       "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/376ad42bc5f2dcf74acecd80b39900c98c557411-1280x720.jpg?accountingTag=WR",
       "imageFallback": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Ashe_17.jpg",
@@ -9730,10 +9936,12 @@
       "reportedReleaseDate": null,
       "patchEvidence": {
         "version": "7.2",
-        "kind": "inferred",
-        "url": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-2/",
-        "title": "Wild Rift Patch Notes 7.2",
-        "patchDate": "2026-07-08"
+        "date": "2026-07-08",
+        "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=WR%3AV7.2&oldid=4099229",
+        "revision": 4099229,
+        "title": "WR:V7.2",
+        "kind": "wiki",
+        "announcementDate": "2026-07-08"
       },
       "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/2c9d76f15c8d6fb3eb5279a6c76e842f0b21c894-1280x720.jpg?accountingTag=WR",
       "imageFallback": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Nocturne_2.jpg",
@@ -9857,10 +10065,12 @@
       "reportedReleaseDate": null,
       "patchEvidence": {
         "version": "7.2",
-        "kind": "inferred",
-        "url": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-2/",
-        "title": "Wild Rift Patch Notes 7.2",
-        "patchDate": "2026-07-08"
+        "date": "2026-07-08",
+        "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=WR%3AV7.2&oldid=4099229",
+        "revision": 4099229,
+        "title": "WR:V7.2",
+        "kind": "wiki",
+        "announcementDate": "2026-07-08"
       },
       "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/7477b75b77a1277768b841fc226890b0ddb75ac0-1280x720.jpg?accountingTag=WR",
       "imageFallback": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Poppy_5.jpg",
@@ -9935,10 +10145,12 @@
       "reportedReleaseDate": null,
       "patchEvidence": {
         "version": "7.2",
-        "kind": "inferred",
-        "url": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-2/",
-        "title": "Wild Rift Patch Notes 7.2",
-        "patchDate": "2026-07-08"
+        "date": "2026-07-08",
+        "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=WR%3AV7.2&oldid=4099229",
+        "revision": 4099229,
+        "title": "WR:V7.2",
+        "kind": "wiki",
+        "announcementDate": "2026-07-08"
       },
       "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/5e8e8d8742589f9103d226c33b84a64acf63c04a-1280x720.jpg?accountingTag=WR",
       "imageFallback": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Yunara_1.jpg",
@@ -17090,7 +17302,9 @@
       "id": "wr:10060:7",
       "name": "Ocean Corki",
       "nameZh": "渔趣远航 库奇",
-      "aliases": [],
+      "aliases": [
+        "OCEAN CORKI"
+      ],
       "champion": "Corki",
       "championZh": "库奇",
       "championId": 10060,
@@ -17111,19 +17325,20 @@
         "title": "WR:V6.3f",
         "patchDate": "2025-12-17"
       },
-      "image": "https://wiki.leagueoflegends.com/en-us/images/Corki_OceanSkin_WR.jpg?60479",
-      "imageFallback": null,
+      "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/3e83bb5c7a851ea851f7dbc09b48962a97915be9-1280x720.jpg?accountingTag=WR",
+      "imageFallback": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Corki_7.jpg",
       "art": {
-        "uncentered": "https://wiki.leagueoflegends.com/en-us/images/Corki_OceanSkin_WR.jpg?60479",
+        "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/3e83bb5c7a851ea851f7dbc09b48962a97915be9-1280x720.jpg?accountingTag=WR",
         "loading": "https://wiki.leagueoflegends.com/en-us/images/Corki_OceanLoading_WR.png?1b278",
-        "tile": "https://wiki.leagueoflegends.com/en-us/images/Corki_OceanSquare_WR.png?fafbf"
+        "tile": "https://wiki.leagueoflegends.com/en-us/images/Corki_OceanSquare_WR.png?fafbf",
+        "centered": "https://wiki.leagueoflegends.com/en-us/images/Corki_OceanSkin_WR.jpg?60479"
       },
       "artFallback": {
         "uncentered": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Corki_7.jpg",
         "loading": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1006008.png"
       },
       "artPending": false,
-      "artSource": "League Wiki (Wild Rift)",
+      "artSource": "Wild Rift official",
       "rarity": "Standard",
       "rarityRegion": "cn",
       "raritySource": "https://game.gtimg.cn/images/lgamem/act/lrlib/js/skins/skins.js",
@@ -17136,12 +17351,17 @@
       "skinLineIds": [],
       "sources": [
         "wiki",
+        "official",
         "tencent"
       ],
       "sourceLinks": [
         {
           "label": "Wiki",
           "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=Module%3ASkinDataWR%2Fdata&oldid=4098647"
+        },
+        {
+          "label": "Wild Rift",
+          "url": "https://wildrift.leagueoflegends.com/en-us/champions/corki/"
         },
         {
           "label": "中文名称 / CN",
@@ -88876,8 +89096,8 @@
     },
     "championIndex": "https://wildrift.leagueoflegends.com/en-us/champions/",
     "localization": "https://game.gtimg.cn/images/lgamem/act/lrlib/js/skins/skins.js",
-    "cnFileTime": "2026-11-25 10:51:46",
-    "patchPages": 134,
+    "cnFileTime": "2026-12-03 16:47:53",
+    "patchPages": 135,
     "officialPatchPages": 152
   },
   "diagnostics": {
@@ -88936,15 +89156,8 @@
       }
     ],
     "missingArtwork": [
-      "wr:wiki:aatrox:iconoclast",
-      "wr:wiki:ekko:christmaself",
       "wr:wiki:lillia:prestigewinterblessed",
-      "wr:wiki:rell:gingerbreadknight",
-      "wr:wiki:vayne:iconoclast",
-      "wr:wiki:warwick:darkiconoclast",
-      "wr:wiki:warwick:lighticonoclast",
-      "wr:wiki:xinzhao:prestigeselectdawnbringer",
-      "wr:wiki:zoe:christmassweetheart"
+      "wr:wiki:xinzhao:prestigeselectdawnbringer"
     ],
     "patchDateConflicts": [
       {

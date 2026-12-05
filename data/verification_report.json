@@ -2767,7 +2767,7 @@
       ]
     }
   ],
-  "inferredTotal": 149,
+  "inferredTotal": 150,
   "inferred": [
     {
       "id": "wr:10038:14",
@@ -2914,15 +2914,6 @@
       "reason": "missing-patch-record"
     },
     {
-      "id": "wr:10079:17",
-      "name": "Weather Entity Ashe",
-      "nameZh": "天棱星河 艾希",
-      "releaseDate": "2026-07-09",
-      "version": "7.2",
-      "patchStart": "2026-07-08",
-      "reason": "missing-patch-record"
-    },
-    {
       "id": "wr:10119:1",
       "name": "Zombie Brand",
       "nameZh": "丧尸 布兰德",
@@ -2983,6 +2974,15 @@
       "releaseDate": "2025-12-25",
       "version": "6.3f",
       "patchStart": "2025-12-17",
+      "reason": "missing-patch-record"
+    },
+    {
+      "id": "wr:10060:5",
+      "name": "Astronaut Corki",
+      "nameZh": "宇航员 库奇",
+      "releaseDate": "2026-12-04",
+      "version": "7.3g",
+      "patchStart": "2026-11-25",
       "reason": "missing-patch-record"
     },
     {
@@ -3055,15 +3055,6 @@
       "releaseDate": "2026-11-04",
       "version": "7.3e",
       "patchStart": "2026-11-04",
-      "reason": "missing-patch-record"
-    },
-    {
-      "id": "wr:10098:17",
-      "name": "Striker Ezreal",
-      "nameZh": "足球先生 伊泽瑞尔",
-      "releaseDate": "2026-07-09",
-      "version": "7.2",
-      "patchStart": "2026-07-08",
       "reason": "missing-patch-record"
     },
     {
@@ -3254,6 +3245,15 @@
       "version": "7.1a",
       "patchStart": "2026-04-10",
       "reason": "announcement-only"
+    },
+    {
+      "id": "wr:10022:13",
+      "name": "Astronaut Jhin",
+      "nameZh": "宇航员 烬",
+      "releaseDate": "2026-12-04",
+      "version": "7.3g",
+      "patchStart": "2026-11-25",
+      "reason": "missing-patch-record"
     },
     {
       "id": "wr:10018:15",
@@ -3454,6 +3454,15 @@
       "reason": "missing-patch-record"
     },
     {
+      "id": "wr:10074:1",
+      "name": "Astronaut Maokai",
+      "nameZh": "宇航员 茂凯",
+      "releaseDate": "2026-12-04",
+      "version": "7.3g",
+      "patchStart": "2026-11-25",
+      "reason": "missing-patch-record"
+    },
+    {
       "id": "wr:10070:3",
       "name": "Snow Man Yi",
       "nameZh": "持胡萝卜的雪人 易",
@@ -3589,15 +3598,6 @@
       "reason": "missing-patch-record"
     },
     {
-      "id": "wr:10151:2",
-      "name": "Weather Entity Nocturne",
-      "nameZh": "天棱磁魇 魔腾",
-      "releaseDate": "2026-07-09",
-      "version": "7.2",
-      "patchStart": "2026-07-08",
-      "reason": "missing-patch-record"
-    },
-    {
       "id": "wr:10008:3",
       "name": "Zombie Nunu & Willump",
       "nameZh": "丧尸 努努和威朗普",
@@ -3661,21 +3661,21 @@
       "reason": "missing-patch-record"
     },
     {
-      "id": "wr:10076:5",
-      "name": "Weather Entity Poppy",
-      "nameZh": "天棱晴雨 波比",
-      "releaseDate": "2026-07-09",
-      "version": "7.2",
-      "patchStart": "2026-07-08",
-      "reason": "missing-patch-record"
-    },
-    {
       "id": "wr:10124:10",
       "name": "PROJECT: Pyke Exquisite Edition",
       "nameZh": "碎渊猎手 派克",
       "releaseDate": "2026-09-04",
       "version": "7.2d",
       "patchStart": "2026-08-26",
+      "reason": "missing-patch-record"
+    },
+    {
+      "id": "wr:10145:2",
+      "name": "Elderwood Rek'Sai",
+      "nameZh": "永恒之森 雷克塞",
+      "releaseDate": "2026-12-04",
+      "version": "7.3g",
+      "patchStart": "2026-11-25",
       "reason": "missing-patch-record"
     },
     {
@@ -3760,6 +3760,15 @@
       "reason": "missing-patch-record"
     },
     {
+      "id": "wr:10138:2",
+      "name": "Reindeer Smolder",
+      "nameZh": "圣诞驯鹿 斯莫德",
+      "releaseDate": "2026-12-03",
+      "version": "7.3g",
+      "patchStart": "2026-11-25",
+      "reason": "announcement-only"
+    },
+    {
       "id": "wr:10047:12",
       "name": "Prestige Crystal Rose Sona",
       "nameZh": "至臻 水晶玫瑰 娑娜",
@@ -3820,6 +3829,15 @@
       "releaseDate": "2026-02-27",
       "version": "7.0c",
       "patchStart": "2026-02-11",
+      "reason": "missing-patch-record"
+    },
+    {
+      "id": "wr:10046:9",
+      "name": "Astronaut Teemo",
+      "nameZh": "宇航员 提莫",
+      "releaseDate": "2026-12-04",
+      "version": "7.3g",
+      "patchStart": "2026-11-25",
       "reason": "missing-patch-record"
     },
     {
@@ -3967,6 +3985,15 @@
       "reason": "announcement-only"
     },
     {
+      "id": "wr:10141:7",
+      "name": "Astronaut Vex",
+      "nameZh": "宇航员 薇古丝",
+      "releaseDate": "2026-12-04",
+      "version": "7.3g",
+      "patchStart": "2026-11-25",
+      "reason": "missing-patch-record"
+    },
+    {
       "id": "wr:10050:6",
       "name": "Officer Vi",
       "nameZh": "女警官 蔚",
@@ -3991,15 +4018,6 @@
       "releaseDate": "2026-11-11",
       "version": "7.3f",
       "patchStart": "2026-11-11",
-      "reason": "missing-patch-record"
-    },
-    {
-      "id": "wr:10090:6",
-      "name": "Prestige Weather Entity Vladimir",
-      "nameZh": "至臻 天棱寒雨 弗拉基米尔",
-      "releaseDate": "2026-07-09",
-      "version": "7.2",
-      "patchStart": "2026-07-08",
       "reason": "missing-patch-record"
     },
     {
@@ -4072,15 +4090,6 @@
       "releaseDate": "2026-10-16",
       "version": "7.3b",
       "patchStart": "2026-10-14",
-      "reason": "missing-patch-record"
-    },
-    {
-      "id": "wr:10148:1",
-      "name": "Weather Entity Yunara",
-      "nameZh": "天棱闪弹 芸阿娜",
-      "releaseDate": "2026-07-09",
-      "version": "7.2",
-      "patchStart": "2026-07-08",
       "reason": "missing-patch-record"
     },
     {
