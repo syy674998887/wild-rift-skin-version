@@ -2767,7 +2767,7 @@
       ]
     }
   ],
-  "inferredTotal": 150,
+  "inferredTotal": 152,
   "inferred": [
     {
       "id": "wr:10038:14",
@@ -2839,6 +2839,15 @@
       "releaseDate": "2022-11-13",
       "version": "3.4c",
       "patchStart": "2022-11-02",
+      "reason": "missing-patch-record"
+    },
+    {
+      "id": "wr:10081:10",
+      "name": "Little Midnight Overlord Alistar",
+      "nameZh": "午夜酋长 小利斯塔 阿利斯塔",
+      "releaseDate": "2026-12-11",
+      "version": "7.3h",
+      "patchStart": "2026-12-09",
       "reason": "missing-patch-record"
     },
     {
@@ -3181,6 +3190,15 @@
       "releaseDate": "2026-02-04",
       "version": "7.0b",
       "patchStart": "2026-02-03",
+      "reason": "missing-patch-record"
+    },
+    {
+      "id": "wr:10127:5",
+      "name": "Mr. Snoozledinger",
+      "nameZh": "晨间迷糊 黑默丁格",
+      "releaseDate": "2026-12-11",
+      "version": "7.3h",
+      "patchStart": "2026-12-09",
       "reason": "missing-patch-record"
     },
     {

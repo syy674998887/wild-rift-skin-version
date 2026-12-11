@@ -2,13 +2,19 @@
   "schemaVersion": 1,
   "game": "wild-rift",
   "region": "international",
-  "dataUpdatedAt": "2026-12-10T07:08:11.325Z",
-  "totalSkins": 941,
+  "dataUpdatedAt": "2026-12-11T08:41:37.450Z",
+  "totalSkins": 943,
   "totalChampions": 146,
   "verifiedSkins": 695,
-  "inferredSkins": 150,
+  "inferredSkins": 152,
   "unverifiedSkins": 96,
   "versions": [
+    {
+      "version": "7.3h",
+      "count": 2,
+      "releaseDate": null,
+      "announcementDate": "2026-12-09"
+    },
     {
       "version": "7.3g",
       "count": 7,
@@ -823,7 +829,7 @@
   "upcoming": [
     {
       "version": "upcoming",
-      "count": 29
+      "count": 27
     }
   ],
   "regionalSkins": 6,
@@ -2291,70 +2297,6 @@
       "verificationReason": "upcoming"
     },
     {
-      "id": "wr:10081:10",
-      "name": "Little Midnight Overlord Alistar",
-      "nameZh": "Little Midnight Overlord Alistar",
-      "aliases": [
-        "LITTLE MIDNIGHT OVERLORD ALISTAR"
-      ],
-      "champion": "Alistar",
-      "championZh": "阿利斯塔",
-      "championId": 10081,
-      "championAlias": "alistar",
-      "skinNumber": 10,
-      "wikiChampionId": 10081,
-      "wikiSkinId": 10,
-      "cnSkinId": null,
-      "version": "upcoming",
-      "plannedVersion": null,
-      "status": "upcoming",
-      "releaseDate": "2026-12-11",
-      "reportedReleaseDate": null,
-      "patchEvidence": null,
-      "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/8c96b266481f81651d5a707ab4b3344267ed8549-1280x720.jpg?accountingTag=WR",
-      "imageFallback": null,
-      "art": {
-        "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/8c96b266481f81651d5a707ab4b3344267ed8549-1280x720.jpg?accountingTag=WR",
-        "loading": "https://wiki.leagueoflegends.com/en-us/images/Alistar_LittleMidnightOverlordLoading_WR.png?e3d3a",
-        "tile": "https://wiki.leagueoflegends.com/en-us/images/Alistar_LittleMidnightOverlordSquare_WR.png?509c8",
-        "centered": "https://wiki.leagueoflegends.com/en-us/images/Alistar_LittleMidnightOverlordSkin_WR.jpg?11adc"
-      },
-      "artFallback": {},
-      "artPending": false,
-      "artSource": "Wild Rift official",
-      "rarity": null,
-      "rarityRegion": null,
-      "raritySource": null,
-      "legacy": false,
-      "availability": "Available",
-      "distribution": null,
-      "regionAvailability": "unspecified",
-      "chromas": [],
-      "chromaCoverage": "not-documented",
-      "skinLineIds": [
-        "Trick-or-Treat"
-      ],
-      "sources": [
-        "wiki",
-        "official"
-      ],
-      "sourceLinks": [
-        {
-          "label": "Wiki",
-          "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=Module%3ASkinDataWR%2Fdata&oldid=4100703"
-        },
-        {
-          "label": "Wild Rift",
-          "url": "https://wildrift.leagueoflegends.com/en-us/champions/alistar/"
-        },
-        {
-          "label": "Wiki 原画",
-          "url": "https://wiki.leagueoflegends.com/en-us/File:Alistar_LittleMidnightOverlordSkin_WR.jpg"
-        }
-      ],
-      "verificationReason": "upcoming"
-    },
-    {
       "id": "wr:wiki:caitlyn:lumigraphpoolparty",
       "name": "Lumigraph Pool Party Caitlyn",
       "nameZh": "Lumigraph Pool Party Caitlyn",
@@ -2566,76 +2508,6 @@
         {
           "label": "Wiki",
           "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=Module%3ASkinDataWR%2Fdata&oldid=4100703"
-        }
-      ],
-      "verificationReason": "upcoming"
-    },
-    {
-      "id": "wr:10127:5",
-      "name": "Mr. Snoozledinger",
-      "nameZh": "晨间迷糊 黑默丁格",
-      "aliases": [
-        "MR. SNOOZLEDINGER"
-      ],
-      "champion": "Heimerdinger",
-      "championZh": "黑默丁格",
-      "championId": 10127,
-      "championAlias": "heimerdinger",
-      "skinNumber": 5,
-      "wikiChampionId": 10127,
-      "wikiSkinId": 5,
-      "cnSkinId": "1012706",
-      "version": "upcoming",
-      "plannedVersion": null,
-      "status": "upcoming",
-      "releaseDate": "2026-12-11",
-      "reportedReleaseDate": null,
-      "patchEvidence": null,
-      "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/453f9371ba27d3af9e3c05cb605ff768f2d1f015-1280x720.jpg?accountingTag=WR",
-      "imageFallback": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Heimerdinger_5.jpg",
-      "art": {
-        "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/453f9371ba27d3af9e3c05cb605ff768f2d1f015-1280x720.jpg?accountingTag=WR",
-        "loading": "https://wiki.leagueoflegends.com/en-us/images/Heimerdinger_Mr.SnoozledingerLoading_WR.png?82b8d",
-        "tile": "https://wiki.leagueoflegends.com/en-us/images/Heimerdinger_Mr.SnoozledingerSquare_WR.png?03438",
-        "centered": "https://wiki.leagueoflegends.com/en-us/images/Heimerdinger_Mr.SnoozledingerSkin_WR.jpg?78a7a"
-      },
-      "artFallback": {
-        "uncentered": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Heimerdinger_5.jpg",
-        "loading": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1012706.png"
-      },
-      "artPending": false,
-      "artSource": "Wild Rift official",
-      "rarity": "Epic",
-      "rarityRegion": "cn",
-      "raritySource": "https://game.gtimg.cn/images/lgamem/act/lrlib/js/skins/skins.js",
-      "legacy": false,
-      "availability": "Upcoming",
-      "distribution": null,
-      "regionAvailability": "unspecified",
-      "chromas": [],
-      "chromaCoverage": "not-documented",
-      "skinLineIds": [],
-      "sources": [
-        "wiki",
-        "official",
-        "tencent"
-      ],
-      "sourceLinks": [
-        {
-          "label": "Wiki",
-          "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=Module%3ASkinDataWR%2Fdata&oldid=4100703"
-        },
-        {
-          "label": "Wild Rift",
-          "url": "https://wildrift.leagueoflegends.com/en-us/champions/heimerdinger/"
-        },
-        {
-          "label": "中文名称 / CN",
-          "url": "https://game.gtimg.cn/images/lgamem/act/lrlib/js/skins/skins.js"
-        },
-        {
-          "label": "Wiki 原画",
-          "url": "https://wiki.leagueoflegends.com/en-us/File:Heimerdinger_Mr.SnoozledingerSkin_WR.jpg"
         }
       ],
       "verificationReason": "upcoming"
@@ -3651,6 +3523,160 @@
       "regionalCatalogDate": "2026-02-16",
       "catalogVersion": null,
       "verificationReason": "region-unconfirmed"
+    },
+    {
+      "id": "wr:10081:10",
+      "name": "Little Midnight Overlord Alistar",
+      "nameZh": "午夜酋长 小利斯塔 阿利斯塔",
+      "aliases": [
+        "LITTLE MIDNIGHT OVERLORD ALISTAR"
+      ],
+      "champion": "Alistar",
+      "championZh": "阿利斯塔",
+      "championId": 10081,
+      "championAlias": "alistar",
+      "skinNumber": 10,
+      "wikiChampionId": 10081,
+      "wikiSkinId": 10,
+      "cnSkinId": "1008111",
+      "version": "7.3h",
+      "plannedVersion": null,
+      "status": "released",
+      "releaseDate": "2026-12-11",
+      "reportedReleaseDate": null,
+      "patchEvidence": {
+        "version": "7.3h",
+        "kind": "inferred",
+        "url": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-3h/",
+        "title": "Wild Rift Patch Notes 7.3h",
+        "patchDate": "2026-12-09"
+      },
+      "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/8c96b266481f81651d5a707ab4b3344267ed8549-1280x720.jpg?accountingTag=WR",
+      "imageFallback": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Alistar_10.jpg",
+      "art": {
+        "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/8c96b266481f81651d5a707ab4b3344267ed8549-1280x720.jpg?accountingTag=WR",
+        "loading": "https://wiki.leagueoflegends.com/en-us/images/Alistar_LittleMidnightOverlordLoading_WR.png?e3d3a",
+        "tile": "https://wiki.leagueoflegends.com/en-us/images/Alistar_LittleMidnightOverlordSquare_WR.png?509c8",
+        "centered": "https://wiki.leagueoflegends.com/en-us/images/Alistar_LittleMidnightOverlordSkin_WR.jpg?11adc"
+      },
+      "artFallback": {
+        "uncentered": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Alistar_10.jpg",
+        "loading": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1008111.png"
+      },
+      "artPending": false,
+      "artSource": "Wild Rift official",
+      "rarity": "Epic",
+      "rarityRegion": "cn",
+      "raritySource": "https://game.gtimg.cn/images/lgamem/act/lrlib/js/skins/skins.js",
+      "legacy": false,
+      "availability": "Available",
+      "distribution": null,
+      "regionAvailability": "unspecified",
+      "chromas": [],
+      "chromaCoverage": "not-documented",
+      "skinLineIds": [
+        "Trick-or-Treat"
+      ],
+      "sources": [
+        "wiki",
+        "official",
+        "tencent"
+      ],
+      "sourceLinks": [
+        {
+          "label": "Wiki",
+          "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=Module%3ASkinDataWR%2Fdata&oldid=4100703"
+        },
+        {
+          "label": "Wild Rift",
+          "url": "https://wildrift.leagueoflegends.com/en-us/champions/alistar/"
+        },
+        {
+          "label": "中文名称 / CN",
+          "url": "https://game.gtimg.cn/images/lgamem/act/lrlib/js/skins/skins.js"
+        },
+        {
+          "label": "Wiki 原画",
+          "url": "https://wiki.leagueoflegends.com/en-us/File:Alistar_LittleMidnightOverlordSkin_WR.jpg"
+        }
+      ],
+      "verificationReason": null
+    },
+    {
+      "id": "wr:10127:5",
+      "name": "Mr. Snoozledinger",
+      "nameZh": "晨间迷糊 黑默丁格",
+      "aliases": [
+        "MR. SNOOZLEDINGER"
+      ],
+      "champion": "Heimerdinger",
+      "championZh": "黑默丁格",
+      "championId": 10127,
+      "championAlias": "heimerdinger",
+      "skinNumber": 5,
+      "wikiChampionId": 10127,
+      "wikiSkinId": 5,
+      "cnSkinId": "1012706",
+      "version": "7.3h",
+      "plannedVersion": null,
+      "status": "released",
+      "releaseDate": "2026-12-11",
+      "reportedReleaseDate": null,
+      "patchEvidence": {
+        "version": "7.3h",
+        "kind": "inferred",
+        "url": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-3h/",
+        "title": "Wild Rift Patch Notes 7.3h",
+        "patchDate": "2026-12-09"
+      },
+      "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/453f9371ba27d3af9e3c05cb605ff768f2d1f015-1280x720.jpg?accountingTag=WR",
+      "imageFallback": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Heimerdinger_5.jpg",
+      "art": {
+        "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/453f9371ba27d3af9e3c05cb605ff768f2d1f015-1280x720.jpg?accountingTag=WR",
+        "loading": "https://wiki.leagueoflegends.com/en-us/images/Heimerdinger_Mr.SnoozledingerLoading_WR.png?82b8d",
+        "tile": "https://wiki.leagueoflegends.com/en-us/images/Heimerdinger_Mr.SnoozledingerSquare_WR.png?03438",
+        "centered": "https://wiki.leagueoflegends.com/en-us/images/Heimerdinger_Mr.SnoozledingerSkin_WR.jpg?78a7a"
+      },
+      "artFallback": {
+        "uncentered": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Heimerdinger_5.jpg",
+        "loading": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1012706.png"
+      },
+      "artPending": false,
+      "artSource": "Wild Rift official",
+      "rarity": "Epic",
+      "rarityRegion": "cn",
+      "raritySource": "https://game.gtimg.cn/images/lgamem/act/lrlib/js/skins/skins.js",
+      "legacy": false,
+      "availability": "Upcoming",
+      "distribution": null,
+      "regionAvailability": "unspecified",
+      "chromas": [],
+      "chromaCoverage": "not-documented",
+      "skinLineIds": [],
+      "sources": [
+        "wiki",
+        "official",
+        "tencent"
+      ],
+      "sourceLinks": [
+        {
+          "label": "Wiki",
+          "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=Module%3ASkinDataWR%2Fdata&oldid=4100703"
+        },
+        {
+          "label": "Wild Rift",
+          "url": "https://wildrift.leagueoflegends.com/en-us/champions/heimerdinger/"
+        },
+        {
+          "label": "中文名称 / CN",
+          "url": "https://game.gtimg.cn/images/lgamem/act/lrlib/js/skins/skins.js"
+        },
+        {
+          "label": "Wiki 原画",
+          "url": "https://wiki.leagueoflegends.com/en-us/File:Heimerdinger_Mr.SnoozledingerSkin_WR.jpg"
+        }
+      ],
+      "verificationReason": null
     },
     {
       "id": "wr:10060:5",
@@ -43060,8 +43086,8 @@
       "patchEvidence": {
         "version": "4.4d",
         "date": "2023-12-27",
-        "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=WR%3AV4.4d&oldid=3916044",
-        "revision": 3916044,
+        "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=WR%3AV4.4d&oldid=4101004",
+        "revision": 4101004,
         "title": "WR:V4.4d",
         "kind": "wiki",
         "announcementDate": "2023-12-27"
@@ -43139,8 +43165,8 @@
       "patchEvidence": {
         "version": "4.4d",
         "date": "2023-12-27",
-        "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=WR%3AV4.4d&oldid=3916044",
-        "revision": 3916044,
+        "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=WR%3AV4.4d&oldid=4101004",
+        "revision": 4101004,
         "title": "WR:V4.4d",
         "kind": "wiki",
         "announcementDate": "2023-12-27"
@@ -43214,8 +43240,8 @@
       "patchEvidence": {
         "version": "4.4d",
         "date": "2023-12-27",
-        "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=WR%3AV4.4d&oldid=3916044",
-        "revision": 3916044,
+        "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=WR%3AV4.4d&oldid=4101004",
+        "revision": 4101004,
         "title": "WR:V4.4d",
         "kind": "wiki",
         "announcementDate": "2023-12-27"
@@ -43295,8 +43321,8 @@
       "patchEvidence": {
         "version": "4.4d",
         "date": "2023-12-27",
-        "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=WR%3AV4.4d&oldid=3916044",
-        "revision": 3916044,
+        "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=WR%3AV4.4d&oldid=4101004",
+        "revision": 4101004,
         "title": "WR:V4.4d",
         "kind": "wiki",
         "announcementDate": "2023-12-27"
@@ -43376,8 +43402,8 @@
       "patchEvidence": {
         "version": "4.4d",
         "date": "2023-12-27",
-        "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=WR%3AV4.4d&oldid=3916044",
-        "revision": 3916044,
+        "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=WR%3AV4.4d&oldid=4101004",
+        "revision": 4101004,
         "title": "WR:V4.4d",
         "kind": "wiki",
         "announcementDate": "2023-12-27"
@@ -43457,8 +43483,8 @@
       "patchEvidence": {
         "version": "4.4d",
         "date": "2023-12-27",
-        "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=WR%3AV4.4d&oldid=3916044",
-        "revision": 3916044,
+        "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=WR%3AV4.4d&oldid=4101004",
+        "revision": 4101004,
         "title": "WR:V4.4d",
         "kind": "wiki",
         "announcementDate": "2023-12-27"
@@ -67933,8 +67959,8 @@
       "patchEvidence": {
         "version": "2.5",
         "date": "2021-10-14",
-        "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=WR%3AV2.5&oldid=3916013",
-        "revision": 3916013,
+        "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=WR%3AV2.5&oldid=4101002",
+        "revision": 4101002,
         "title": "WR:V2.5",
         "kind": "wiki",
         "announcementDate": "2021-10-14"
@@ -68014,8 +68040,8 @@
       "patchEvidence": {
         "version": "2.5",
         "date": "2021-10-14",
-        "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=WR%3AV2.5&oldid=3916013",
-        "revision": 3916013,
+        "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=WR%3AV2.5&oldid=4101002",
+        "revision": 4101002,
         "title": "WR:V2.5",
         "kind": "wiki",
         "announcementDate": "2021-10-14"
@@ -68095,8 +68121,8 @@
       "patchEvidence": {
         "version": "2.5",
         "date": "2021-10-14",
-        "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=WR%3AV2.5&oldid=3916013",
-        "revision": 3916013,
+        "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=WR%3AV2.5&oldid=4101002",
+        "revision": 4101002,
         "title": "WR:V2.5",
         "kind": "wiki",
         "announcementDate": "2021-10-14"
@@ -68176,8 +68202,8 @@
       "patchEvidence": {
         "version": "2.5",
         "date": "2021-10-14",
-        "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=WR%3AV2.5&oldid=3916013",
-        "revision": 3916013,
+        "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=WR%3AV2.5&oldid=4101002",
+        "revision": 4101002,
         "title": "WR:V2.5",
         "kind": "wiki",
         "announcementDate": "2021-10-14"
@@ -68257,8 +68283,8 @@
       "patchEvidence": {
         "version": "2.5",
         "date": "2021-10-14",
-        "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=WR%3AV2.5&oldid=3916013",
-        "revision": 3916013,
+        "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=WR%3AV2.5&oldid=4101002",
+        "revision": 4101002,
         "title": "WR:V2.5",
         "kind": "wiki",
         "announcementDate": "2021-10-14"
@@ -68338,8 +68364,8 @@
       "patchEvidence": {
         "version": "2.5",
         "date": "2021-10-14",
-        "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=WR%3AV2.5&oldid=3916013",
-        "revision": 3916013,
+        "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=WR%3AV2.5&oldid=4101002",
+        "revision": 4101002,
         "title": "WR:V2.5",
         "kind": "wiki",
         "announcementDate": "2021-10-14"
@@ -68504,8 +68530,8 @@
       "patchEvidence": {
         "version": "2.5",
         "date": "2021-10-14",
-        "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=WR%3AV2.5&oldid=3916013",
-        "revision": 3916013,
+        "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=WR%3AV2.5&oldid=4101002",
+        "revision": 4101002,
         "title": "WR:V2.5",
         "kind": "wiki",
         "announcementDate": "2021-10-14"
@@ -89523,7 +89549,7 @@
     },
     "championIndex": "https://wildrift.leagueoflegends.com/en-us/champions/",
     "localization": "https://game.gtimg.cn/images/lgamem/act/lrlib/js/skins/skins.js",
-    "cnFileTime": "2026-12-03 16:47:53",
+    "cnFileTime": "2026-12-10 14:56:14",
     "patchPages": 135,
     "officialPatchPages": 153
   },
