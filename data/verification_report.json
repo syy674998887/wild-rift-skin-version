@@ -2767,8 +2767,17 @@
       ]
     }
   ],
-  "inferredTotal": 152,
+  "inferredTotal": 157,
   "inferred": [
+    {
+      "id": "wr:10002:12",
+      "name": "Iconoclast Aatrox",
+      "nameZh": "Iconoclast Aatrox",
+      "releaseDate": "2026-12-18",
+      "version": "7.3h",
+      "patchStart": "2026-12-09",
+      "reason": "missing-patch-record"
+    },
     {
       "id": "wr:10038:14",
       "name": "K/DA HEATBRINGER Ahri",
@@ -3778,6 +3787,15 @@
       "reason": "missing-patch-record"
     },
     {
+      "id": "wr:10117:2",
+      "name": "Robot Cleaner Skarner",
+      "nameZh": "洗地先锋 斯卡纳",
+      "releaseDate": "2026-12-18",
+      "version": "7.3h",
+      "patchStart": "2026-12-09",
+      "reason": "missing-patch-record"
+    },
+    {
       "id": "wr:10138:2",
       "name": "Reindeer Smolder",
       "nameZh": "圣诞驯鹿 斯莫德",
@@ -3994,6 +4012,15 @@
       "reason": "missing-patch-record"
     },
     {
+      "id": "wr:10010:14",
+      "name": "Iconoclast Vayne",
+      "nameZh": "Iconoclast Vayne",
+      "releaseDate": "2026-12-18",
+      "version": "7.3h",
+      "patchStart": "2026-12-09",
+      "reason": "missing-patch-record"
+    },
+    {
       "id": "wr:10141:6",
       "name": "Wondertown Vex",
       "nameZh": "红帽迷影 薇古丝",
@@ -4045,6 +4072,24 @@
       "releaseDate": "2026-10-15",
       "version": "7.3b",
       "patchStart": "2026-10-14",
+      "reason": "missing-patch-record"
+    },
+    {
+      "id": "wr:10131:6",
+      "name": "Dark Iconoclast Warwick",
+      "nameZh": "Dark Iconoclast Warwick",
+      "releaseDate": "2026-12-18",
+      "version": "7.3h",
+      "patchStart": "2026-12-09",
+      "reason": "missing-patch-record"
+    },
+    {
+      "id": "wr:10131:7",
+      "name": "Light Iconoclast Warwick",
+      "nameZh": "Light Iconoclast Warwick",
+      "releaseDate": "2026-12-18",
+      "version": "7.3h",
+      "patchStart": "2026-12-09",
       "reason": "missing-patch-record"
     },
     {

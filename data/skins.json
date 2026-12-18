@@ -2,16 +2,16 @@
   "schemaVersion": 1,
   "game": "wild-rift",
   "region": "international",
-  "dataUpdatedAt": "2026-12-16T23:33:22.503Z",
-  "totalSkins": 943,
+  "dataUpdatedAt": "2026-12-18T21:19:39.003Z",
+  "totalSkins": 948,
   "totalChampions": 146,
   "verifiedSkins": 695,
-  "inferredSkins": 152,
+  "inferredSkins": 157,
   "unverifiedSkins": 96,
   "versions": [
     {
       "version": "7.3h",
-      "count": 2,
+      "count": 7,
       "releaseDate": null,
       "announcementDate": "2026-12-09"
     },
@@ -829,7 +829,7 @@
   "upcoming": [
     {
       "version": "upcoming",
-      "count": 28
+      "count": 23
     }
   ],
   "regionalSkins": 6,
@@ -1892,62 +1892,6 @@
       "verificationReason": "upcoming"
     },
     {
-      "id": "wr:10131:6",
-      "name": "Dark Iconoclast Warwick",
-      "nameZh": "Dark Iconoclast Warwick",
-      "aliases": [],
-      "champion": "Warwick",
-      "championZh": "沃里克",
-      "championId": 10131,
-      "championAlias": "warwick",
-      "skinNumber": 6,
-      "wikiChampionId": 10131,
-      "wikiSkinId": 6,
-      "cnSkinId": null,
-      "version": "upcoming",
-      "plannedVersion": null,
-      "status": "upcoming",
-      "releaseDate": "2026-12-18",
-      "reportedReleaseDate": null,
-      "patchEvidence": null,
-      "image": "https://wiki.leagueoflegends.com/en-us/images/Warwick_DarkIconoclastSkin_WR.jpg?aa588",
-      "imageFallback": null,
-      "art": {
-        "uncentered": "https://wiki.leagueoflegends.com/en-us/images/Warwick_DarkIconoclastSkin_WR.jpg?aa588",
-        "loading": "https://wiki.leagueoflegends.com/en-us/images/Warwick_DarkIconoclastLoading_WR.png?ad82d",
-        "tile": "https://wiki.leagueoflegends.com/en-us/images/Warwick_DarkIconoclastSquare_WR.png?dff73"
-      },
-      "artFallback": {},
-      "artPending": false,
-      "artSource": "League Wiki (Wild Rift)",
-      "rarity": null,
-      "rarityRegion": null,
-      "raritySource": null,
-      "legacy": false,
-      "availability": "Upcoming",
-      "distribution": "Unknown",
-      "regionAvailability": "unspecified",
-      "chromas": [],
-      "chromaCoverage": "not-documented",
-      "skinLineIds": [
-        "Iconoclast"
-      ],
-      "sources": [
-        "wiki"
-      ],
-      "sourceLinks": [
-        {
-          "label": "Wiki",
-          "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=Module%3ASkinDataWR%2Fdata&oldid=4101687"
-        },
-        {
-          "label": "Wiki 原画",
-          "url": "https://wiki.leagueoflegends.com/en-us/File:Warwick_DarkIconoclastSkin_WR.jpg"
-        }
-      ],
-      "verificationReason": "upcoming"
-    },
-    {
       "id": "wr:wiki:lux:elfforest",
       "name": "Elf Forest Lux",
       "nameZh": "Elf Forest Lux",
@@ -2052,118 +1996,6 @@
       "verificationReason": "upcoming"
     },
     {
-      "id": "wr:10002:12",
-      "name": "Iconoclast Aatrox",
-      "nameZh": "Iconoclast Aatrox",
-      "aliases": [],
-      "champion": "Aatrox",
-      "championZh": "亚托克斯",
-      "championId": 10002,
-      "championAlias": "aatrox",
-      "skinNumber": 12,
-      "wikiChampionId": 10002,
-      "wikiSkinId": 12,
-      "cnSkinId": null,
-      "version": "upcoming",
-      "plannedVersion": null,
-      "status": "upcoming",
-      "releaseDate": "2026-12-18",
-      "reportedReleaseDate": null,
-      "patchEvidence": null,
-      "image": "https://wiki.leagueoflegends.com/en-us/images/Aatrox_IconoclastSkin_WR.jpg?1bf8e",
-      "imageFallback": null,
-      "art": {
-        "uncentered": "https://wiki.leagueoflegends.com/en-us/images/Aatrox_IconoclastSkin_WR.jpg?1bf8e",
-        "loading": "https://wiki.leagueoflegends.com/en-us/images/Aatrox_IconoclastLoading_WR.png?b586f",
-        "tile": "https://wiki.leagueoflegends.com/en-us/images/Aatrox_IconoclastSquare_WR.png?b22b4"
-      },
-      "artFallback": {},
-      "artPending": false,
-      "artSource": "League Wiki (Wild Rift)",
-      "rarity": null,
-      "rarityRegion": null,
-      "raritySource": null,
-      "legacy": false,
-      "availability": "Upcoming",
-      "distribution": "Unknown",
-      "regionAvailability": "unspecified",
-      "chromas": [],
-      "chromaCoverage": "not-documented",
-      "skinLineIds": [
-        "Iconoclast"
-      ],
-      "sources": [
-        "wiki"
-      ],
-      "sourceLinks": [
-        {
-          "label": "Wiki",
-          "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=Module%3ASkinDataWR%2Fdata&oldid=4101687"
-        },
-        {
-          "label": "Wiki 原画",
-          "url": "https://wiki.leagueoflegends.com/en-us/File:Aatrox_IconoclastSkin_WR.jpg"
-        }
-      ],
-      "verificationReason": "upcoming"
-    },
-    {
-      "id": "wr:10010:14",
-      "name": "Iconoclast Vayne",
-      "nameZh": "Iconoclast Vayne",
-      "aliases": [],
-      "champion": "Vayne",
-      "championZh": "薇恩",
-      "championId": 10010,
-      "championAlias": "vayne",
-      "skinNumber": 14,
-      "wikiChampionId": 10010,
-      "wikiSkinId": 14,
-      "cnSkinId": null,
-      "version": "upcoming",
-      "plannedVersion": null,
-      "status": "upcoming",
-      "releaseDate": "2026-12-18",
-      "reportedReleaseDate": null,
-      "patchEvidence": null,
-      "image": "https://wiki.leagueoflegends.com/en-us/images/Vayne_IconoclastSkin_WR.jpg?8e86a",
-      "imageFallback": null,
-      "art": {
-        "uncentered": "https://wiki.leagueoflegends.com/en-us/images/Vayne_IconoclastSkin_WR.jpg?8e86a",
-        "loading": "https://wiki.leagueoflegends.com/en-us/images/Vayne_IconoclastLoading_WR.png?a6c08",
-        "tile": "https://wiki.leagueoflegends.com/en-us/images/Vayne_IconoclastSquare_WR.png?d5801"
-      },
-      "artFallback": {},
-      "artPending": false,
-      "artSource": "League Wiki (Wild Rift)",
-      "rarity": null,
-      "rarityRegion": null,
-      "raritySource": null,
-      "legacy": false,
-      "availability": "Upcoming",
-      "distribution": "Unknown",
-      "regionAvailability": "unspecified",
-      "chromas": [],
-      "chromaCoverage": "not-documented",
-      "skinLineIds": [
-        "Iconoclast"
-      ],
-      "sources": [
-        "wiki"
-      ],
-      "sourceLinks": [
-        {
-          "label": "Wiki",
-          "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=Module%3ASkinDataWR%2Fdata&oldid=4101687"
-        },
-        {
-          "label": "Wiki 原画",
-          "url": "https://wiki.leagueoflegends.com/en-us/File:Vayne_IconoclastSkin_WR.jpg"
-        }
-      ],
-      "verificationReason": "upcoming"
-    },
-    {
       "id": "wr:10139:2",
       "name": "Legal Eagle Mel",
       "nameZh": "律政佳人 梅尔",
@@ -2236,62 +2068,6 @@
         {
           "label": "Wiki 原画",
           "url": "https://wiki.leagueoflegends.com/en-us/File:Mel_LegalEagleSkin_WR.jpg"
-        }
-      ],
-      "verificationReason": "upcoming"
-    },
-    {
-      "id": "wr:10131:7",
-      "name": "Light Iconoclast Warwick",
-      "nameZh": "Light Iconoclast Warwick",
-      "aliases": [],
-      "champion": "Warwick",
-      "championZh": "沃里克",
-      "championId": 10131,
-      "championAlias": "warwick",
-      "skinNumber": 7,
-      "wikiChampionId": 10131,
-      "wikiSkinId": 7,
-      "cnSkinId": null,
-      "version": "upcoming",
-      "plannedVersion": null,
-      "status": "upcoming",
-      "releaseDate": "2026-12-18",
-      "reportedReleaseDate": null,
-      "patchEvidence": null,
-      "image": "https://wiki.leagueoflegends.com/en-us/images/Warwick_LightIconoclastSkin_WR.jpg?3b478",
-      "imageFallback": null,
-      "art": {
-        "uncentered": "https://wiki.leagueoflegends.com/en-us/images/Warwick_LightIconoclastSkin_WR.jpg?3b478",
-        "loading": "https://wiki.leagueoflegends.com/en-us/images/Warwick_LightIconoclastLoading_WR.png?80950",
-        "tile": "https://wiki.leagueoflegends.com/en-us/images/Warwick_LightIconoclastSquare_WR.png?5a62f"
-      },
-      "artFallback": {},
-      "artPending": false,
-      "artSource": "League Wiki (Wild Rift)",
-      "rarity": null,
-      "rarityRegion": null,
-      "raritySource": null,
-      "legacy": false,
-      "availability": "Upcoming",
-      "distribution": "Unknown",
-      "regionAvailability": "unspecified",
-      "chromas": [],
-      "chromaCoverage": "not-documented",
-      "skinLineIds": [
-        "Iconoclast"
-      ],
-      "sources": [
-        "wiki"
-      ],
-      "sourceLinks": [
-        {
-          "label": "Wiki",
-          "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=Module%3ASkinDataWR%2Fdata&oldid=4101687"
-        },
-        {
-          "label": "Wiki 原画",
-          "url": "https://wiki.leagueoflegends.com/en-us/File:Warwick_LightIconoclastSkin_WR.jpg"
         }
       ],
       "verificationReason": "upcoming"
@@ -2813,70 +2589,6 @@
         {
           "label": "Wiki 原画",
           "url": "https://wiki.leagueoflegends.com/en-us/File:Orianna_PrestigeWinterWonderSkin_WR.jpg"
-        }
-      ],
-      "verificationReason": "upcoming"
-    },
-    {
-      "id": "wr:10117:2",
-      "name": "Robot Cleaner Skarner",
-      "nameZh": "洗地先锋 斯卡纳",
-      "aliases": [],
-      "champion": "Skarner",
-      "championZh": "斯卡纳",
-      "championId": 10117,
-      "championAlias": "skarner",
-      "skinNumber": 2,
-      "wikiChampionId": 10117,
-      "wikiSkinId": 2,
-      "cnSkinId": "1011703",
-      "version": "upcoming",
-      "plannedVersion": null,
-      "status": "upcoming",
-      "releaseDate": "2026-12-18",
-      "reportedReleaseDate": null,
-      "patchEvidence": null,
-      "image": "https://wiki.leagueoflegends.com/en-us/images/Skarner_RobotCleanerSkin_WR.jpg?69bcb",
-      "imageFallback": null,
-      "art": {
-        "uncentered": "https://wiki.leagueoflegends.com/en-us/images/Skarner_RobotCleanerSkin_WR.jpg?69bcb",
-        "loading": "https://wiki.leagueoflegends.com/en-us/images/Skarner_RobotCleanerLoading_WR.png?619d4",
-        "tile": "https://wiki.leagueoflegends.com/en-us/images/Skarner_RobotCleanerSquare_WR.png?e4bfe"
-      },
-      "artFallback": {
-        "uncentered": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Skarner_2.jpg",
-        "loading": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1011703.png"
-      },
-      "artPending": false,
-      "artSource": "League Wiki (Wild Rift)",
-      "rarity": "Standard",
-      "rarityRegion": "cn",
-      "raritySource": "https://game.gtimg.cn/images/lgamem/act/lrlib/js/skins/skins.js",
-      "legacy": false,
-      "availability": "Upcoming",
-      "distribution": null,
-      "regionAvailability": "unspecified",
-      "chromas": [],
-      "chromaCoverage": "not-documented",
-      "skinLineIds": [
-        "Day Job"
-      ],
-      "sources": [
-        "wiki",
-        "tencent"
-      ],
-      "sourceLinks": [
-        {
-          "label": "Wiki",
-          "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=Module%3ASkinDataWR%2Fdata&oldid=4101687"
-        },
-        {
-          "label": "中文名称 / CN",
-          "url": "https://game.gtimg.cn/images/lgamem/act/lrlib/js/skins/skins.js"
-        },
-        {
-          "label": "Wiki 原画",
-          "url": "https://wiki.leagueoflegends.com/en-us/File:Skarner_RobotCleanerSkin_WR.jpg"
         }
       ],
       "verificationReason": "upcoming"
@@ -3571,6 +3283,286 @@
       "verificationReason": "region-unconfirmed"
     },
     {
+      "id": "wr:10131:6",
+      "name": "Dark Iconoclast Warwick",
+      "nameZh": "Dark Iconoclast Warwick",
+      "aliases": [
+        "DARK ICONOCLAST WARWICK"
+      ],
+      "champion": "Warwick",
+      "championZh": "沃里克",
+      "championId": 10131,
+      "championAlias": "warwick",
+      "skinNumber": 6,
+      "wikiChampionId": 10131,
+      "wikiSkinId": 6,
+      "cnSkinId": null,
+      "version": "7.3h",
+      "plannedVersion": null,
+      "status": "released",
+      "releaseDate": "2026-12-18",
+      "reportedReleaseDate": null,
+      "patchEvidence": {
+        "version": "7.3h",
+        "kind": "inferred",
+        "url": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-3h/",
+        "title": "Wild Rift Patch Notes 7.3h",
+        "patchDate": "2026-12-09"
+      },
+      "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/4e822e6762b0832df31ab127535a157bb4526ab9-1280x720.jpg?accountingTag=WR",
+      "imageFallback": null,
+      "art": {
+        "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/4e822e6762b0832df31ab127535a157bb4526ab9-1280x720.jpg?accountingTag=WR",
+        "loading": "https://wiki.leagueoflegends.com/en-us/images/Warwick_DarkIconoclastLoading_WR.png?ad82d",
+        "tile": "https://wiki.leagueoflegends.com/en-us/images/Warwick_DarkIconoclastSquare_WR.png?dff73",
+        "centered": "https://wiki.leagueoflegends.com/en-us/images/Warwick_DarkIconoclastSkin_WR.jpg?aa588"
+      },
+      "artFallback": {},
+      "artPending": false,
+      "artSource": "Wild Rift official",
+      "rarity": null,
+      "rarityRegion": null,
+      "raritySource": null,
+      "legacy": false,
+      "availability": "Upcoming",
+      "distribution": "Unknown",
+      "regionAvailability": "unspecified",
+      "chromas": [],
+      "chromaCoverage": "not-documented",
+      "skinLineIds": [
+        "Iconoclast"
+      ],
+      "sources": [
+        "wiki",
+        "official"
+      ],
+      "sourceLinks": [
+        {
+          "label": "Wiki",
+          "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=Module%3ASkinDataWR%2Fdata&oldid=4101687"
+        },
+        {
+          "label": "Wild Rift",
+          "url": "https://wildrift.leagueoflegends.com/en-us/champions/warwick/"
+        },
+        {
+          "label": "Wiki 原画",
+          "url": "https://wiki.leagueoflegends.com/en-us/File:Warwick_DarkIconoclastSkin_WR.jpg"
+        }
+      ],
+      "verificationReason": null
+    },
+    {
+      "id": "wr:10002:12",
+      "name": "Iconoclast Aatrox",
+      "nameZh": "Iconoclast Aatrox",
+      "aliases": [
+        "ICONOCLAST AATROX"
+      ],
+      "champion": "Aatrox",
+      "championZh": "亚托克斯",
+      "championId": 10002,
+      "championAlias": "aatrox",
+      "skinNumber": 12,
+      "wikiChampionId": 10002,
+      "wikiSkinId": 12,
+      "cnSkinId": null,
+      "version": "7.3h",
+      "plannedVersion": null,
+      "status": "released",
+      "releaseDate": "2026-12-18",
+      "reportedReleaseDate": null,
+      "patchEvidence": {
+        "version": "7.3h",
+        "kind": "inferred",
+        "url": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-3h/",
+        "title": "Wild Rift Patch Notes 7.3h",
+        "patchDate": "2026-12-09"
+      },
+      "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/d3dca73b0b8d264e9853f3c53395407b42e80261-1280x720.jpg?accountingTag=WR",
+      "imageFallback": null,
+      "art": {
+        "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/d3dca73b0b8d264e9853f3c53395407b42e80261-1280x720.jpg?accountingTag=WR",
+        "loading": "https://wiki.leagueoflegends.com/en-us/images/Aatrox_IconoclastLoading_WR.png?b586f",
+        "tile": "https://wiki.leagueoflegends.com/en-us/images/Aatrox_IconoclastSquare_WR.png?b22b4",
+        "centered": "https://wiki.leagueoflegends.com/en-us/images/Aatrox_IconoclastSkin_WR.jpg?1bf8e"
+      },
+      "artFallback": {},
+      "artPending": false,
+      "artSource": "Wild Rift official",
+      "rarity": null,
+      "rarityRegion": null,
+      "raritySource": null,
+      "legacy": false,
+      "availability": "Upcoming",
+      "distribution": "Unknown",
+      "regionAvailability": "unspecified",
+      "chromas": [],
+      "chromaCoverage": "not-documented",
+      "skinLineIds": [
+        "Iconoclast"
+      ],
+      "sources": [
+        "wiki",
+        "official"
+      ],
+      "sourceLinks": [
+        {
+          "label": "Wiki",
+          "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=Module%3ASkinDataWR%2Fdata&oldid=4101687"
+        },
+        {
+          "label": "Wild Rift",
+          "url": "https://wildrift.leagueoflegends.com/en-us/champions/aatrox/"
+        },
+        {
+          "label": "Wiki 原画",
+          "url": "https://wiki.leagueoflegends.com/en-us/File:Aatrox_IconoclastSkin_WR.jpg"
+        }
+      ],
+      "verificationReason": null
+    },
+    {
+      "id": "wr:10010:14",
+      "name": "Iconoclast Vayne",
+      "nameZh": "Iconoclast Vayne",
+      "aliases": [
+        "ICONOCLAST VAYNE"
+      ],
+      "champion": "Vayne",
+      "championZh": "薇恩",
+      "championId": 10010,
+      "championAlias": "vayne",
+      "skinNumber": 14,
+      "wikiChampionId": 10010,
+      "wikiSkinId": 14,
+      "cnSkinId": null,
+      "version": "7.3h",
+      "plannedVersion": null,
+      "status": "released",
+      "releaseDate": "2026-12-18",
+      "reportedReleaseDate": null,
+      "patchEvidence": {
+        "version": "7.3h",
+        "kind": "inferred",
+        "url": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-3h/",
+        "title": "Wild Rift Patch Notes 7.3h",
+        "patchDate": "2026-12-09"
+      },
+      "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/e4b2b5255f92d3dd3790e1d1c57d5c256240731e-1280x720.jpg?accountingTag=WR",
+      "imageFallback": null,
+      "art": {
+        "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/e4b2b5255f92d3dd3790e1d1c57d5c256240731e-1280x720.jpg?accountingTag=WR",
+        "loading": "https://wiki.leagueoflegends.com/en-us/images/Vayne_IconoclastLoading_WR.png?a6c08",
+        "tile": "https://wiki.leagueoflegends.com/en-us/images/Vayne_IconoclastSquare_WR.png?d5801",
+        "centered": "https://wiki.leagueoflegends.com/en-us/images/Vayne_IconoclastSkin_WR.jpg?8e86a"
+      },
+      "artFallback": {},
+      "artPending": false,
+      "artSource": "Wild Rift official",
+      "rarity": null,
+      "rarityRegion": null,
+      "raritySource": null,
+      "legacy": false,
+      "availability": "Upcoming",
+      "distribution": "Unknown",
+      "regionAvailability": "unspecified",
+      "chromas": [],
+      "chromaCoverage": "not-documented",
+      "skinLineIds": [
+        "Iconoclast"
+      ],
+      "sources": [
+        "wiki",
+        "official"
+      ],
+      "sourceLinks": [
+        {
+          "label": "Wiki",
+          "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=Module%3ASkinDataWR%2Fdata&oldid=4101687"
+        },
+        {
+          "label": "Wild Rift",
+          "url": "https://wildrift.leagueoflegends.com/en-us/champions/vayne/"
+        },
+        {
+          "label": "Wiki 原画",
+          "url": "https://wiki.leagueoflegends.com/en-us/File:Vayne_IconoclastSkin_WR.jpg"
+        }
+      ],
+      "verificationReason": null
+    },
+    {
+      "id": "wr:10131:7",
+      "name": "Light Iconoclast Warwick",
+      "nameZh": "Light Iconoclast Warwick",
+      "aliases": [
+        "LIGHT ICONOCLAST WARWICK"
+      ],
+      "champion": "Warwick",
+      "championZh": "沃里克",
+      "championId": 10131,
+      "championAlias": "warwick",
+      "skinNumber": 7,
+      "wikiChampionId": 10131,
+      "wikiSkinId": 7,
+      "cnSkinId": null,
+      "version": "7.3h",
+      "plannedVersion": null,
+      "status": "released",
+      "releaseDate": "2026-12-18",
+      "reportedReleaseDate": null,
+      "patchEvidence": {
+        "version": "7.3h",
+        "kind": "inferred",
+        "url": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-3h/",
+        "title": "Wild Rift Patch Notes 7.3h",
+        "patchDate": "2026-12-09"
+      },
+      "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/160771489c7d732a3584fc870ad1a11f1e95bf61-1280x720.jpg?accountingTag=WR",
+      "imageFallback": null,
+      "art": {
+        "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/160771489c7d732a3584fc870ad1a11f1e95bf61-1280x720.jpg?accountingTag=WR",
+        "loading": "https://wiki.leagueoflegends.com/en-us/images/Warwick_LightIconoclastLoading_WR.png?80950",
+        "tile": "https://wiki.leagueoflegends.com/en-us/images/Warwick_LightIconoclastSquare_WR.png?5a62f",
+        "centered": "https://wiki.leagueoflegends.com/en-us/images/Warwick_LightIconoclastSkin_WR.jpg?3b478"
+      },
+      "artFallback": {},
+      "artPending": false,
+      "artSource": "Wild Rift official",
+      "rarity": null,
+      "rarityRegion": null,
+      "raritySource": null,
+      "legacy": false,
+      "availability": "Upcoming",
+      "distribution": "Unknown",
+      "regionAvailability": "unspecified",
+      "chromas": [],
+      "chromaCoverage": "not-documented",
+      "skinLineIds": [
+        "Iconoclast"
+      ],
+      "sources": [
+        "wiki",
+        "official"
+      ],
+      "sourceLinks": [
+        {
+          "label": "Wiki",
+          "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=Module%3ASkinDataWR%2Fdata&oldid=4101687"
+        },
+        {
+          "label": "Wild Rift",
+          "url": "https://wildrift.leagueoflegends.com/en-us/champions/warwick/"
+        },
+        {
+          "label": "Wiki 原画",
+          "url": "https://wiki.leagueoflegends.com/en-us/File:Warwick_LightIconoclastSkin_WR.jpg"
+        }
+      ],
+      "verificationReason": null
+    },
+    {
       "id": "wr:10081:10",
       "name": "Little Midnight Overlord Alistar",
       "nameZh": "午夜酋长 小利斯塔 阿利斯塔",
@@ -3725,6 +3717,84 @@
       "verificationReason": null
     },
     {
+      "id": "wr:10117:2",
+      "name": "Robot Cleaner Skarner",
+      "nameZh": "洗地先锋 斯卡纳",
+      "aliases": [
+        "ROBOT CLEANER SKARNER"
+      ],
+      "champion": "Skarner",
+      "championZh": "斯卡纳",
+      "championId": 10117,
+      "championAlias": "skarner",
+      "skinNumber": 2,
+      "wikiChampionId": 10117,
+      "wikiSkinId": 2,
+      "cnSkinId": "1011703",
+      "version": "7.3h",
+      "plannedVersion": null,
+      "status": "released",
+      "releaseDate": "2026-12-18",
+      "reportedReleaseDate": null,
+      "patchEvidence": {
+        "version": "7.3h",
+        "kind": "inferred",
+        "url": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-3h/",
+        "title": "Wild Rift Patch Notes 7.3h",
+        "patchDate": "2026-12-09"
+      },
+      "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/5decaacbe693efce285301e32715869eb91e4e7b-1280x720.jpg?accountingTag=WR",
+      "imageFallback": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Skarner_2.jpg",
+      "art": {
+        "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/5decaacbe693efce285301e32715869eb91e4e7b-1280x720.jpg?accountingTag=WR",
+        "loading": "https://wiki.leagueoflegends.com/en-us/images/Skarner_RobotCleanerLoading_WR.png?619d4",
+        "tile": "https://wiki.leagueoflegends.com/en-us/images/Skarner_RobotCleanerSquare_WR.png?e4bfe",
+        "centered": "https://wiki.leagueoflegends.com/en-us/images/Skarner_RobotCleanerSkin_WR.jpg?69bcb"
+      },
+      "artFallback": {
+        "uncentered": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Skarner_2.jpg",
+        "loading": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1011703.png"
+      },
+      "artPending": false,
+      "artSource": "Wild Rift official",
+      "rarity": "Standard",
+      "rarityRegion": "cn",
+      "raritySource": "https://game.gtimg.cn/images/lgamem/act/lrlib/js/skins/skins.js",
+      "legacy": false,
+      "availability": "Upcoming",
+      "distribution": null,
+      "regionAvailability": "unspecified",
+      "chromas": [],
+      "chromaCoverage": "not-documented",
+      "skinLineIds": [
+        "Day Job"
+      ],
+      "sources": [
+        "wiki",
+        "official",
+        "tencent"
+      ],
+      "sourceLinks": [
+        {
+          "label": "Wiki",
+          "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=Module%3ASkinDataWR%2Fdata&oldid=4101687"
+        },
+        {
+          "label": "Wild Rift",
+          "url": "https://wildrift.leagueoflegends.com/en-us/champions/skarner/"
+        },
+        {
+          "label": "中文名称 / CN",
+          "url": "https://game.gtimg.cn/images/lgamem/act/lrlib/js/skins/skins.js"
+        },
+        {
+          "label": "Wiki 原画",
+          "url": "https://wiki.leagueoflegends.com/en-us/File:Skarner_RobotCleanerSkin_WR.jpg"
+        }
+      ],
+      "verificationReason": null
+    },
+    {
       "id": "wr:10060:5",
       "name": "Astronaut Corki",
       "nameZh": "宇航员 库奇",
@@ -3833,7 +3903,7 @@
       "imageFallback": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Jhin_13.jpg",
       "art": {
         "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/507b44c038d890a5cc51d6306e935b841e0cb164-1280x720.jpg?accountingTag=WR",
-        "loading": "https://wiki.leagueoflegends.com/en-us/images/Jhin_AstronautLoading_WR.png?16744",
+        "loading": "https://wiki.leagueoflegends.com/en-us/images/Jhin_AstronautLoading_WR.png?a0dc5",
         "tile": "https://wiki.leagueoflegends.com/en-us/images/Jhin_AstronautSquare_WR.png?93260",
         "centered": "https://wiki.leagueoflegends.com/en-us/images/Jhin_AstronautSkin_WR.jpg?58743"
       },
@@ -4067,7 +4137,7 @@
       "imageFallback": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Vex_7.jpg",
       "art": {
         "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/70a11430b870c0e0b21507297e082925ce74388c-1280x720.jpg?accountingTag=WR",
-        "loading": "https://wiki.leagueoflegends.com/en-us/images/Vex_AstronautLoading_WR.png?91189",
+        "loading": "https://wiki.leagueoflegends.com/en-us/images/Vex_AstronautLoading_WR.png?6a229",
         "tile": "https://wiki.leagueoflegends.com/en-us/images/Vex_AstronautSquare_WR.png?ca064",
         "centered": "https://wiki.leagueoflegends.com/en-us/images/Vex_AstronautSkin_WR.jpg?1c76e"
       },
@@ -4315,7 +4385,7 @@
       "imageFallback": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Viktor_5.jpg",
       "art": {
         "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/95b7b92f0385640007a7a133347a9d5c52a5090b-1280x720.jpg?accountingTag=WR",
-        "loading": "https://wiki.leagueoflegends.com/en-us/images/Viktor_ArcaneSaviorLoading_WR.png?91a1c",
+        "loading": "https://wiki.leagueoflegends.com/en-us/images/Viktor_ArcaneSaviorLoading_WR.png?cd2de",
         "tile": "https://wiki.leagueoflegends.com/en-us/images/Viktor_ArcaneSaviorSquare_WR.png?85a5d",
         "centered": "https://wiki.leagueoflegends.com/en-us/images/Viktor_ArcaneSaviorSkin_WR.png?bdd01"
       },
@@ -4547,7 +4617,7 @@
       "imageFallback": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Kassadin_5.jpg",
       "art": {
         "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/e9b6c0e27f740db62d423c89820e56832391e56c-1280x720.jpg?accountingTag=WR",
-        "loading": "https://wiki.leagueoflegends.com/en-us/images/Kassadin_MindControlLoading_WR.png?02734",
+        "loading": "https://wiki.leagueoflegends.com/en-us/images/Kassadin_MindControlLoading_WR.png?d8ded",
         "tile": "https://wiki.leagueoflegends.com/en-us/images/Kassadin_MindControlSquare_WR.png?064ef",
         "centered": "https://wiki.leagueoflegends.com/en-us/images/Kassadin_MindControlSkin_WR.jpg?6946a"
       },
@@ -6929,7 +6999,7 @@
       "imageFallback": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Vi_11.jpg",
       "art": {
         "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/531138fbd5fab2685da23392c54b2f932215fe84-1280x720.jpg?accountingTag=WR",
-        "loading": "https://wiki.leagueoflegends.com/en-us/images/Vi_WarringKingdomsExquisiteEditionLoading_WR.png?a3c36",
+        "loading": "https://wiki.leagueoflegends.com/en-us/images/Vi_WarringKingdomsExquisiteEditionLoading_WR.png?c9759",
         "tile": "https://wiki.leagueoflegends.com/en-us/images/Vi_WarringKingdomsExquisiteEditionSquare_WR.png?cb06a",
         "centered": "https://wiki.leagueoflegends.com/en-us/images/Vi_WarringKingdomsExquisiteEditionSkin_WR.jpg?04d89"
       },
@@ -51087,7 +51157,9 @@
       "id": "wr:10010:5",
       "name": "Soulstealer Vayne",
       "nameZh": "摄魂使者 薇恩",
-      "aliases": [],
+      "aliases": [
+        "SOULSTEALER VAYNE"
+      ],
       "champion": "Vayne",
       "championZh": "薇恩",
       "championId": 10010,
@@ -51108,19 +51180,20 @@
         "title": "WR:V4.2",
         "patchDate": "2023-05-25"
       },
-      "image": "https://wiki.leagueoflegends.com/en-us/images/Vayne_SoulstealerSkin_WR.jpg?ececb",
-      "imageFallback": null,
+      "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/b01190573c6ca3da6a2d5ccc83649fd9b7cba707-1280x720.jpg?accountingTag=WR",
+      "imageFallback": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Vayne_5.jpg",
       "art": {
-        "uncentered": "https://wiki.leagueoflegends.com/en-us/images/Vayne_SoulstealerSkin_WR.jpg?ececb",
+        "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/b01190573c6ca3da6a2d5ccc83649fd9b7cba707-1280x720.jpg?accountingTag=WR",
         "loading": "https://wiki.leagueoflegends.com/en-us/images/Vayne_SoulstealerLoading_WR.png?70403",
-        "tile": "https://wiki.leagueoflegends.com/en-us/images/Vayne_SoulstealerSquare_WR.png?7b94b"
+        "tile": "https://wiki.leagueoflegends.com/en-us/images/Vayne_SoulstealerSquare_WR.png?7b94b",
+        "centered": "https://wiki.leagueoflegends.com/en-us/images/Vayne_SoulstealerSkin_WR.jpg?ececb"
       },
       "artFallback": {
         "uncentered": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Vayne_5.jpg",
         "loading": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1001006.png"
       },
       "artPending": false,
-      "artSource": "League Wiki (Wild Rift)",
+      "artSource": "Wild Rift official",
       "rarity": "Limited",
       "rarityRegion": "cn",
       "raritySource": "https://game.gtimg.cn/images/lgamem/act/lrlib/js/skins/skins.js",
@@ -51135,12 +51208,17 @@
       ],
       "sources": [
         "wiki",
+        "official",
         "tencent"
       ],
       "sourceLinks": [
         {
           "label": "Wiki",
           "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=Module%3ASkinDataWR%2Fdata&oldid=4101687"
+        },
+        {
+          "label": "Wild Rift",
+          "url": "https://wildrift.leagueoflegends.com/en-us/champions/vayne/"
         },
         {
           "label": "中文名称 / CN",
