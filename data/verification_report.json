@@ -2767,7 +2767,7 @@
       ]
     }
   ],
-  "inferredTotal": 157,
+  "inferredTotal": 160,
   "inferred": [
     {
       "id": "wr:10002:12",
@@ -3046,6 +3046,15 @@
       "releaseDate": "2026-09-22",
       "version": "7.3",
       "patchStart": "2026-09-21",
+      "reason": "missing-patch-record"
+    },
+    {
+      "id": "wr:10011:14",
+      "name": "Christmas Elf Ekko",
+      "nameZh": "圣诞顽童 艾克",
+      "releaseDate": "2026-12-25",
+      "version": "7.3i",
+      "patchStart": "2026-12-23",
       "reason": "missing-patch-record"
     },
     {
@@ -3715,6 +3724,15 @@
       "reason": "missing-patch-record"
     },
     {
+      "id": "wr:10116:2",
+      "name": "Gingerbread Knight Rell",
+      "nameZh": "姜饼骑士 芮尔",
+      "releaseDate": "2026-12-25",
+      "version": "7.3i",
+      "patchStart": "2026-12-23",
+      "reason": "missing-patch-record"
+    },
+    {
       "id": "wr:10121:5",
       "name": "Prehistoric Renekton",
       "nameZh": "猛龙 雷克顿",
@@ -4171,6 +4189,15 @@
       "releaseDate": "2026-04-09",
       "version": "7.1",
       "patchStart": "2026-04-07",
+      "reason": "missing-patch-record"
+    },
+    {
+      "id": "wr:10014:9",
+      "name": "Christmas Sweetheart Zoe",
+      "nameZh": "圣诞甜心 佐伊",
+      "releaseDate": "2026-12-25",
+      "version": "7.3i",
+      "patchStart": "2026-12-23",
       "reason": "missing-patch-record"
     },
     {

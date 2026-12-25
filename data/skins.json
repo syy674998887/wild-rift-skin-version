@@ -2,13 +2,19 @@
   "schemaVersion": 1,
   "game": "wild-rift",
   "region": "international",
-  "dataUpdatedAt": "2026-12-24T22:10:12.433Z",
-  "totalSkins": 948,
+  "dataUpdatedAt": "2026-12-25T22:08:31.628Z",
+  "totalSkins": 951,
   "totalChampions": 146,
   "verifiedSkins": 695,
-  "inferredSkins": 157,
+  "inferredSkins": 160,
   "unverifiedSkins": 96,
   "versions": [
+    {
+      "version": "7.3i",
+      "count": 3,
+      "releaseDate": null,
+      "announcementDate": "2026-12-23"
+    },
     {
       "version": "7.3h",
       "count": 7,
@@ -829,7 +835,7 @@
   "upcoming": [
     {
       "version": "upcoming",
-      "count": 23
+      "count": 20
     }
   ],
   "regionalSkins": 6,
@@ -1780,134 +1786,6 @@
       "verificationReason": "upcoming"
     },
     {
-      "id": "wr:10011:14",
-      "name": "Christmas Elf Ekko",
-      "nameZh": "圣诞顽童 艾克",
-      "aliases": [],
-      "champion": "Ekko",
-      "championZh": "艾克",
-      "championId": 10011,
-      "championAlias": "ekko",
-      "skinNumber": 14,
-      "wikiChampionId": 10011,
-      "wikiSkinId": 14,
-      "cnSkinId": "1001115",
-      "version": "upcoming",
-      "plannedVersion": null,
-      "status": "upcoming",
-      "releaseDate": "2026-12-25",
-      "reportedReleaseDate": null,
-      "patchEvidence": null,
-      "image": "https://wiki.leagueoflegends.com/en-us/images/Ekko_ChristmasElfSkin_WR.jpg?4aadd",
-      "imageFallback": null,
-      "art": {
-        "uncentered": "https://wiki.leagueoflegends.com/en-us/images/Ekko_ChristmasElfSkin_WR.jpg?4aadd",
-        "loading": "https://wiki.leagueoflegends.com/en-us/images/Ekko_ChristmasElfLoading_WR.png?afd13",
-        "tile": "https://wiki.leagueoflegends.com/en-us/images/Ekko_ChristmasElfSquare_WR.png?3e897"
-      },
-      "artFallback": {
-        "uncentered": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Ekko_14.jpg",
-        "loading": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1001115.png"
-      },
-      "artPending": false,
-      "artSource": "League Wiki (Wild Rift)",
-      "rarity": "Standard",
-      "rarityRegion": "cn",
-      "raritySource": "https://game.gtimg.cn/images/lgamem/act/lrlib/js/skins/skins.js",
-      "legacy": false,
-      "availability": "Upcoming",
-      "distribution": null,
-      "regionAvailability": "unspecified",
-      "chromas": [],
-      "chromaCoverage": "not-documented",
-      "skinLineIds": [
-        "Snowdown Showdown"
-      ],
-      "sources": [
-        "wiki",
-        "tencent"
-      ],
-      "sourceLinks": [
-        {
-          "label": "Wiki",
-          "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=Module%3ASkinDataWR%2Fdata&oldid=4102831"
-        },
-        {
-          "label": "中文名称 / CN",
-          "url": "https://game.gtimg.cn/images/lgamem/act/lrlib/js/skins/skins.js"
-        },
-        {
-          "label": "Wiki 原画",
-          "url": "https://wiki.leagueoflegends.com/en-us/File:Ekko_ChristmasElfSkin_WR.jpg"
-        }
-      ],
-      "verificationReason": "upcoming"
-    },
-    {
-      "id": "wr:10014:9",
-      "name": "Christmas Sweetheart Zoe",
-      "nameZh": "圣诞甜心 佐伊",
-      "aliases": [],
-      "champion": "Zoe",
-      "championZh": "佐伊",
-      "championId": 10014,
-      "championAlias": "zoe",
-      "skinNumber": 9,
-      "wikiChampionId": 10014,
-      "wikiSkinId": 9,
-      "cnSkinId": "1001410",
-      "version": "upcoming",
-      "plannedVersion": null,
-      "status": "upcoming",
-      "releaseDate": "2026-12-25",
-      "reportedReleaseDate": null,
-      "patchEvidence": null,
-      "image": "https://wiki.leagueoflegends.com/en-us/images/Zoe_ChristmasSweetheartSkin_WR.png?21fb3",
-      "imageFallback": null,
-      "art": {
-        "uncentered": "https://wiki.leagueoflegends.com/en-us/images/Zoe_ChristmasSweetheartSkin_WR.png?21fb3",
-        "loading": "https://wiki.leagueoflegends.com/en-us/images/Zoe_ChristmasSweetheartLoading_WR.png?3e9ec",
-        "tile": "https://wiki.leagueoflegends.com/en-us/images/Zoe_ChristmasSweetheartSquare_WR.png?f1e46"
-      },
-      "artFallback": {
-        "uncentered": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Zoe_9.jpg",
-        "loading": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1001410.png"
-      },
-      "artPending": false,
-      "artSource": "League Wiki (Wild Rift)",
-      "rarity": "Epic",
-      "rarityRegion": "cn",
-      "raritySource": "https://game.gtimg.cn/images/lgamem/act/lrlib/js/skins/skins.js",
-      "legacy": false,
-      "availability": "Upcoming",
-      "distribution": null,
-      "regionAvailability": "unspecified",
-      "chromas": [],
-      "chromaCoverage": "not-documented",
-      "skinLineIds": [
-        "Snowdown Showdown"
-      ],
-      "sources": [
-        "wiki",
-        "tencent"
-      ],
-      "sourceLinks": [
-        {
-          "label": "Wiki",
-          "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=Module%3ASkinDataWR%2Fdata&oldid=4102831"
-        },
-        {
-          "label": "中文名称 / CN",
-          "url": "https://game.gtimg.cn/images/lgamem/act/lrlib/js/skins/skins.js"
-        },
-        {
-          "label": "Wiki 原画",
-          "url": "https://wiki.leagueoflegends.com/en-us/File:Zoe_ChristmasSweetheartSkin_WR.png"
-        }
-      ],
-      "verificationReason": "upcoming"
-    },
-    {
       "id": "wr:wiki:lux:elfforest",
       "name": "Elf Forest Lux",
       "nameZh": "Elf Forest Lux",
@@ -1951,70 +1829,6 @@
         {
           "label": "Wiki",
           "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=Module%3ASkinDataWR%2Fdata&oldid=4102831"
-        }
-      ],
-      "verificationReason": "upcoming"
-    },
-    {
-      "id": "wr:10116:2",
-      "name": "Gingerbread Knight Rell",
-      "nameZh": "姜饼骑士 芮尔",
-      "aliases": [],
-      "champion": "Rell",
-      "championZh": "芮尔",
-      "championId": 10116,
-      "championAlias": "rell",
-      "skinNumber": 2,
-      "wikiChampionId": 10116,
-      "wikiSkinId": 2,
-      "cnSkinId": "1011603",
-      "version": "upcoming",
-      "plannedVersion": null,
-      "status": "upcoming",
-      "releaseDate": "2026-12-25",
-      "reportedReleaseDate": null,
-      "patchEvidence": null,
-      "image": "https://wiki.leagueoflegends.com/en-us/images/Rell_GingerbreadKnightSkin_WR.jpg?6a4be",
-      "imageFallback": null,
-      "art": {
-        "uncentered": "https://wiki.leagueoflegends.com/en-us/images/Rell_GingerbreadKnightSkin_WR.jpg?6a4be",
-        "loading": "https://wiki.leagueoflegends.com/en-us/images/Rell_GingerbreadKnightLoading_WR.png?66747",
-        "tile": "https://wiki.leagueoflegends.com/en-us/images/Rell_GingerbreadKnightSquare_WR.png?31624"
-      },
-      "artFallback": {
-        "uncentered": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Rell_2.jpg",
-        "loading": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1011603.png"
-      },
-      "artPending": false,
-      "artSource": "League Wiki (Wild Rift)",
-      "rarity": "Standard",
-      "rarityRegion": "cn",
-      "raritySource": "https://game.gtimg.cn/images/lgamem/act/lrlib/js/skins/skins.js",
-      "legacy": false,
-      "availability": "Upcoming",
-      "distribution": null,
-      "regionAvailability": "unspecified",
-      "chromas": [],
-      "chromaCoverage": "not-documented",
-      "skinLineIds": [
-        "Snowdown Showdown"
-      ],
-      "sources": [
-        "wiki",
-        "tencent"
-      ],
-      "sourceLinks": [
-        {
-          "label": "Wiki",
-          "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=Module%3ASkinDataWR%2Fdata&oldid=4102831"
-        },
-        {
-          "label": "中文名称 / CN",
-          "url": "https://game.gtimg.cn/images/lgamem/act/lrlib/js/skins/skins.js"
-        },
-        {
-          "label": "Wiki 原画",
-          "url": "https://wiki.leagueoflegends.com/en-us/File:Rell_GingerbreadKnightSkin_WR.jpg"
         }
       ],
       "verificationReason": "upcoming"
@@ -3305,6 +3119,224 @@
       "regionalCatalogDate": "2026-02-16",
       "catalogVersion": null,
       "verificationReason": "region-unconfirmed"
+    },
+    {
+      "id": "wr:10011:14",
+      "name": "Christmas Elf Ekko",
+      "nameZh": "圣诞顽童 艾克",
+      "aliases": [],
+      "champion": "Ekko",
+      "championZh": "艾克",
+      "championId": 10011,
+      "championAlias": "ekko",
+      "skinNumber": 14,
+      "wikiChampionId": 10011,
+      "wikiSkinId": 14,
+      "cnSkinId": "1001115",
+      "version": "7.3i",
+      "plannedVersion": null,
+      "status": "released",
+      "releaseDate": "2026-12-25",
+      "reportedReleaseDate": null,
+      "patchEvidence": {
+        "version": "7.3i",
+        "kind": "inferred",
+        "url": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-3i/",
+        "title": "Wild Rift Patch Notes 7.3i",
+        "patchDate": "2026-12-23"
+      },
+      "image": "https://wiki.leagueoflegends.com/en-us/images/Ekko_ChristmasElfSkin_WR.jpg?4aadd",
+      "imageFallback": null,
+      "art": {
+        "uncentered": "https://wiki.leagueoflegends.com/en-us/images/Ekko_ChristmasElfSkin_WR.jpg?4aadd",
+        "loading": "https://wiki.leagueoflegends.com/en-us/images/Ekko_ChristmasElfLoading_WR.png?afd13",
+        "tile": "https://wiki.leagueoflegends.com/en-us/images/Ekko_ChristmasElfSquare_WR.png?3e897"
+      },
+      "artFallback": {
+        "uncentered": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Ekko_14.jpg",
+        "loading": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1001115.png"
+      },
+      "artPending": false,
+      "artSource": "League Wiki (Wild Rift)",
+      "rarity": "Standard",
+      "rarityRegion": "cn",
+      "raritySource": "https://game.gtimg.cn/images/lgamem/act/lrlib/js/skins/skins.js",
+      "legacy": false,
+      "availability": "Upcoming",
+      "distribution": null,
+      "regionAvailability": "unspecified",
+      "chromas": [],
+      "chromaCoverage": "not-documented",
+      "skinLineIds": [
+        "Snowdown Showdown"
+      ],
+      "sources": [
+        "wiki",
+        "tencent"
+      ],
+      "sourceLinks": [
+        {
+          "label": "Wiki",
+          "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=Module%3ASkinDataWR%2Fdata&oldid=4102831"
+        },
+        {
+          "label": "中文名称 / CN",
+          "url": "https://game.gtimg.cn/images/lgamem/act/lrlib/js/skins/skins.js"
+        },
+        {
+          "label": "Wiki 原画",
+          "url": "https://wiki.leagueoflegends.com/en-us/File:Ekko_ChristmasElfSkin_WR.jpg"
+        }
+      ],
+      "verificationReason": null
+    },
+    {
+      "id": "wr:10014:9",
+      "name": "Christmas Sweetheart Zoe",
+      "nameZh": "圣诞甜心 佐伊",
+      "aliases": [],
+      "champion": "Zoe",
+      "championZh": "佐伊",
+      "championId": 10014,
+      "championAlias": "zoe",
+      "skinNumber": 9,
+      "wikiChampionId": 10014,
+      "wikiSkinId": 9,
+      "cnSkinId": "1001410",
+      "version": "7.3i",
+      "plannedVersion": null,
+      "status": "released",
+      "releaseDate": "2026-12-25",
+      "reportedReleaseDate": null,
+      "patchEvidence": {
+        "version": "7.3i",
+        "kind": "inferred",
+        "url": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-3i/",
+        "title": "Wild Rift Patch Notes 7.3i",
+        "patchDate": "2026-12-23"
+      },
+      "image": "https://wiki.leagueoflegends.com/en-us/images/Zoe_ChristmasSweetheartSkin_WR.png?21fb3",
+      "imageFallback": null,
+      "art": {
+        "uncentered": "https://wiki.leagueoflegends.com/en-us/images/Zoe_ChristmasSweetheartSkin_WR.png?21fb3",
+        "loading": "https://wiki.leagueoflegends.com/en-us/images/Zoe_ChristmasSweetheartLoading_WR.png?3e9ec",
+        "tile": "https://wiki.leagueoflegends.com/en-us/images/Zoe_ChristmasSweetheartSquare_WR.png?f1e46"
+      },
+      "artFallback": {
+        "uncentered": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Zoe_9.jpg",
+        "loading": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1001410.png"
+      },
+      "artPending": false,
+      "artSource": "League Wiki (Wild Rift)",
+      "rarity": "Epic",
+      "rarityRegion": "cn",
+      "raritySource": "https://game.gtimg.cn/images/lgamem/act/lrlib/js/skins/skins.js",
+      "legacy": false,
+      "availability": "Upcoming",
+      "distribution": null,
+      "regionAvailability": "unspecified",
+      "chromas": [],
+      "chromaCoverage": "not-documented",
+      "skinLineIds": [
+        "Snowdown Showdown"
+      ],
+      "sources": [
+        "wiki",
+        "tencent"
+      ],
+      "sourceLinks": [
+        {
+          "label": "Wiki",
+          "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=Module%3ASkinDataWR%2Fdata&oldid=4102831"
+        },
+        {
+          "label": "中文名称 / CN",
+          "url": "https://game.gtimg.cn/images/lgamem/act/lrlib/js/skins/skins.js"
+        },
+        {
+          "label": "Wiki 原画",
+          "url": "https://wiki.leagueoflegends.com/en-us/File:Zoe_ChristmasSweetheartSkin_WR.png"
+        }
+      ],
+      "verificationReason": null
+    },
+    {
+      "id": "wr:10116:2",
+      "name": "Gingerbread Knight Rell",
+      "nameZh": "姜饼骑士 芮尔",
+      "aliases": [
+        "GINGERBREAD KNIGHT RELL"
+      ],
+      "champion": "Rell",
+      "championZh": "芮尔",
+      "championId": 10116,
+      "championAlias": "rell",
+      "skinNumber": 2,
+      "wikiChampionId": 10116,
+      "wikiSkinId": 2,
+      "cnSkinId": "1011603",
+      "version": "7.3i",
+      "plannedVersion": null,
+      "status": "released",
+      "releaseDate": "2026-12-25",
+      "reportedReleaseDate": null,
+      "patchEvidence": {
+        "version": "7.3i",
+        "kind": "inferred",
+        "url": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-3i/",
+        "title": "Wild Rift Patch Notes 7.3i",
+        "patchDate": "2026-12-23"
+      },
+      "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/e86f88a4760ae4578622bb9c63592215045cf961-1280x720.jpg?accountingTag=WR",
+      "imageFallback": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Rell_2.jpg",
+      "art": {
+        "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/e86f88a4760ae4578622bb9c63592215045cf961-1280x720.jpg?accountingTag=WR",
+        "loading": "https://wiki.leagueoflegends.com/en-us/images/Rell_GingerbreadKnightLoading_WR.png?66747",
+        "tile": "https://wiki.leagueoflegends.com/en-us/images/Rell_GingerbreadKnightSquare_WR.png?31624",
+        "centered": "https://wiki.leagueoflegends.com/en-us/images/Rell_GingerbreadKnightSkin_WR.jpg?6a4be"
+      },
+      "artFallback": {
+        "uncentered": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Rell_2.jpg",
+        "loading": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1011603.png"
+      },
+      "artPending": false,
+      "artSource": "Wild Rift official",
+      "rarity": "Standard",
+      "rarityRegion": "cn",
+      "raritySource": "https://game.gtimg.cn/images/lgamem/act/lrlib/js/skins/skins.js",
+      "legacy": false,
+      "availability": "Upcoming",
+      "distribution": null,
+      "regionAvailability": "unspecified",
+      "chromas": [],
+      "chromaCoverage": "not-documented",
+      "skinLineIds": [
+        "Snowdown Showdown"
+      ],
+      "sources": [
+        "wiki",
+        "official",
+        "tencent"
+      ],
+      "sourceLinks": [
+        {
+          "label": "Wiki",
+          "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=Module%3ASkinDataWR%2Fdata&oldid=4102831"
+        },
+        {
+          "label": "Wild Rift",
+          "url": "https://wildrift.leagueoflegends.com/en-us/champions/rell/"
+        },
+        {
+          "label": "中文名称 / CN",
+          "url": "https://game.gtimg.cn/images/lgamem/act/lrlib/js/skins/skins.js"
+        },
+        {
+          "label": "Wiki 原画",
+          "url": "https://wiki.leagueoflegends.com/en-us/File:Rell_GingerbreadKnightSkin_WR.jpg"
+        }
+      ],
+      "verificationReason": null
     },
     {
       "id": "wr:10131:6",
@@ -45545,10 +45577,10 @@
         "kind": "wiki",
         "announcementDate": "2023-10-24"
       },
-      "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data/365dbfb04fef70dba17722f26c9821c032717949-96x96.jpg?accountingTag=WR",
+      "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data/6cb6ba8d4a4badbeb1ac44da47614682fe6400c5-1280x720.jpg?accountingTag=WR",
       "imageFallback": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Ekko_5.jpg",
       "art": {
-        "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data/365dbfb04fef70dba17722f26c9821c032717949-96x96.jpg?accountingTag=WR",
+        "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data/6cb6ba8d4a4badbeb1ac44da47614682fe6400c5-1280x720.jpg?accountingTag=WR",
         "loading": "https://wiki.leagueoflegends.com/en-us/images/Ekko_PsychicDetectiveLoading_WR.png?6043c",
         "tile": "https://wiki.leagueoflegends.com/en-us/images/Ekko_PsychicDetectiveSquare_WR.png?aacf0",
         "centered": "https://wiki.leagueoflegends.com/en-us/images/Ekko_PsychicDetectiveSkin_WR.jpg?73132"
@@ -89729,6 +89761,10 @@
         "name": "SPLENDOR OPUS MUNDO"
       },
       {
+        "champion": "EKKO",
+        "name": "SNOW DAY EKKO"
+      },
+      {
         "champion": "EVELYNN",
         "name": "GLORIOUS EVELYNN"
       },
@@ -89767,6 +89803,10 @@
       {
         "champion": "ZOE",
         "name": "CYPER POP ZOE"
+      },
+      {
+        "champion": "ZOE",
+        "name": "SNOW DAY ZOE"
       }
     ],
     "missingArtwork": [
