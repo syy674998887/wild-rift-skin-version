@@ -2767,7 +2767,7 @@
       ]
     }
   ],
-  "inferredTotal": 160,
+  "inferredTotal": 143,
   "inferred": [
     {
       "id": "wr:10002:12",
@@ -2821,15 +2821,6 @@
       "releaseDate": "2020-10-30",
       "version": "1.0",
       "patchStart": "2020-10-27",
-      "reason": "missing-patch-record"
-    },
-    {
-      "id": "wr:10031:14",
-      "name": "Prestige Select Crystal Rose Akali",
-      "nameZh": "臻藏 水晶玫瑰 阿卡丽",
-      "releaseDate": "2026-08-14",
-      "version": "7.2c",
-      "patchStart": "2026-08-12",
       "reason": "missing-patch-record"
     },
     {
@@ -3031,15 +3022,6 @@
       "reason": "missing-patch-record"
     },
     {
-      "id": "wr:10013:11",
-      "name": "Crystal Rose Diana",
-      "nameZh": "水晶玫瑰 黛安娜",
-      "releaseDate": "2026-08-14",
-      "version": "7.2c",
-      "patchStart": "2026-08-12",
-      "reason": "missing-patch-record"
-    },
-    {
       "id": "wr:10062:6",
       "name": "Mundo Mundo",
       "nameZh": "蒙多蒙多 蒙多医生",
@@ -3181,15 +3163,6 @@
       "releaseDate": "2026-02-13",
       "version": "7.0c",
       "patchStart": "2026-02-11",
-      "reason": "missing-patch-record"
-    },
-    {
-      "id": "wr:10054:11",
-      "name": "Island Vacation Gwen",
-      "nameZh": "碧空悠游 格温",
-      "releaseDate": "2026-07-24",
-      "version": "7.2a",
-      "patchStart": "2026-07-15",
       "reason": "missing-patch-record"
     },
     {
@@ -3346,39 +3319,12 @@
       "reason": "missing-patch-record"
     },
     {
-      "id": "wr:10007:9",
-      "name": "Island Vacation Karma",
-      "nameZh": "碧空悠游 卡尔玛",
-      "releaseDate": "2026-07-24",
-      "version": "7.2a",
-      "patchStart": "2026-07-15",
-      "reason": "missing-patch-record"
-    },
-    {
       "id": "wr:10103:5",
       "name": "Mind Control Kassadin",
       "nameZh": "大红按钮 卡萨丁",
       "releaseDate": "2026-11-20",
       "version": "7.3f",
       "patchStart": "2026-11-11",
-      "reason": "missing-patch-record"
-    },
-    {
-      "id": "wr:10095:12",
-      "name": "Summer Party Katarina Exquisite Edition",
-      "nameZh": "云栖锐想 卡特琳娜",
-      "releaseDate": "2026-07-24",
-      "version": "7.2a",
-      "patchStart": "2026-07-15",
-      "reason": "missing-patch-record"
-    },
-    {
-      "id": "wr:wiki:kayle:lumigraphcrypticdepth",
-      "name": "Lumigraph Cryptic Depth Kayle",
-      "nameZh": "Lumigraph Cryptic Depth Kayle",
-      "releaseDate": "2026-08-14",
-      "version": "7.2c",
-      "patchStart": "2026-08-12",
       "reason": "missing-patch-record"
     },
     {
@@ -3424,15 +3370,6 @@
       "releaseDate": "2021-11-24",
       "version": "2.5b",
       "patchStart": "2021-11-09",
-      "reason": "missing-patch-record"
-    },
-    {
-      "id": "wr:10044:9",
-      "name": "Crystal Rose Leona",
-      "nameZh": "水晶玫瑰 蕾欧娜",
-      "releaseDate": "2026-08-14",
-      "version": "7.2c",
-      "patchStart": "2026-08-12",
       "reason": "missing-patch-record"
     },
     {
@@ -3517,24 +3454,6 @@
       "reason": "missing-patch-record"
     },
     {
-      "id": "wr:10066:17",
-      "name": "Crystal Rose Miss Fortune",
-      "nameZh": "水晶玫瑰 厄运小姐",
-      "releaseDate": "2026-08-14",
-      "version": "7.2c",
-      "patchStart": "2026-08-12",
-      "reason": "missing-patch-record"
-    },
-    {
-      "id": "wr:wiki:missfortune:lumigraphcrypticdepth",
-      "name": "Lumigraph Cryptic Depth Miss Fortune",
-      "nameZh": "Lumigraph Cryptic Depth Miss Fortune",
-      "releaseDate": "2026-08-14",
-      "version": "7.2c",
-      "patchStart": "2026-08-12",
-      "reason": "missing-patch-record"
-    },
-    {
       "id": "wr:10035:4",
       "name": "Ashen Graveknight Mordekaiser",
       "nameZh": "灰烬骑士 莫德凯撒",
@@ -3553,24 +3472,6 @@
       "reason": "missing-patch-record"
     },
     {
-      "id": "wr:10028:15",
-      "name": "Island Vacation Morgana",
-      "nameZh": "碧空悠游 莫甘娜",
-      "releaseDate": "2026-07-24",
-      "version": "7.2a",
-      "patchStart": "2026-07-15",
-      "reason": "missing-patch-record"
-    },
-    {
-      "id": "wr:wiki:morgana:lumigraphcrypticdepth",
-      "name": "Lumigraph Cryptic Depth Morgana",
-      "nameZh": "Lumigraph Cryptic Depth Morgana",
-      "releaseDate": "2026-08-14",
-      "version": "7.2c",
-      "patchStart": "2026-08-12",
-      "reason": "missing-patch-record"
-    },
-    {
       "id": "wr:10091:6",
       "name": "Glorious Crimson Nami",
       "nameZh": "绯金鲛灵 娜美",
@@ -3586,15 +3487,6 @@
       "releaseDate": "2024-11-05",
       "version": "5.3a",
       "patchStart": "2024-10-31",
-      "reason": "missing-patch-record"
-    },
-    {
-      "id": "wr:10091:11",
-      "name": "Crystal Rose Nami",
-      "nameZh": "水晶玫瑰 娜美",
-      "releaseDate": "2026-08-14",
-      "version": "7.2c",
-      "patchStart": "2026-08-12",
       "reason": "missing-patch-record"
     },
     {
@@ -3677,15 +3569,6 @@
       "version": "7.1f",
       "patchStart": "2026-05-27",
       "reason": "announcement-only"
-    },
-    {
-      "id": "wr:wiki:pantheon:lumigraphcrypticdepth",
-      "name": "Lumigraph Cryptic Depth Pantheon",
-      "nameZh": "Lumigraph Cryptic Depth Pantheon",
-      "releaseDate": "2026-08-14",
-      "version": "7.2c",
-      "patchStart": "2026-08-12",
-      "reason": "missing-patch-record"
     },
     {
       "id": "wr:10076:1",
@@ -3823,15 +3706,6 @@
       "reason": "announcement-only"
     },
     {
-      "id": "wr:10047:12",
-      "name": "Prestige Crystal Rose Sona",
-      "nameZh": "至臻 水晶玫瑰 娑娜",
-      "releaseDate": "2026-08-14",
-      "version": "7.2c",
-      "patchStart": "2026-08-12",
-      "reason": "missing-patch-record"
-    },
-    {
       "id": "wr:10097:3",
       "name": "Winter Wonder Soraka",
       "nameZh": "冬境仙灵 索拉卡",
@@ -3868,15 +3742,6 @@
       "reason": "missing-patch-record"
     },
     {
-      "id": "wr:10024:7",
-      "name": "Island Vacation Syndra",
-      "nameZh": "碧空悠游 辛德拉",
-      "releaseDate": "2026-07-24",
-      "version": "7.2a",
-      "patchStart": "2026-07-15",
-      "reason": "missing-patch-record"
-    },
-    {
       "id": "wr:10128:8",
       "name": "Dragonblade Talon",
       "nameZh": "银龙裁决 泰隆",
@@ -3902,15 +3767,6 @@
       "version": "7.0d",
       "patchStart": "2026-03-04",
       "reason": "announcement-only"
-    },
-    {
-      "id": "wr:wiki:thresh:lumigraphcrypticdepth",
-      "name": "Lumigraph Cryptic Depth Thresh",
-      "nameZh": "Lumigraph Cryptic Depth Thresh",
-      "releaseDate": "2026-08-14",
-      "version": "7.2c",
-      "patchStart": "2026-08-12",
-      "reason": "missing-patch-record"
     },
     {
       "id": "wr:10015:4",
@@ -4153,15 +4009,6 @@
       "releaseDate": "2021-02-24",
       "version": "2.1",
       "patchStart": "2021-02-01",
-      "reason": "missing-patch-record"
-    },
-    {
-      "id": "wr:10037:16",
-      "name": "Crystal Rose Yasuo",
-      "nameZh": "水晶玫瑰 亚索",
-      "releaseDate": "2026-08-14",
-      "version": "7.2c",
-      "patchStart": "2026-08-12",
       "reason": "missing-patch-record"
     },
     {

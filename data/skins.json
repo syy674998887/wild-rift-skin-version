@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "game": "wild-rift",
   "region": "international",
-  "dataUpdatedAt": "2026-12-29T22:51:17.641Z",
+  "dataUpdatedAt": "2026-12-30T22:56:27.458Z",
   "totalSkins": 951,
   "totalChampions": 146,
-  "verifiedSkins": 695,
-  "inferredSkins": 160,
+  "verifiedSkins": 712,
+  "inferredSkins": 143,
   "unverifiedSkins": 96,
   "versions": [
     {
@@ -84,19 +84,19 @@
     {
       "version": "7.2c",
       "count": 12,
-      "releaseDate": null,
+      "releaseDate": "2026-08-12",
       "announcementDate": "2026-08-12"
     },
     {
       "version": "7.2b",
       "count": 1,
-      "releaseDate": null,
+      "releaseDate": "2026-07-29",
       "announcementDate": "2026-07-29"
     },
     {
       "version": "7.2a",
       "count": 5,
-      "releaseDate": null,
+      "releaseDate": "2026-07-15",
       "announcementDate": "2026-07-15"
     },
     {
@@ -4432,7 +4432,7 @@
         "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/73a68f4978a30db5eabb8b9c3ced77d2c286945d-1280x720.jpg?accountingTag=WR",
         "loading": "https://wiki.leagueoflegends.com/en-us/images/Teemo_AstronautLoading_WR.png?12704",
         "tile": "https://wiki.leagueoflegends.com/en-us/images/Teemo_AstronautSquare_WR.png?04923",
-        "centered": "https://wiki.leagueoflegends.com/en-us/images/Teemo_AstronautSkin_WR.png?0ec03"
+        "centered": "https://wiki.leagueoflegends.com/en-us/images/Teemo_AstronautSkin_WR.jpg?49a10"
       },
       "artFallback": {
         "uncentered": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Temmo_9.jpg",
@@ -4472,7 +4472,7 @@
         },
         {
           "label": "Wiki 原画",
-          "url": "https://wiki.leagueoflegends.com/en-us/File:Teemo_AstronautSkin_WR.png"
+          "url": "https://wiki.leagueoflegends.com/en-us/File:Teemo_AstronautSkin_WR.jpg"
         }
       ],
       "verificationReason": null
@@ -6050,7 +6050,7 @@
         "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/5789fbdda93f0cef4aef250aa93dfc2d9b89560d-1280x720.jpg?accountingTag=WR",
         "loading": "https://wiki.leagueoflegends.com/en-us/images/Malphite_WondertownLoading_WR.png?be188",
         "tile": "https://wiki.leagueoflegends.com/en-us/images/Malphite_WondertownSquare_WR.png?922e5",
-        "centered": "https://wiki.leagueoflegends.com/en-us/images/Malphite_WondertownSkin_WR.jpg?9b522"
+        "centered": "https://wiki.leagueoflegends.com/en-us/images/Malphite_WondertownSkin_WR.jpg?40854"
       },
       "artFallback": {
         "uncentered": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Malphite_10.jpg",
@@ -8567,10 +8567,12 @@
       "reportedReleaseDate": null,
       "patchEvidence": {
         "version": "7.2c",
-        "kind": "inferred",
-        "url": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-2c/",
-        "title": "Wild Rift Patch Notes 7.2c",
-        "patchDate": "2026-08-12"
+        "date": "2026-08-12",
+        "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=WR%3AV7.2c&oldid=4104065",
+        "revision": 4104065,
+        "title": "WR:V7.2c",
+        "kind": "wiki",
+        "announcementDate": "2026-08-12"
       },
       "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/1accd3c4a0123bdb41a5ca9f57969c2f1a25c6f1-1280x720.jpg?accountingTag=WR",
       "imageFallback": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Diana_11.jpg",
@@ -8578,7 +8580,7 @@
         "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/1accd3c4a0123bdb41a5ca9f57969c2f1a25c6f1-1280x720.jpg?accountingTag=WR",
         "loading": "https://wiki.leagueoflegends.com/en-us/images/Diana_CrystalRoseLoading_WR.png?1936c",
         "tile": "https://wiki.leagueoflegends.com/en-us/images/Diana_CrystalRoseSquare_WR.png?87667",
-        "centered": "https://wiki.leagueoflegends.com/en-us/images/Diana_CrystalRoseSkin_WR.jpg?00010"
+        "centered": "https://wiki.leagueoflegends.com/en-us/images/Diana_CrystalRoseSkin_WR.jpg?8073d"
       },
       "artFallback": {
         "uncentered": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Diana_11.jpg",
@@ -8645,10 +8647,12 @@
       "reportedReleaseDate": null,
       "patchEvidence": {
         "version": "7.2c",
-        "kind": "inferred",
-        "url": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-2c/",
-        "title": "Wild Rift Patch Notes 7.2c",
-        "patchDate": "2026-08-12"
+        "date": "2026-08-12",
+        "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=WR%3AV7.2c&oldid=4104065",
+        "revision": 4104065,
+        "title": "WR:V7.2c",
+        "kind": "wiki",
+        "announcementDate": "2026-08-12"
       },
       "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/cec0fe33176f880af2f1bde02743610f3f2f85ae-1280x720.jpg?accountingTag=WR",
       "imageFallback": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Leona_9.jpg",
@@ -8723,10 +8727,12 @@
       "reportedReleaseDate": null,
       "patchEvidence": {
         "version": "7.2c",
-        "kind": "inferred",
-        "url": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-2c/",
-        "title": "Wild Rift Patch Notes 7.2c",
-        "patchDate": "2026-08-12"
+        "date": "2026-08-12",
+        "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=WR%3AV7.2c&oldid=4104065",
+        "revision": 4104065,
+        "title": "WR:V7.2c",
+        "kind": "wiki",
+        "announcementDate": "2026-08-12"
       },
       "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/f6d416d7f9651026d2f62e9993ef274b2ce09061-1280x720.jpg?accountingTag=WR",
       "imageFallback": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Missfortune_17.jpg",
@@ -8801,10 +8807,12 @@
       "reportedReleaseDate": null,
       "patchEvidence": {
         "version": "7.2c",
-        "kind": "inferred",
-        "url": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-2c/",
-        "title": "Wild Rift Patch Notes 7.2c",
-        "patchDate": "2026-08-12"
+        "date": "2026-08-12",
+        "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=WR%3AV7.2c&oldid=4104065",
+        "revision": 4104065,
+        "title": "WR:V7.2c",
+        "kind": "wiki",
+        "announcementDate": "2026-08-12"
       },
       "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/ea0f7172145aaf1f4d4e4392c1f474447aed884f-1280x720.jpg?accountingTag=WR",
       "imageFallback": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Nami_11.jpg",
@@ -8812,7 +8820,7 @@
         "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/ea0f7172145aaf1f4d4e4392c1f474447aed884f-1280x720.jpg?accountingTag=WR",
         "loading": "https://wiki.leagueoflegends.com/en-us/images/Nami_CrystalRoseLoading_WR.png?e7113",
         "tile": "https://wiki.leagueoflegends.com/en-us/images/Nami_CrystalRoseSquare_WR.png?22394",
-        "centered": "https://wiki.leagueoflegends.com/en-us/images/Nami_CrystalRoseSkin_WR.jpg?02415"
+        "centered": "https://wiki.leagueoflegends.com/en-us/images/Nami_CrystalRoseSkin_WR.jpg?19d49"
       },
       "artFallback": {
         "uncentered": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Nami_11.jpg",
@@ -8879,10 +8887,12 @@
       "reportedReleaseDate": null,
       "patchEvidence": {
         "version": "7.2c",
-        "kind": "inferred",
-        "url": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-2c/",
-        "title": "Wild Rift Patch Notes 7.2c",
-        "patchDate": "2026-08-12"
+        "date": "2026-08-12",
+        "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=WR%3AV7.2c&oldid=4104065",
+        "revision": 4104065,
+        "title": "WR:V7.2c",
+        "kind": "wiki",
+        "announcementDate": "2026-08-12"
       },
       "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/4aec0c8fe779d9a40b5a66348b688e10be4b8663-1280x720.jpg?accountingTag=WR",
       "imageFallback": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Yasuo_16.jpg",
@@ -8955,10 +8965,12 @@
       "reportedReleaseDate": null,
       "patchEvidence": {
         "version": "7.2c",
-        "kind": "inferred",
-        "url": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-2c/",
-        "title": "Wild Rift Patch Notes 7.2c",
-        "patchDate": "2026-08-12"
+        "date": "2026-08-12",
+        "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=WR%3AV7.2c&oldid=4104065",
+        "revision": 4104065,
+        "title": "WR:V7.2c",
+        "kind": "wiki",
+        "announcementDate": "2026-08-12"
       },
       "image": "https://wiki.leagueoflegends.com/en-us/images/Kayle_LumigraphCrypticDepthSkin_WR.png?738af",
       "imageFallback": null,
@@ -9017,10 +9029,12 @@
       "reportedReleaseDate": null,
       "patchEvidence": {
         "version": "7.2c",
-        "kind": "inferred",
-        "url": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-2c/",
-        "title": "Wild Rift Patch Notes 7.2c",
-        "patchDate": "2026-08-12"
+        "date": "2026-08-12",
+        "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=WR%3AV7.2c&oldid=4104065",
+        "revision": 4104065,
+        "title": "WR:V7.2c",
+        "kind": "wiki",
+        "announcementDate": "2026-08-12"
       },
       "image": "https://wiki.leagueoflegends.com/en-us/images/Miss_Fortune_LumigraphCrypticDepthSkin_WR.png?edcc8",
       "imageFallback": null,
@@ -9079,10 +9093,12 @@
       "reportedReleaseDate": null,
       "patchEvidence": {
         "version": "7.2c",
-        "kind": "inferred",
-        "url": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-2c/",
-        "title": "Wild Rift Patch Notes 7.2c",
-        "patchDate": "2026-08-12"
+        "date": "2026-08-12",
+        "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=WR%3AV7.2c&oldid=4104065",
+        "revision": 4104065,
+        "title": "WR:V7.2c",
+        "kind": "wiki",
+        "announcementDate": "2026-08-12"
       },
       "image": "https://wiki.leagueoflegends.com/en-us/images/Morgana_LumigraphCrypticDepthSkin_WR.png?131de",
       "imageFallback": null,
@@ -9141,10 +9157,12 @@
       "reportedReleaseDate": null,
       "patchEvidence": {
         "version": "7.2c",
-        "kind": "inferred",
-        "url": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-2c/",
-        "title": "Wild Rift Patch Notes 7.2c",
-        "patchDate": "2026-08-12"
+        "date": "2026-08-12",
+        "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=WR%3AV7.2c&oldid=4104065",
+        "revision": 4104065,
+        "title": "WR:V7.2c",
+        "kind": "wiki",
+        "announcementDate": "2026-08-12"
       },
       "image": "https://wiki.leagueoflegends.com/en-us/images/Pantheon_LumigraphCrypticDepthSkin_WR.png?10ed0",
       "imageFallback": null,
@@ -9203,10 +9221,12 @@
       "reportedReleaseDate": null,
       "patchEvidence": {
         "version": "7.2c",
-        "kind": "inferred",
-        "url": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-2c/",
-        "title": "Wild Rift Patch Notes 7.2c",
-        "patchDate": "2026-08-12"
+        "date": "2026-08-12",
+        "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=WR%3AV7.2c&oldid=4104065",
+        "revision": 4104065,
+        "title": "WR:V7.2c",
+        "kind": "wiki",
+        "announcementDate": "2026-08-12"
       },
       "image": "https://wiki.leagueoflegends.com/en-us/images/Thresh_LumigraphCrypticDepthSkin_WR.png?d9327",
       "imageFallback": null,
@@ -9267,10 +9287,12 @@
       "reportedReleaseDate": null,
       "patchEvidence": {
         "version": "7.2c",
-        "kind": "inferred",
-        "url": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-2c/",
-        "title": "Wild Rift Patch Notes 7.2c",
-        "patchDate": "2026-08-12"
+        "date": "2026-08-12",
+        "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=WR%3AV7.2c&oldid=4104065",
+        "revision": 4104065,
+        "title": "WR:V7.2c",
+        "kind": "wiki",
+        "announcementDate": "2026-08-12"
       },
       "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/7f3cb03ea49d520089b24427bd57cab314e4bee2-1280x720.jpg?accountingTag=WR",
       "imageFallback": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Sona_12.jpg",
@@ -9278,7 +9300,7 @@
         "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/7f3cb03ea49d520089b24427bd57cab314e4bee2-1280x720.jpg?accountingTag=WR",
         "loading": "https://wiki.leagueoflegends.com/en-us/images/Sona_PrestigeCrystalRoseLoading_WR.png?4e08d",
         "tile": "https://wiki.leagueoflegends.com/en-us/images/Sona_PrestigeCrystalRoseSquare_WR.png?2e4df",
-        "centered": "https://wiki.leagueoflegends.com/en-us/images/Sona_PrestigeCrystalRoseSkin_WR.jpg?cbb7c"
+        "centered": "https://wiki.leagueoflegends.com/en-us/images/Sona_PrestigeCrystalRoseSkin_WR.jpg?34c4f"
       },
       "artFallback": {
         "uncentered": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Sona_12.jpg",
@@ -9345,10 +9367,12 @@
       "reportedReleaseDate": null,
       "patchEvidence": {
         "version": "7.2c",
-        "kind": "inferred",
-        "url": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-2c/",
-        "title": "Wild Rift Patch Notes 7.2c",
-        "patchDate": "2026-08-12"
+        "date": "2026-08-12",
+        "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=WR%3AV7.2c&oldid=4104065",
+        "revision": 4104065,
+        "title": "WR:V7.2c",
+        "kind": "wiki",
+        "announcementDate": "2026-08-12"
       },
       "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/96d0c7fc18211ba6e3b42125c68c2e7941b7a77e-1280x720.jpg?accountingTag=WR",
       "imageFallback": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Akali_14.jpg",
@@ -9424,8 +9448,8 @@
       "patchEvidence": {
         "version": "7.2b",
         "kind": "inferred",
-        "url": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-2b/",
-        "title": "Wild Rift Patch Notes 7.2b",
+        "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=WR%3AV7.2b&oldid=4104068",
+        "title": "WR:V7.2b",
         "patchDate": "2026-07-29"
       },
       "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/229f6829c4430531cbb763d5d862cea7c65b14bc-1280x720.jpg?accountingTag=WR",
@@ -9501,10 +9525,12 @@
       "reportedReleaseDate": null,
       "patchEvidence": {
         "version": "7.2a",
-        "kind": "inferred",
-        "url": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-2a/",
-        "title": "Wild Rift Patch Notes 7.2a",
-        "patchDate": "2026-07-15"
+        "date": "2026-07-15",
+        "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=WR%3AV7.2a&oldid=4104044",
+        "revision": 4104044,
+        "title": "WR:V7.2a",
+        "kind": "wiki",
+        "announcementDate": "2026-07-15"
       },
       "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/4f95cd386fc8726f9c038dd55751d5e0e3f6c396-1280x720.jpg?accountingTag=WR",
       "imageFallback": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Gwen_11.jpg",
@@ -9628,10 +9654,12 @@
       "reportedReleaseDate": null,
       "patchEvidence": {
         "version": "7.2a",
-        "kind": "inferred",
-        "url": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-2a/",
-        "title": "Wild Rift Patch Notes 7.2a",
-        "patchDate": "2026-07-15"
+        "date": "2026-07-15",
+        "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=WR%3AV7.2a&oldid=4104044",
+        "revision": 4104044,
+        "title": "WR:V7.2a",
+        "kind": "wiki",
+        "announcementDate": "2026-07-15"
       },
       "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/0243dba4c21230ba6f16c07f4af04eacbcaaa658-1280x720.jpg?accountingTag=WR",
       "imageFallback": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Karma_9.jpg",
@@ -9706,10 +9734,12 @@
       "reportedReleaseDate": null,
       "patchEvidence": {
         "version": "7.2a",
-        "kind": "inferred",
-        "url": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-2a/",
-        "title": "Wild Rift Patch Notes 7.2a",
-        "patchDate": "2026-07-15"
+        "date": "2026-07-15",
+        "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=WR%3AV7.2a&oldid=4104044",
+        "revision": 4104044,
+        "title": "WR:V7.2a",
+        "kind": "wiki",
+        "announcementDate": "2026-07-15"
       },
       "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/94153f45ef5ed2184269fd92a3b94fb8ab1a0c3e-1280x720.jpg?accountingTag=WR",
       "imageFallback": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Morgana_15.jpg",
@@ -9784,10 +9814,12 @@
       "reportedReleaseDate": null,
       "patchEvidence": {
         "version": "7.2a",
-        "kind": "inferred",
-        "url": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-2a/",
-        "title": "Wild Rift Patch Notes 7.2a",
-        "patchDate": "2026-07-15"
+        "date": "2026-07-15",
+        "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=WR%3AV7.2a&oldid=4104044",
+        "revision": 4104044,
+        "title": "WR:V7.2a",
+        "kind": "wiki",
+        "announcementDate": "2026-07-15"
       },
       "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/4d6f50b990dd578e834957fa4a7ed7ca377bf129-1280x720.jpg?accountingTag=WR",
       "imageFallback": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Syndra_7.jpg",
@@ -9862,10 +9894,12 @@
       "reportedReleaseDate": null,
       "patchEvidence": {
         "version": "7.2a",
-        "kind": "inferred",
-        "url": "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-2a/",
-        "title": "Wild Rift Patch Notes 7.2a",
-        "patchDate": "2026-07-15"
+        "date": "2026-07-15",
+        "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=WR%3AV7.2a&oldid=4104044",
+        "revision": 4104044,
+        "title": "WR:V7.2a",
+        "kind": "wiki",
+        "announcementDate": "2026-07-15"
       },
       "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/adfb0a641096e01427c01314c5148ee36d839330-1280x720.jpg?accountingTag=WR",
       "imageFallback": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Katarina_12.jpg",
@@ -15518,7 +15552,7 @@
         "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/bad48b6759be17d9debb183d37c5c52b9b0d8584-1280x720.jpg?accountingTag=WR",
         "loading": "https://wiki.leagueoflegends.com/en-us/images/Gwen_BattleCatExquisiteEditionLoading_WR.png?d52b6",
         "tile": "https://wiki.leagueoflegends.com/en-us/images/Gwen_BattleCatExquisiteEditionSquare_WR.png?58f92",
-        "centered": "https://wiki.leagueoflegends.com/en-us/images/Gwen_BattleCatExquisiteEditionSkin_WR.jpg?e6780"
+        "centered": "https://wiki.leagueoflegends.com/en-us/images/Gwen_BattleCatExquisiteEditionSkin_WR.jpg?f3443"
       },
       "artFallback": {
         "uncentered": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Gwen_9.jpg",
@@ -16303,7 +16337,7 @@
         "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/14045a8407364ebe29040709c99588f85bc97a71-1280x720.jpg?accountingTag=WR",
         "loading": "https://wiki.leagueoflegends.com/en-us/images/Lux_PrestigeSelectLoveConfessionLoading_WR.png?00c28",
         "tile": "https://wiki.leagueoflegends.com/en-us/images/Lux_PrestigeSelectLoveConfessionSquare_WR.png?3098d",
-        "centered": "https://wiki.leagueoflegends.com/en-us/images/Lux_PrestigeSelectLoveConfessionSkin_WR.jpg?89220"
+        "centered": "https://wiki.leagueoflegends.com/en-us/images/Lux_PrestigeSelectLoveConfessionSkin_WR.jpg?da679"
       },
       "artFallback": {
         "uncentered": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Lux_21.jpg",
@@ -18192,7 +18226,7 @@
         "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/1c04027437d09704e5a6254a6b73ea5525c94155-1280x720.jpg?accountingTag=WR",
         "loading": "https://wiki.leagueoflegends.com/en-us/images/Zed_GalaxySlayerExquisiteEditionLoading_WR.png?39f85",
         "tile": "https://wiki.leagueoflegends.com/en-us/images/Zed_GalaxySlayerExquisiteEditionSquare_WR.png?53089",
-        "centered": "https://wiki.leagueoflegends.com/en-us/images/Zed_GalaxySlayerExquisiteEditionSkin_WR.jpg?c5b52"
+        "centered": "https://wiki.leagueoflegends.com/en-us/images/Zed_GalaxySlayerExquisiteEditionSkin_WR.jpg?a906e"
       },
       "artFallback": {
         "uncentered": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Zed_10.jpg",
@@ -31625,7 +31659,7 @@
         "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/bbe015af3e4bc5014fa2da0de5f3f5370d096319-1280x720.jpg?accountingTag=WR",
         "loading": "https://wiki.leagueoflegends.com/en-us/images/Ekko_FirelightLoading_WR.png?7fefe",
         "tile": "https://wiki.leagueoflegends.com/en-us/images/Ekko_FirelightSquare_WR.png?296e5",
-        "centered": "https://wiki.leagueoflegends.com/en-us/images/Ekko_FirelightSkin_WR.jpg?01912"
+        "centered": "https://wiki.leagueoflegends.com/en-us/images/Ekko_FirelightSkin_WR.jpg?dc0e3"
       },
       "artFallback": {
         "uncentered": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Ekko_10.jpg",
@@ -34619,7 +34653,7 @@
         "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data/28a559dfaa320f5b9641c3dc116fe3f6f9cea155-1280x720.jpg?accountingTag=WR",
         "loading": "https://wiki.leagueoflegends.com/en-us/images/Yone_FiendQuellerLoading_WR.png?76b17",
         "tile": "https://wiki.leagueoflegends.com/en-us/images/Yone_FiendQuellerSquare_WR.png?8f74e",
-        "centered": "https://wiki.leagueoflegends.com/en-us/images/Yone_FiendQuellerSkin_WR.jpg?34af9"
+        "centered": "https://wiki.leagueoflegends.com/en-us/images/Yone_FiendQuellerSkin_WR.jpg?cdfc9"
       },
       "artFallback": {
         "uncentered": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Yone_7.jpg",
@@ -41346,7 +41380,7 @@
         "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data/89c104e9eb5d80f500a0e29bdc07b50d6adfc2d8-1280x720.jpg?accountingTag=WR",
         "loading": "https://wiki.leagueoflegends.com/en-us/images/Aatrox_DragonLanternLoading_WR.png?0f952",
         "tile": "https://wiki.leagueoflegends.com/en-us/images/Aatrox_DragonLanternSquare_WR.png?db135",
-        "centered": "https://wiki.leagueoflegends.com/en-us/images/Aatrox_DragonLanternSkin_WR.jpg?44269"
+        "centered": "https://wiki.leagueoflegends.com/en-us/images/Aatrox_DragonLanternSkin_WR.jpg?7c631"
       },
       "artFallback": {
         "uncentered": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Aatrox_6.jpg",
@@ -52125,7 +52159,7 @@
         "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data/364582af1ce616708d664c06ae14c1fe524515be-1280x720.jpg?accountingTag=WR",
         "loading": "https://wiki.leagueoflegends.com/en-us/images/Seraphine_OceanSongLoading_WR.png?c48b5",
         "tile": "https://wiki.leagueoflegends.com/en-us/images/Seraphine_OceanSongSquare_WR.png?472ad",
-        "centered": "https://wiki.leagueoflegends.com/en-us/images/Seraphine_OceanSongSkin_WR.jpg?e8859"
+        "centered": "https://wiki.leagueoflegends.com/en-us/images/Seraphine_OceanSongSkin_WR.jpg?d3fb9"
       },
       "artFallback": {
         "uncentered": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Seraphine_4.jpg",
@@ -55174,7 +55208,7 @@
         "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data/048aa60f00788a93b8246bb9c43005cc408ab50f-1280x720.jpg?accountingTag=WR",
         "loading": "https://wiki.leagueoflegends.com/en-us/images/Seraphine_MythmakerLoading_WR.png?0874f",
         "tile": "https://wiki.leagueoflegends.com/en-us/images/Seraphine_MythmakerSquare_WR.png?6000f",
-        "centered": "https://wiki.leagueoflegends.com/en-us/images/Seraphine_MythmakerSkin_WR.jpg?4aa25"
+        "centered": "https://wiki.leagueoflegends.com/en-us/images/Seraphine_MythmakerSkin_WR.jpg?badf0"
       },
       "artFallback": {
         "uncentered": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Seraphine_3.jpg",
@@ -59174,10 +59208,10 @@
         "kind": "wiki",
         "announcementDate": "2022-07-27"
       },
-      "image": "https://wiki.leagueoflegends.com/en-us/images/Katarina_WarringKingdomsSkin_WR.jpg?4527c",
+      "image": "https://wiki.leagueoflegends.com/en-us/images/Katarina_WarringKingdomsSkin_WR.jpg?31f90",
       "imageFallback": null,
       "art": {
-        "uncentered": "https://wiki.leagueoflegends.com/en-us/images/Katarina_WarringKingdomsSkin_WR.jpg?4527c",
+        "uncentered": "https://wiki.leagueoflegends.com/en-us/images/Katarina_WarringKingdomsSkin_WR.jpg?31f90",
         "loading": "https://wiki.leagueoflegends.com/en-us/images/Katarina_WarringKingdomsLoading_WR.png?e3c28",
         "tile": "https://wiki.leagueoflegends.com/en-us/images/Katarina_WarringKingdomsSquare_WR.png?bee90"
       },
@@ -60334,7 +60368,7 @@
         "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data/10f7a3e42991ded9859ebe526f7b96fc51895cb3-1280x720.jpg?accountingTag=WR",
         "loading": "https://wiki.leagueoflegends.com/en-us/images/Seraphine_StarGuardianLoading_WR.png?dfa60",
         "tile": "https://wiki.leagueoflegends.com/en-us/images/Seraphine_StarGuardianSquare_WR.png?89fc6",
-        "centered": "https://wiki.leagueoflegends.com/en-us/images/Seraphine_StarGuardianSkin_WR.jpg?656c3"
+        "centered": "https://wiki.leagueoflegends.com/en-us/images/Seraphine_StarGuardianSkin_WR.jpg?b10ed"
       },
       "artFallback": {
         "uncentered": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Seraphine_2.jpg",
@@ -61161,7 +61195,7 @@
         "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data/fc3d80306b41656fc50a90dff9d609dff41b62e7-1280x720.jpg?accountingTag=WR",
         "loading": "https://wiki.leagueoflegends.com/en-us/images/Katarina_ResistanceLoading_WR.png?7c507",
         "tile": "https://wiki.leagueoflegends.com/en-us/images/Katarina_ResistanceSquare_WR.png?17573",
-        "centered": "https://wiki.leagueoflegends.com/en-us/images/Katarina_ResistanceSkin_WR.jpg?5526b"
+        "centered": "https://wiki.leagueoflegends.com/en-us/images/Katarina_ResistanceSkin_WR.jpg?a68e4"
       },
       "artFallback": {
         "uncentered": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Katarina_10.jpg",
@@ -65644,7 +65678,7 @@
         "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data/801054337dbc72fde81f1c65a3ddd3625976aa1d-1280x720.jpg?accountingTag=WR",
         "loading": "https://wiki.leagueoflegends.com/en-us/images/Katarina_PROJECTLoading_WR.png?e7e0c",
         "tile": "https://wiki.leagueoflegends.com/en-us/images/Katarina_PROJECTSquare_WR.png?2a34c",
-        "centered": "https://wiki.leagueoflegends.com/en-us/images/Katarina_PROJECTSkin_WR.jpg?f34be"
+        "centered": "https://wiki.leagueoflegends.com/en-us/images/Katarina_PROJECTSkin_WR.jpg?0f47d"
       },
       "artFallback": {
         "uncentered": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Katarina_2.jpg",
@@ -65891,7 +65925,7 @@
         "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data/ec8ba6842e8371790c94435702cb7e9fc426f031-1280x720.jpg?accountingTag=WR",
         "loading": "https://wiki.leagueoflegends.com/en-us/images/Braum_SantaLoading_WR.png?985b9",
         "tile": "https://wiki.leagueoflegends.com/en-us/images/Braum_SantaSquare_WR.png?280d5",
-        "centered": "https://wiki.leagueoflegends.com/en-us/images/Braum_SantaSkin_WR.jpg?5cef7"
+        "centered": "https://wiki.leagueoflegends.com/en-us/images/Braum_SantaSkin_WR.jpg?fb863"
       },
       "artFallback": {
         "uncentered": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Braum_5.jpg",
@@ -68803,7 +68837,7 @@
         "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data/a268db69adf9b286207a563946e1bbe4c2c8ddde-1280x720.jpg?accountingTag=WR",
         "loading": "https://wiki.leagueoflegends.com/en-us/images/Aurelion_Sol_StormDragonLoading_WR.png?9ebca",
         "tile": "https://wiki.leagueoflegends.com/en-us/images/Aurelion_Sol_StormDragonSquare_WR.png?6465d",
-        "centered": "https://wiki.leagueoflegends.com/en-us/images/Aurelion_Sol_StormDragonSkin_WR.jpg?b0a07"
+        "centered": "https://wiki.leagueoflegends.com/en-us/images/Aurelion_Sol_StormDragonSkin_WR.jpg?9469a"
       },
       "artFallback": {
         "uncentered": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/AurelionSol_3.jpg",
@@ -71093,7 +71127,7 @@
         "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data/916a63a4a650b31dfe9549f13e9401e2bdfc83e7-1280x720.jpg?accountingTag=WR",
         "loading": "https://wiki.leagueoflegends.com/en-us/images/Katarina_BattleAcademiaLoading_WR.png?8d220",
         "tile": "https://wiki.leagueoflegends.com/en-us/images/Katarina_BattleAcademiaSquare_WR.png?90845",
-        "centered": "https://wiki.leagueoflegends.com/en-us/images/Katarina_BattleAcademiaSkin_WR.jpg?f6d41"
+        "centered": "https://wiki.leagueoflegends.com/en-us/images/Katarina_BattleAcademiaSkin_WR.jpg?417b4"
       },
       "artFallback": {
         "uncentered": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Katarina_6.jpg",
@@ -75808,7 +75842,7 @@
         "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data/93e2e9ead039836dc8927b1affb19ede455efe80-1280x720.jpg?accountingTag=WR",
         "loading": "https://wiki.leagueoflegends.com/en-us/images/Katarina_BilgewaterLoading_WR.png?c9e4c",
         "tile": "https://wiki.leagueoflegends.com/en-us/images/Katarina_BilgewaterSquare_WR.png?eba6e",
-        "centered": "https://wiki.leagueoflegends.com/en-us/images/Katarina_BilgewaterSkin_WR.jpg?9e9da"
+        "centered": "https://wiki.leagueoflegends.com/en-us/images/Katarina_BilgewaterSkin_WR.jpg?71b68"
       },
       "artFallback": {
         "uncentered": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Katarina_7.jpg",
@@ -75888,7 +75922,7 @@
         "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data/7c0e8b9c6c4ac793ae24e9105f88868b078569b4-1280x720.jpg?accountingTag=WR",
         "loading": "https://wiki.leagueoflegends.com/en-us/images/Katarina_DeathSwornLoading_WR.png?36c13",
         "tile": "https://wiki.leagueoflegends.com/en-us/images/Katarina_DeathSwornSquare_WR.png?2d5fe",
-        "centered": "https://wiki.leagueoflegends.com/en-us/images/Katarina_DeathSwornSkin_WR.jpg?5f5c0"
+        "centered": "https://wiki.leagueoflegends.com/en-us/images/Katarina_DeathSwornSkin_WR.jpg?6966d"
       },
       "artFallback": {
         "uncentered": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Katarina_4.jpg",
@@ -75968,7 +76002,7 @@
         "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data/db9c798e19cbc789e0eb075f6ac2c4ac64b63099-1280x720.jpg?accountingTag=WR",
         "loading": "https://wiki.leagueoflegends.com/en-us/images/Braum_ElTigreLoading_WR.png?6906b",
         "tile": "https://wiki.leagueoflegends.com/en-us/images/Braum_ElTigreSquare_WR.png?76085",
-        "centered": "https://wiki.leagueoflegends.com/en-us/images/Braum_ElTigreSkin_WR.jpg?5da8d"
+        "centered": "https://wiki.leagueoflegends.com/en-us/images/Braum_ElTigreSkin_WR.jpg?7c921"
       },
       "artFallback": {
         "uncentered": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Braum_4.jpg",
@@ -79679,7 +79713,7 @@
         "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data/2168fc6847ec4afdbdb63db5c69578e7e07a0226-1280x720.jpg?accountingTag=WR",
         "loading": "https://wiki.leagueoflegends.com/en-us/images/Braum_BraumLionheartLoading_WR.png?b49c3",
         "tile": "https://wiki.leagueoflegends.com/en-us/images/Braum_BraumLionheartSquare_WR.png?fce85",
-        "centered": "https://wiki.leagueoflegends.com/en-us/images/Braum_BraumLionheartSkin_WR.jpg?b7716"
+        "centered": "https://wiki.leagueoflegends.com/en-us/images/Braum_BraumLionheartSkin_WR.jpg?1eb9e"
       },
       "artFallback": {
         "uncentered": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Braum_3.jpg",
@@ -81276,7 +81310,7 @@
         "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data/e4e6e6d969f18df9c1b20639d8505ae0e2ddae13-1280x720.jpg?accountingTag=WR",
         "loading": "https://wiki.leagueoflegends.com/en-us/images/Seraphine_KDAALLOUTLoading_WR.png?f4946",
         "tile": "https://wiki.leagueoflegends.com/en-us/images/Seraphine_KDAALLOUTSquare_WR.png?b497b",
-        "centered": "https://wiki.leagueoflegends.com/en-us/images/Seraphine_KDAALLOUTSkin_WR.jpg?f682b"
+        "centered": "https://wiki.leagueoflegends.com/en-us/images/Seraphine_KDAALLOUTSkin_WR.jpg?2d40c"
       },
       "artFallback": {
         "uncentered": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Seraphine_1.jpg",
@@ -82041,7 +82075,7 @@
         "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data/42a5a8d90757b99af36ec57266470d0c9613918c-1280x720.jpg?accountingTag=WR",
         "loading": "https://wiki.leagueoflegends.com/en-us/images/Aurelion_Sol_AshenLordLoading_WR.png?93739",
         "tile": "https://wiki.leagueoflegends.com/en-us/images/Aurelion_Sol_AshenLordSquare_WR.png?cc54d",
-        "centered": "https://wiki.leagueoflegends.com/en-us/images/Aurelion_Sol_AshenLordSkin_WR.jpg?008a2"
+        "centered": "https://wiki.leagueoflegends.com/en-us/images/Aurelion_Sol_AshenLordSkin_WR.jpg?a4fc8"
       },
       "artFallback": {
         "uncentered": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/AurelionSol_2.jpg",
@@ -83258,7 +83292,7 @@
         "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data/1724404d797cc0acf37071f90edc752edd989686-1280x720.jpg?accountingTag=WR",
         "loading": "https://wiki.leagueoflegends.com/en-us/images/Braum_CrimeCityLoading_WR.png?244a2",
         "tile": "https://wiki.leagueoflegends.com/en-us/images/Braum_CrimeCitySquare_WR.png?7a3b1",
-        "centered": "https://wiki.leagueoflegends.com/en-us/images/Braum_CrimeCitySkin_WR.jpg?96203"
+        "centered": "https://wiki.leagueoflegends.com/en-us/images/Braum_CrimeCitySkin_WR.jpg?a6838"
       },
       "artFallback": {
         "uncentered": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Braum_2.jpg",
@@ -84292,7 +84326,7 @@
         "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data/227c2754b3c155a4b2a3dc9310fad8282891ca7e-1280x720.jpg?accountingTag=WR",
         "loading": "https://wiki.leagueoflegends.com/en-us/images/Braum_DragonslayerLoading_WR.png?ded4a",
         "tile": "https://wiki.leagueoflegends.com/en-us/images/Braum_DragonslayerSquare_WR.png?945da",
-        "centered": "https://wiki.leagueoflegends.com/en-us/images/Braum_DragonslayerSkin_WR.jpg?fe62d"
+        "centered": "https://wiki.leagueoflegends.com/en-us/images/Braum_DragonslayerSkin_WR.jpg?75725"
       },
       "artFallback": {
         "uncentered": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Braum_1.jpg",
@@ -86635,7 +86669,7 @@
         "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data/a87190f5274bc24dfc5b1ec389f7748fbb73a1cc-1280x720.jpg?accountingTag=WR",
         "loading": "https://wiki.leagueoflegends.com/en-us/images/Aurelion_Sol_MechaLoading_WR.png?68ec2",
         "tile": "https://wiki.leagueoflegends.com/en-us/images/Aurelion_Sol_MechaSquare_WR.png?f5de2",
-        "centered": "https://wiki.leagueoflegends.com/en-us/images/Aurelion_Sol_MechaSkin_WR.jpg?c7229"
+        "centered": "https://wiki.leagueoflegends.com/en-us/images/Aurelion_Sol_MechaSkin_WR.jpg?f162e"
       },
       "artFallback": {
         "uncentered": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/AurelionSol_1.jpg",
@@ -90058,7 +90092,7 @@
     "championIndex": "https://wildrift.leagueoflegends.com/en-us/champions/",
     "localization": "https://game.gtimg.cn/images/lgamem/act/lrlib/js/skins/skins.js",
     "cnFileTime": "2026-12-24 19:18:48",
-    "patchPages": 135,
+    "patchPages": 138,
     "officialPatchPages": 154
   },
   "diagnostics": {
