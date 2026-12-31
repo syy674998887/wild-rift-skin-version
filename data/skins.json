@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "game": "wild-rift",
   "region": "international",
-  "dataUpdatedAt": "2026-12-30T22:56:27.458Z",
+  "dataUpdatedAt": "2026-12-31T22:50:37.679Z",
   "totalSkins": 951,
   "totalChampions": 146,
   "verifiedSkins": 712,
@@ -1930,7 +1930,7 @@
     {
       "id": "wr:10017:8",
       "name": "Fireworks Launcher Kha'Zix",
-      "nameZh": "Fireworks Launcher Kha'Zix",
+      "nameZh": "一触即发 卡兹克",
       "aliases": [],
       "champion": "Kha'Zix",
       "championZh": "卡兹克",
@@ -1939,7 +1939,7 @@
       "skinNumber": 8,
       "wikiChampionId": 10017,
       "wikiSkinId": 8,
-      "cnSkinId": null,
+      "cnSkinId": "1001709",
       "version": "upcoming",
       "plannedVersion": null,
       "status": "upcoming",
@@ -1953,12 +1953,15 @@
         "loading": "https://wiki.leagueoflegends.com/en-us/images/Kha%27Zix_FireworksLauncherLoading_WR.png?6deab",
         "tile": "https://wiki.leagueoflegends.com/en-us/images/Kha%27Zix_FireworksLauncherSquare_WR.png?30f64"
       },
-      "artFallback": {},
+      "artFallback": {
+        "uncentered": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Khazix_8.jpg",
+        "loading": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1001709.png"
+      },
       "artPending": false,
       "artSource": "League Wiki (Wild Rift)",
-      "rarity": null,
-      "rarityRegion": null,
-      "raritySource": null,
+      "rarity": "Epic",
+      "rarityRegion": "cn",
+      "raritySource": "https://game.gtimg.cn/images/lgamem/act/lrlib/js/skins/skins.js",
       "legacy": false,
       "availability": "Upcoming",
       "distribution": "Unknown",
@@ -1969,12 +1972,17 @@
         "Lunar Revel: Firecracker"
       ],
       "sources": [
-        "wiki"
+        "wiki",
+        "tencent"
       ],
       "sourceLinks": [
         {
           "label": "Wiki",
           "url": "https://wiki.leagueoflegends.com/en-us/index.php?title=Module%3ASkinDataWR%2Fdata&oldid=4103816"
+        },
+        {
+          "label": "中文名称 / CN",
+          "url": "https://game.gtimg.cn/images/lgamem/act/lrlib/js/skins/skins.js"
         },
         {
           "label": "Wiki 原画",
@@ -3656,7 +3664,7 @@
     {
       "id": "wr:10131:6",
       "name": "Dark Iconoclast Warwick",
-      "nameZh": "Dark Iconoclast Warwick",
+      "nameZh": "圣咒猎影 沃里克",
       "aliases": [
         "DARK ICONOCLAST WARWICK"
       ],
@@ -3667,7 +3675,7 @@
       "skinNumber": 6,
       "wikiChampionId": 10131,
       "wikiSkinId": 6,
-      "cnSkinId": null,
+      "cnSkinId": "1013107",
       "version": "7.3h",
       "plannedVersion": null,
       "status": "released",
@@ -3681,19 +3689,22 @@
         "patchDate": "2026-12-09"
       },
       "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/4e822e6762b0832df31ab127535a157bb4526ab9-1280x720.jpg?accountingTag=WR",
-      "imageFallback": null,
+      "imageFallback": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Warwick_6.jpg",
       "art": {
         "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/4e822e6762b0832df31ab127535a157bb4526ab9-1280x720.jpg?accountingTag=WR",
         "loading": "https://wiki.leagueoflegends.com/en-us/images/Warwick_DarkIconoclastLoading_WR.png?ad82d",
         "tile": "https://wiki.leagueoflegends.com/en-us/images/Warwick_DarkIconoclastSquare_WR.png?dff73",
         "centered": "https://wiki.leagueoflegends.com/en-us/images/Warwick_DarkIconoclastSkin_WR.jpg?aa588"
       },
-      "artFallback": {},
+      "artFallback": {
+        "uncentered": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Warwick_6.jpg",
+        "loading": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1013107.png"
+      },
       "artPending": false,
       "artSource": "Wild Rift official",
-      "rarity": null,
-      "rarityRegion": null,
-      "raritySource": null,
+      "rarity": "Standard",
+      "rarityRegion": "cn",
+      "raritySource": "https://game.gtimg.cn/images/lgamem/act/lrlib/js/skins/skins.js",
       "legacy": false,
       "availability": "Limited",
       "distribution": "5.1635% drop rate from Iconoclast 2026 Chest or 8 Iconoclast Coins tokens",
@@ -3705,7 +3716,8 @@
       ],
       "sources": [
         "wiki",
-        "official"
+        "official",
+        "tencent"
       ],
       "sourceLinks": [
         {
@@ -3717,6 +3729,10 @@
           "url": "https://wildrift.leagueoflegends.com/en-us/champions/warwick/"
         },
         {
+          "label": "中文名称 / CN",
+          "url": "https://game.gtimg.cn/images/lgamem/act/lrlib/js/skins/skins.js"
+        },
+        {
           "label": "Wiki 原画",
           "url": "https://wiki.leagueoflegends.com/en-us/File:Warwick_DarkIconoclastSkin_WR.jpg"
         }
@@ -3726,7 +3742,7 @@
     {
       "id": "wr:10002:12",
       "name": "Iconoclast Aatrox",
-      "nameZh": "Iconoclast Aatrox",
+      "nameZh": "圣咒斩翼 亚托克斯",
       "aliases": [
         "ICONOCLAST AATROX"
       ],
@@ -3737,7 +3753,7 @@
       "skinNumber": 12,
       "wikiChampionId": 10002,
       "wikiSkinId": 12,
-      "cnSkinId": null,
+      "cnSkinId": "1000213",
       "version": "7.3h",
       "plannedVersion": null,
       "status": "released",
@@ -3751,19 +3767,22 @@
         "patchDate": "2026-12-09"
       },
       "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/d3dca73b0b8d264e9853f3c53395407b42e80261-1280x720.jpg?accountingTag=WR",
-      "imageFallback": null,
+      "imageFallback": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Aatrox_12.jpg",
       "art": {
         "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/d3dca73b0b8d264e9853f3c53395407b42e80261-1280x720.jpg?accountingTag=WR",
         "loading": "https://wiki.leagueoflegends.com/en-us/images/Aatrox_IconoclastLoading_WR.png?b586f",
         "tile": "https://wiki.leagueoflegends.com/en-us/images/Aatrox_IconoclastSquare_WR.png?b22b4",
         "centered": "https://wiki.leagueoflegends.com/en-us/images/Aatrox_IconoclastSkin_WR.jpg?1c593"
       },
-      "artFallback": {},
+      "artFallback": {
+        "uncentered": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Aatrox_12.jpg",
+        "loading": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1000213.png"
+      },
       "artPending": false,
       "artSource": "Wild Rift official",
-      "rarity": null,
-      "rarityRegion": null,
-      "raritySource": null,
+      "rarity": "Archive",
+      "rarityRegion": "cn",
+      "raritySource": "https://game.gtimg.cn/images/lgamem/act/lrlib/js/skins/skins.js",
       "legacy": false,
       "availability": "Limited",
       "distribution": "0.0172% drop rate from Iconoclast 2026 Chest or 650 Iconoclast Coins tokens",
@@ -3775,7 +3794,8 @@
       ],
       "sources": [
         "wiki",
-        "official"
+        "official",
+        "tencent"
       ],
       "sourceLinks": [
         {
@@ -3787,6 +3807,10 @@
           "url": "https://wildrift.leagueoflegends.com/en-us/champions/aatrox/"
         },
         {
+          "label": "中文名称 / CN",
+          "url": "https://game.gtimg.cn/images/lgamem/act/lrlib/js/skins/skins.js"
+        },
+        {
           "label": "Wiki 原画",
           "url": "https://wiki.leagueoflegends.com/en-us/File:Aatrox_IconoclastSkin_WR.jpg"
         }
@@ -3796,7 +3820,7 @@
     {
       "id": "wr:10010:14",
       "name": "Iconoclast Vayne",
-      "nameZh": "Iconoclast Vayne",
+      "nameZh": "圣咒裁罚 薇恩",
       "aliases": [
         "ICONOCLAST VAYNE"
       ],
@@ -3807,7 +3831,7 @@
       "skinNumber": 14,
       "wikiChampionId": 10010,
       "wikiSkinId": 14,
-      "cnSkinId": null,
+      "cnSkinId": "1001015",
       "version": "7.3h",
       "plannedVersion": null,
       "status": "released",
@@ -3821,19 +3845,22 @@
         "patchDate": "2026-12-09"
       },
       "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/e4b2b5255f92d3dd3790e1d1c57d5c256240731e-1280x720.jpg?accountingTag=WR",
-      "imageFallback": null,
+      "imageFallback": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Vayne_14.jpg",
       "art": {
         "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/e4b2b5255f92d3dd3790e1d1c57d5c256240731e-1280x720.jpg?accountingTag=WR",
         "loading": "https://wiki.leagueoflegends.com/en-us/images/Vayne_IconoclastLoading_WR.png?cdec1",
         "tile": "https://wiki.leagueoflegends.com/en-us/images/Vayne_IconoclastSquare_WR.png?d5801",
         "centered": "https://wiki.leagueoflegends.com/en-us/images/Vayne_IconoclastSkin_WR.jpg?bfd10"
       },
-      "artFallback": {},
+      "artFallback": {
+        "uncentered": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Vayne_14.jpg",
+        "loading": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1001015.png"
+      },
       "artPending": false,
       "artSource": "Wild Rift official",
-      "rarity": null,
-      "rarityRegion": null,
-      "raritySource": null,
+      "rarity": "Archive",
+      "rarityRegion": "cn",
+      "raritySource": "https://game.gtimg.cn/images/lgamem/act/lrlib/js/skins/skins.js",
       "legacy": false,
       "availability": "Limited",
       "distribution": "0.0172% drop rate from Iconoclast 2026 Chest or 650 Iconoclast Coins tokens",
@@ -3845,7 +3872,8 @@
       ],
       "sources": [
         "wiki",
-        "official"
+        "official",
+        "tencent"
       ],
       "sourceLinks": [
         {
@@ -3857,6 +3885,10 @@
           "url": "https://wildrift.leagueoflegends.com/en-us/champions/vayne/"
         },
         {
+          "label": "中文名称 / CN",
+          "url": "https://game.gtimg.cn/images/lgamem/act/lrlib/js/skins/skins.js"
+        },
+        {
           "label": "Wiki 原画",
           "url": "https://wiki.leagueoflegends.com/en-us/File:Vayne_IconoclastSkin_WR.jpg"
         }
@@ -3866,7 +3898,7 @@
     {
       "id": "wr:10131:7",
       "name": "Light Iconoclast Warwick",
-      "nameZh": "Light Iconoclast Warwick",
+      "nameZh": "圣咒猎辉 沃里克",
       "aliases": [
         "LIGHT ICONOCLAST WARWICK"
       ],
@@ -3877,7 +3909,7 @@
       "skinNumber": 7,
       "wikiChampionId": 10131,
       "wikiSkinId": 7,
-      "cnSkinId": null,
+      "cnSkinId": "1013108",
       "version": "7.3h",
       "plannedVersion": null,
       "status": "released",
@@ -3891,19 +3923,22 @@
         "patchDate": "2026-12-09"
       },
       "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/160771489c7d732a3584fc870ad1a11f1e95bf61-1280x720.jpg?accountingTag=WR",
-      "imageFallback": null,
+      "imageFallback": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Warwick_7.jpg",
       "art": {
         "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/160771489c7d732a3584fc870ad1a11f1e95bf61-1280x720.jpg?accountingTag=WR",
         "loading": "https://wiki.leagueoflegends.com/en-us/images/Warwick_LightIconoclastLoading_WR.png?80950",
         "tile": "https://wiki.leagueoflegends.com/en-us/images/Warwick_LightIconoclastSquare_WR.png?5a62f",
         "centered": "https://wiki.leagueoflegends.com/en-us/images/Warwick_LightIconoclastSkin_WR.jpg?3b478"
       },
-      "artFallback": {},
+      "artFallback": {
+        "uncentered": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Warwick_7.jpg",
+        "loading": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/CardPictures/S_R_1013108.png"
+      },
       "artPending": false,
       "artSource": "Wild Rift official",
-      "rarity": null,
-      "rarityRegion": null,
-      "raritySource": null,
+      "rarity": "Standard",
+      "rarityRegion": "cn",
+      "raritySource": "https://game.gtimg.cn/images/lgamem/act/lrlib/js/skins/skins.js",
       "legacy": false,
       "availability": "Limited",
       "distribution": "5.1635% drop rate from Iconoclast 2026 Chest or 8 Iconoclast Coins tokens",
@@ -3915,7 +3950,8 @@
       ],
       "sources": [
         "wiki",
-        "official"
+        "official",
+        "tencent"
       ],
       "sourceLinks": [
         {
@@ -3925,6 +3961,10 @@
         {
           "label": "Wild Rift",
           "url": "https://wildrift.leagueoflegends.com/en-us/champions/warwick/"
+        },
+        {
+          "label": "中文名称 / CN",
+          "url": "https://game.gtimg.cn/images/lgamem/act/lrlib/js/skins/skins.js"
         },
         {
           "label": "Wiki 原画",
@@ -25421,7 +25461,7 @@
         "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/d978ab8f5a71bf5c75b7d892f9009552ab95441e-1920x1080.jpg?accountingTag=WR",
         "loading": "https://wiki.leagueoflegends.com/en-us/images/Swain_NightbringerLoading_WR.png?584e3",
         "tile": "https://wiki.leagueoflegends.com/en-us/images/Swain_NightbringerSquare_WR.png?72a43",
-        "centered": "https://wiki.leagueoflegends.com/en-us/images/Swain_NightbringerSkin_WR.jpg?1b376"
+        "centered": "https://wiki.leagueoflegends.com/en-us/images/Swain_NightbringerSkin_WR.jpg?91fa7"
       },
       "artFallback": {
         "uncentered": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Swain_4.jpg",
@@ -56436,7 +56476,7 @@
         "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/5e4c3e9bead55da316552e6d1c771bfe8202dd69-1280x720.jpg?accountingTag=WR",
         "loading": "https://wiki.leagueoflegends.com/en-us/images/Samira_ChromacrashLoading_WR.png?55547",
         "tile": "https://wiki.leagueoflegends.com/en-us/images/Samira_ChromacrashSquare_WR.png?71084",
-        "centered": "https://wiki.leagueoflegends.com/en-us/images/Samira_ChromacrashSkin_WR.jpg?9074a"
+        "centered": "https://wiki.leagueoflegends.com/en-us/images/Samira_ChromacrashSkin_WR.jpg?36971"
       },
       "artFallback": {
         "uncentered": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Samira_2.jpg",
@@ -58488,7 +58528,7 @@
         "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/7ce19aa718f7a8982f0f28245899465f2b5d5b12-1280x720.jpg?accountingTag=WR",
         "loading": "https://wiki.leagueoflegends.com/en-us/images/Samira_PsyOpsLoading_WR.png?c4485",
         "tile": "https://wiki.leagueoflegends.com/en-us/images/Samira_PsyOpsSquare_WR.png?18b3a",
-        "centered": "https://wiki.leagueoflegends.com/en-us/images/Samira_PsyOpsSkin_WR.jpg?cc3d2"
+        "centered": "https://wiki.leagueoflegends.com/en-us/images/Samira_PsyOpsSkin_WR.jpg?f841c"
       },
       "artFallback": {
         "uncentered": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Samira_1.jpg",
@@ -62829,7 +62869,7 @@
         "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/0eb7d57feac483ae48efe71ce5a6416837d6a70e-1280x720.jpg?accountingTag=WR",
         "loading": "https://wiki.leagueoflegends.com/en-us/images/Veigar_FuryhornCosplayLoading_WR.png?eef5e",
         "tile": "https://wiki.leagueoflegends.com/en-us/images/Veigar_FuryhornCosplaySquare_WR.png?dad30",
-        "centered": "https://wiki.leagueoflegends.com/en-us/images/Veigar_FuryhornCosplaySkin_WR.jpg?c0433"
+        "centered": "https://wiki.leagueoflegends.com/en-us/images/Veigar_FuryhornCosplaySkin_WR.jpg?0788a"
       },
       "artFallback": {
         "uncentered": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Veigar_5.jpg",
@@ -65107,7 +65147,7 @@
         "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/4ad13971a263b35e297b4c10a018503fbe5d94cd-1280x720.jpg?accountingTag=WR",
         "loading": "https://wiki.leagueoflegends.com/en-us/images/Veigar_BadSantaLoading_WR.png?63faf",
         "tile": "https://wiki.leagueoflegends.com/en-us/images/Veigar_BadSantaSquare_WR.png?913d0",
-        "centered": "https://wiki.leagueoflegends.com/en-us/images/Veigar_BadSantaSkin_WR.jpg?2c32d"
+        "centered": "https://wiki.leagueoflegends.com/en-us/images/Veigar_BadSantaSkin_WR.jpg?10ef4"
       },
       "artFallback": {
         "uncentered": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Veigar_4.jpg",
@@ -68918,7 +68958,7 @@
         "uncentered": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/8caa0aba99e9c83a242efe3f38206529ffc2d29f-1280x720.jpg?accountingTag=WR",
         "loading": "https://wiki.leagueoflegends.com/en-us/images/Veigar_SuperbVillainLoading_WR.png?5e9ec",
         "tile": "https://wiki.leagueoflegends.com/en-us/images/Veigar_SuperbVillainSquare_WR.png?9bb3d",
-        "centered": "https://wiki.leagueoflegends.com/en-us/images/Veigar_SuperbVillainSkin_WR.jpg?6e429"
+        "centered": "https://wiki.leagueoflegends.com/en-us/images/Veigar_SuperbVillainSkin_WR.jpg?94b37"
       },
       "artFallback": {
         "uncentered": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/Posters/Veigar_3.jpg",
@@ -90091,7 +90131,7 @@
     },
     "championIndex": "https://wildrift.leagueoflegends.com/en-us/champions/",
     "localization": "https://game.gtimg.cn/images/lgamem/act/lrlib/js/skins/skins.js",
-    "cnFileTime": "2026-12-24 19:18:48",
+    "cnFileTime": "2026-12-31 14:57:27",
     "patchPages": 138,
     "officialPatchPages": 154
   },
